@@ -52,13 +52,39 @@ One entry per accession: deepest source step reached, time taken, anything ambig
   - subtype: "Breast cancer" → "MDA-MB-231" → `unknown` → `asserted` TNBC → `mixed`, because the study uses both a triple-negative line (4T1) and a hormone receptor-positive line (MCF-7). MDA-MB-231 was dropped because the paper only suggests it for future studies.
   - er_status: `asserted` positive → `unknown` → `abstained` (TNBC is mentioned, but ER status is never stated).
   - her2_status: `unknown` → `abstained` (same reasoning as er_status).
+- **Harness disagreements (labels committed before the run in 6ab9765; 0/6 agree with the engine):**
+  - The engine's stored metadata for PXD007721 has no mention of MCF-7 or "triple-negative". It works from repository metadata and does not read the paper, which is where I found that evidence. This explains most of the disagreements below.
+
+    | Field | My label | Engine | Harness outcome |
+    |---|---|---|---|
+    | disease_context | mixed | asserted "breast cancer" | false_assertion |
+    | organism_context | mixed "human and animal" | asserted "animal model (mouse)" | false_assertion |
+    | sample_type | asserted "4T1" | asserted "cell line / in vitro (extracellular-vesicle fraction)" | scope_error (value wording doesn't contain "4T1") |
+    | subtype | mixed | unknown | scope_error |
+    | er_status | abstained | unknown | scope_error |
+    | her2_status | abstained | unknown | scope_error |
+
+  - No labels changed after the harness run.
 
 ## PXD042941
 
-- **Deepest step reached:**
-- **Time taken:**
+- **Deepest step reached:** 2, thats all that was provided
+- **Time taken:** 2 hour 10
 - **Ambiguities / notes:**
-- **Changed my mind:**
+- After looking into this PXD file, I was not able to find the publication of this article, the `PRIDE` page was empty, and nothing in the description of the PXD dataset mentioned anything about breast cancer
+- The only thing I found was  `keywords:`  `triple negative breast cancer`, `breast cancer`, `patient-derived xenograft`; `organoid`, and `mass spectrometry`.
+- All of these things were only found in the keywords. Nowhere else. 
+- I also came across a few mentions of cell lines in the ProteomeCentral raw file list (step 1): QEp22-2406_Park_scramb1-MDA-MB231.raw and QEp22-2384_Park_scramb1-U87.raw. These are both cancer cell lines, the first being a breast cancer cell line and the second a brain cancer cell line.
+- At first I did not use these file names as evidence, because they do not appear anywhere else in the files I was given, and there is no publication (pending) to explain them. I changed my mind and now use them as evidence for disease_context, sample_type, subtype, er_status and her2_status, since they are the only place that names the samples specifically.
+- AI use: asked Claude to explain terminology (TRA2β, lncRNA, poison exon, antisense oligonucleotide, organoid, PDX / in vivo, MDA-MB-231, U87) and to check JSON format/consistency. No labels or rationales were provided.
+- sample_type: at first I left the samples as organoid and PDX only, because the raw files did not state that the cell lines were also used. I then added the breast and brain cancer cell lines, to match the other fields that use the raw files as evidence.
+
+- **Changed my mind (all before the first harness run):**
+  - disease_context: `asserted` "TRA2β" -> `asserted` "cancer cell" -> `mixed` (file names show a breast cancer line and a brain cancer line).
+  - sample_type: "organoid" -> "PDX" -> "PDX and organoid" -> "PDX and organoid and breast cancer cell lines and brain cancer cell lines" (added the raw-file quote) -> status `mixed`, since the study uses several kinds of samples.
+  - subtype: `unknown` (source_step 5 -> 2, no publication available) -> `mixed`, source_step 1, with the file-name quote.
+  - er_status: `unknown` -> `abstained` (breast cancer line named, but ER never mentioned).
+  - her2_status: `unknown` -> `abstained` (breast cancer line named, but HER2 never mentioned). 
 
 ## PXD045048
 
