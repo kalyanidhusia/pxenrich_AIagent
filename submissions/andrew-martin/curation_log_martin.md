@@ -85,6 +85,19 @@ One entry per accession: deepest source step reached, time taken, anything ambig
   - subtype: `unknown` (source_step 5 -> 2, no publication available) -> `mixed`, source_step 1, with the file-name quote.
   - er_status: `unknown` -> `abstained` (breast cancer line named, but ER never mentioned).
   - her2_status: `unknown` -> `abstained` (breast cancer line named, but HER2 never mentioned). 
+- **Harness disagreements (labels committed before the run in fdf6e39; 0/6 agree with the engine):**
+
+    | Field | My label | Engine | Engine's evidence (source_type) | Harness outcome |
+    |---|---|---|---|---|
+    | disease_context | mixed | abstained | keywords; note: "'breast cancer' appears only in submitter keywords" | scope_error |
+    | organism_context | mixed "human and animal" | asserted "human – patient-derived samples" | keyword list (labeled `species_field`) | false_assertion |
+    | sample_type | mixed | asserted "patient-derived xenograft (PDX); organoid / tumoroid" | keywords | false_assertion |
+    | subtype | mixed | asserted "triple-negative (TNBC)" | keywords | false_assertion |
+    | er_status | abstained | asserted negative | "Derived: triple-negative = ER-, PR-, HER2-" (labeled `description`) | false_assertion |
+    | her2_status | abstained | asserted negative | same derivation (labeled `description`) | false_assertion |
+
+  - **Possible engine bug (keyword-only assertions):** the engine abstains on disease_context because "breast cancer" is keywords-only, but asserts subtype = TNBC from the same keyword list. That keyword-only TNBC then drives derived ER-negative and HER2-negative, whose source_type says `description` even though they came from keywords. The rules card says keywords alone cannot establish disease context, and v4 does not list TNBC → ER-/HER2- as a permitted inference. organism_context also turns the keyword "patient-derived xenograft" into "patient-derived samples", while the rules card treats PDX as `mixed` / `human and animal`.
+  - No labels changed after the harness run.
 
 ## PXD045048
 
