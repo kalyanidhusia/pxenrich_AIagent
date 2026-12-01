@@ -38,10 +38,20 @@ One entry per accession: deepest source step reached, time taken, anything ambig
 
 ## PXD007721
 
-- **Deepest step reached:**
-- **Time taken:**
+- **Deepest step reached:** 5
+- **Time taken:** 1 hour 12 minutes
+- **AI use:** asked Claude to explain terminology (syntenin, exosomes, knockout, 4T1) and to check JSON format/consistency. No labels or rationales were provided.
 - **Ambiguities / notes:**
-- **Changed my mind:**
+  - The study uses two cell lines: 4T1 (mouse, described as "triple-negative") and MCF-7 (human, described as "hormone receptor-positive"). That is why subtype is `mixed`.
+  - "Triple-negative" appears in the paper near a discussion of previous studies, so it was unclear whether it described this study's cells. I decided the "observed differences between triple-negative 4T1 and hormone receptor-positive MCF-7 cells" sentence refers to this study's cells.
+  - For ER and HER2, I could not find anything stating whether the cells came out positive or negative. TNBC suggests negative, but it is never stated directly, so I abstained. This differs from PXD046327, where I derived ER-/HER2- from TNBC under the original assignment's rule; the v4 rules card does not list TNBC → ER-/HER2- as a permitted inference (question raised in my PR).
+  
+- **Changed my mind (all before the first harness run):**
+  - disease_context: status `asserted` with value "Mixed" → status `mixed`, value null (format fix).
+  - organism_context: `asserted` "animal model" (quote about the mice) → `asserted` "human / animal model" → `mixed` "human and animal" (the rules card value), because the study uses both a mouse cell line (4T1) and a human cell line (MCF-7).
+  - subtype: "Breast cancer" → "MDA-MB-231" → `unknown` → `asserted` TNBC → `mixed`, because the study uses both a triple-negative line (4T1) and a hormone receptor-positive line (MCF-7). MDA-MB-231 was dropped because the paper only suggests it for future studies.
+  - er_status: `asserted` positive → `unknown` → `abstained` (TNBC is mentioned, but ER status is never stated).
+  - her2_status: `unknown` → `abstained` (same reasoning as er_status).
 
 ## PXD042941
 
