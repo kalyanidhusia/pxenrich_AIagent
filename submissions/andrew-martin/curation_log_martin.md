@@ -101,10 +101,19 @@ One entry per accession: deepest source step reached, time taken, anything ambig
 
 ## PXD045048
 
-- **Deepest step reached:**
-- **Time taken:**
+- **Deepest step reached:** 5
+- **Time taken:** 45 minutes
+- **AI use:** asked Claude to explain terminology (p53 / TP53, tumor suppressor, AKR1B1, metastasis, whole-cell extracts, 4T1-AKR1B1 / 4T1-GFP, biological triplicates, orthotopic model) and to check JSON format/consistency. No labels or rationales were provided.
 - **Ambiguities / notes:**
-- **Changed my mind:**
+  - The PRIDE record (step 2) lists "Diseases: Breast cancer" and describes the proteomics samples as whole-cell extracts of 4T1-AKR1B1 and 4T1-GFP cells.
+  - 4T1-AKR1B1 and 4T1-GFP are two engineered versions of one cell line (4T1), with GFP as the control, so sample_type is a single cell line.
+  - "Murine" (mouse) and "triple-negative" are only stated in the paper (step 5), so organism_context, subtype, er_status and her2_status use step 5 quotes.
+  - For ER and HER2, the paper calls the cells triple-negative but never states ER or HER2 status directly, so I abstained. This matches how I handled PXD007721.
+  - The paper also used a 4T1 orthotopic model (cells implanted in live mice) for the metastasis experiment. I could not really find another spot that mentions using the live mice so I didnt see its importance that much
+- **Changed my mind (all before the first harness run):**
+  - organism_context: value "animal" -> "animal model" (rules card wording); quote changed to the paper's "murine" sentence; source_step 2 -> 5.
+  - sample_type: `mixed` -> `asserted` "cell line" (one cell line in two engineered versions, not several sample types).
+  - er_status / her2_status: rationale wording fixed (TNBC implies ER-/HER2-, but neither is stated directly); status unchanged.
 
 ## PXD048700
 
