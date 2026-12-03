@@ -114,6 +114,20 @@ One entry per accession: deepest source step reached, time taken, anything ambig
   - organism_context: value "animal" -> "animal model" (rules card wording); quote changed to the paper's "murine" sentence; source_step 2 -> 5.
   - sample_type: `mixed` -> `asserted` "cell line" (one cell line in two engineered versions, not several sample types).
   - er_status / her2_status: rationale wording fixed (TNBC implies ER-/HER2-, but neither is stated directly); status unchanged.
+- **Harness disagreements (labels committed before the run in cbcb1be; 2/6 agree with the engine, no false assertions):**
+
+    | Field | My label | Engine | Engine's note | Harness outcome |
+    |---|---|---|---|---|
+    | disease_context | asserted "Breast cancer" | asserted "breast cancer" (title) | — | pass |
+    | organism_context | asserted "animal model" | asserted "animal model (mouse)" (species field) | — | pass |
+    | sample_type | asserted "cell line" | unknown | "No sample-type terms found in available metadata." | missed_value |
+    | subtype | asserted "TNBC" | unknown | "No subtype terms found in title, description, or keywords." | missed_value |
+    | er_status | abstained | unknown | "No receptor-status statement found in available metadata." | scope_error |
+    | her2_status | abstained | unknown | same | scope_error |
+
+  - subtype, er_status and her2_status: my evidence ("triple-negative") is only in the paper (step 5), which the engine does not read. This is the same gap as PXD007721.
+  - sample_type: my evidence is on the PRIDE page itself (step 2, in the `sampleProcessingProtocol` field), but the engine still found no sample-type terms. It appears to read only the title, description and keywords, not the sample processing protocol. Filed as BUG-gmartin4-07.
+  - No labels changed after the harness run.
 
 ## PXD048700
 
