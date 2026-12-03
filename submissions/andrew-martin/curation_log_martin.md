@@ -1,0 +1,142 @@
+# Curation log — Andrew Martin (gmartin4)
+
+One entry per accession: deepest source step reached, time taken, anything ambiguous, and any record where I changed my mind.
+
+**AI use:** Used Claude (AI assistant) to explain terminology (CDK4, ER, HER2, endoplasmic reticulum, H460 and MCF7 cell lines, 2D/3D culture), to explain how the status ladder distinguishes statuses (e.g. abstained vs unknown) without being given labels, and to fix JSON formatting. Labels and rationales are my own.
+
+> **Note for Dr. Dhusia — labels made before the v4 rules.** I labeled both calibration accessions on Nov 14 using the original assignment (Oct 12 version). I did not know about the v4 materials (merged Nov 19: `START_HERE.md`, `RULES_CARD.md`, response forms, the Nov 24 calibration deadline) until after I had finished. Because of that:
+> - **I ran the benchmark harness before committing my labels.** The "commit before your first harness run" rule did not exist in the version I was using.
+> - **Some labels changed after I saw engine output**, all for PXD046327, each recorded under "Changed my mind" below: `her2_status` (unknown → derived negative from TNBC) and `er_status` (unknown → derived negative from TNBC). Other edits were value wording only (e.g. cell line values, "unknown" moved from the value slot to the status slot).
+> - **My pre-harness labels still exist** in local backups taken before the first harness run on each accession, and I can provide them for the agreement statistics.
+> - My TNBC → ER-/HER2- derivations followed the original assignment's trap rule ("TNBC implies ER−, PR−, HER2−"). The v4 rules card lists only ER−+PR−+HER2− → TNBC as a permitted inference, and my log and records are not yet in the v4 formats (Form 1, `null` quotes for unknown). I will bring them in line with whatever you advise.
+
+## PXD046327 (calibration)
+
+- **Deepest step reached:** 5
+- **Time taken:** 1 hour 2 minutes
+- **Ambiguities / notes:**
+  - NOTICE: "mitochondria-ER" does NOT relate to (ER+/ER-) estrogen receptors. It stands for endoplasmic reticulum. This may trick the machine. Worth noting to Dr. Dhusia.
+  - **Possible extraction bug (confirmed in harness output): "ER" = endoplasmic reticulum is read as estrogen receptor.**
+    - Engine output for `er_status`: status `abstained`, scope `study_focus`, note: "The study involves ER as a subject of investigation, but the metadata does not state the cohort's receptor status."
+    - Trigger: the submitter keyword "Mitochondria-ER-contacts". The `ER_FOCUS` pattern in `pxenrich/extraction.py` (line 82, `\bER(?:alpha|α)?\b`, case-insensitive) matches "ER" there because the hyphens count as word boundaries.
+    - Knock-on effect: the TNBC rule (`extraction.py` lines 218–231) derives ER-/PR-/HER2- but only overwrites fields that are still `unknown`. Because `er_status` was already (wrongly) `abstained`, the engine derived HER2-negative from TNBC but not ER-negative for the same record.
+    - My benchmark record for `er_status` disagrees with the engine's `abstained`; the engine's reason is a false match on endoplasmic reticulum, not an estrogen-receptor mention.
+- **Changed my mind:**
+  - changed my mind about her2_status after running the engine. found out that TNBC = ER-, PR-, and HER2-
+  - sample_type: value changed from "Breast Cancer cell lines" to "cell lines".
+  - er_status: first labeled `unknown`, because the only "ER" in the paper is the endoplasmic reticulum (mitochondria-ER contacts), not the estrogen receptor. Changed to `asserted` negative, derived from TNBC (TNBC = ER-, PR-, HER2-), the same reasoning I used for her2_status. The endoplasmic reticulum mention is still worth flagging because the medical jargon looks the same to an AI model (see the bug note above). 
+
+## PXD037256 (calibration)
+
+- **Deepest step reached:** 5
+- **Time taken:** 1 hour 20 minutes
+- **Ambiguities / notes:**
+  - There is only one mention of HER2 in this accession, in the paper, and it is used as a reference; HER2 is not brought up again and no HER2 status is given for the cells.
+- **Changed my mind:**
+  - organism_context: value changed from "H460 and MCF7" (the cell line names) to the category "human cell line".
+  - subtype: changed from "HER2" to no subtype stated.
+
+## PXD007721
+
+- **Deepest step reached:** 5
+- **Time taken:** 1 hour 12 minutes
+- **AI use:** asked Claude to explain terminology (syntenin, exosomes, knockout, 4T1) and to check JSON format/consistency. No labels or rationales were provided.
+- **Ambiguities / notes:**
+  - The study uses two cell lines: 4T1 (mouse, described as "triple-negative") and MCF-7 (human, described as "hormone receptor-positive"). That is why subtype is `mixed`.
+  - "Triple-negative" appears in the paper near a discussion of previous studies, so it was unclear whether it described this study's cells. I decided the "observed differences between triple-negative 4T1 and hormone receptor-positive MCF-7 cells" sentence refers to this study's cells.
+  - For ER and HER2, I could not find anything stating whether the cells came out positive or negative. TNBC suggests negative, but it is never stated directly, so I abstained. This differs from PXD046327, where I derived ER-/HER2- from TNBC under the original assignment's rule; the v4 rules card does not list TNBC → ER-/HER2- as a permitted inference (question raised in my PR).
+  
+- **Changed my mind (all before the first harness run):**
+  - disease_context: status `asserted` with value "Mixed" → status `mixed`, value null (format fix).
+  - organism_context: `asserted` "animal model" (quote about the mice) → `asserted` "human / animal model" → `mixed` "human and animal" (the rules card value), because the study uses both a mouse cell line (4T1) and a human cell line (MCF-7).
+  - subtype: "Breast cancer" → "MDA-MB-231" → `unknown` → `asserted` TNBC → `mixed`, because the study uses both a triple-negative line (4T1) and a hormone receptor-positive line (MCF-7). MDA-MB-231 was dropped because the paper only suggests it for future studies.
+  - er_status: `asserted` positive → `unknown` → `abstained` (TNBC is mentioned, but ER status is never stated).
+  - her2_status: `unknown` → `abstained` (same reasoning as er_status).
+- **Harness disagreements (labels committed before the run in 6ab9765; 0/6 agree with the engine):**
+  - The engine's stored metadata for PXD007721 has no mention of MCF-7 or "triple-negative". It works from repository metadata and does not read the paper, which is where I found that evidence. This explains most of the disagreements below.
+
+    | Field | My label | Engine | Harness outcome |
+    |---|---|---|---|
+    | disease_context | mixed | asserted "breast cancer" | false_assertion |
+    | organism_context | mixed "human and animal" | asserted "animal model (mouse)" | false_assertion |
+    | sample_type | asserted "4T1" | asserted "cell line / in vitro (extracellular-vesicle fraction)" | scope_error (value wording doesn't contain "4T1") |
+    | subtype | mixed | unknown | scope_error |
+    | er_status | abstained | unknown | scope_error |
+    | her2_status | abstained | unknown | scope_error |
+
+  - No labels changed after the harness run.
+
+## PXD042941
+
+- **Deepest step reached:** 2, thats all that was provided
+- **Time taken:** 2 hour 10
+- **Ambiguities / notes:**
+- After looking into this PXD file, I was not able to find the publication of this article, the `PRIDE` page was empty, and nothing in the description of the PXD dataset mentioned anything about breast cancer
+- The only thing I found was  `keywords:`  `triple negative breast cancer`, `breast cancer`, `patient-derived xenograft`; `organoid`, and `mass spectrometry`.
+- All of these things were only found in the keywords. Nowhere else. 
+- I also came across a few mentions of cell lines in the ProteomeCentral raw file list (step 1): QEp22-2406_Park_scramb1-MDA-MB231.raw and QEp22-2384_Park_scramb1-U87.raw. These are both cancer cell lines, the first being a breast cancer cell line and the second a brain cancer cell line.
+- At first I did not use these file names as evidence, because they do not appear anywhere else in the files I was given, and there is no publication (pending) to explain them. I changed my mind and now use them as evidence for disease_context, sample_type, subtype, er_status and her2_status, since they are the only place that names the samples specifically.
+- AI use: asked Claude to explain terminology (TRA2β, lncRNA, poison exon, antisense oligonucleotide, organoid, PDX / in vivo, MDA-MB-231, U87) and to check JSON format/consistency. No labels or rationales were provided.
+- sample_type: at first I left the samples as organoid and PDX only, because the raw files did not state that the cell lines were also used. I then added the breast and brain cancer cell lines, to match the other fields that use the raw files as evidence.
+
+- **Changed my mind (all before the first harness run):**
+  - disease_context: `asserted` "TRA2β" -> `asserted` "cancer cell" -> `mixed` (file names show a breast cancer line and a brain cancer line).
+  - sample_type: "organoid" -> "PDX" -> "PDX and organoid" -> "PDX and organoid and breast cancer cell lines and brain cancer cell lines" (added the raw-file quote) -> status `mixed`, since the study uses several kinds of samples.
+  - subtype: `unknown` (source_step 5 -> 2, no publication available) -> `mixed`, source_step 1, with the file-name quote.
+  - er_status: `unknown` -> `abstained` (breast cancer line named, but ER never mentioned).
+  - her2_status: `unknown` -> `abstained` (breast cancer line named, but HER2 never mentioned). 
+- **Harness disagreements (labels committed before the run in fdf6e39; 0/6 agree with the engine):**
+
+    | Field | My label | Engine | Engine's evidence (source_type) | Harness outcome |
+    |---|---|---|---|---|
+    | disease_context | mixed | abstained | keywords; note: "'breast cancer' appears only in submitter keywords" | scope_error |
+    | organism_context | mixed "human and animal" | asserted "human – patient-derived samples" | keyword list (labeled `species_field`) | false_assertion |
+    | sample_type | mixed | asserted "patient-derived xenograft (PDX); organoid / tumoroid" | keywords | false_assertion |
+    | subtype | mixed | asserted "triple-negative (TNBC)" | keywords | false_assertion |
+    | er_status | abstained | asserted negative | "Derived: triple-negative = ER-, PR-, HER2-" (labeled `description`) | false_assertion |
+    | her2_status | abstained | asserted negative | same derivation (labeled `description`) | false_assertion |
+
+  - **Possible engine bug (keyword-only assertions):** the engine abstains on disease_context because "breast cancer" is keywords-only, but asserts subtype = TNBC from the same keyword list. That keyword-only TNBC then drives derived ER-negative and HER2-negative, whose source_type says `description` even though they came from keywords. The rules card says keywords alone cannot establish disease context, and v4 does not list TNBC → ER-/HER2- as a permitted inference. organism_context also turns the keyword "patient-derived xenograft" into "patient-derived samples", while the rules card treats PDX as `mixed` / `human and animal`.
+  - No labels changed after the harness run.
+
+## PXD045048
+
+- **Deepest step reached:**
+- **Time taken:**
+- **Ambiguities / notes:**
+- **Changed my mind:**
+
+## PXD048700
+
+- **Deepest step reached:**
+- **Time taken:**
+- **Ambiguities / notes:**
+- **Changed my mind:**
+
+## PXD059164
+
+- **Deepest step reached:**
+- **Time taken:**
+- **Ambiguities / notes:**
+- **Changed my mind:**
+
+## PXD062508
+
+- **Deepest step reached:**
+- **Time taken:**
+- **Ambiguities / notes:**
+- **Changed my mind:**
+
+## PXD066103
+
+- **Deepest step reached:**
+- **Time taken:**
+- **Ambiguities / notes:**
+- **Changed my mind:**
+
+## PXD068299
+
+- **Deepest step reached:**
+- **Time taken:**
+- **Ambiguities / notes:**
+- **Changed my mind:**
