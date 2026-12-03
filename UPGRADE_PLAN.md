@@ -57,3 +57,34 @@
 | 11 | 3-way reconciliation design doc, then build | `docs/RECONCILE_DESIGN.md` → **[ARPILOT]** | paper 2 | high effort |
 
 **Rule of application:** each PR merges only with 16/16 unit tests passing, harness exit 0 on the regression set, and no change to any frozen interface in PIPELINE_LOCK.md §B.
+
+---
+
+## Architecture diagram (amended)
+
+Two corrections vs. the draft diagram this is based on: (a) in this repo the original Stage-2 extractor is the **deterministic rule engine** (`rule:v0.1`) — the LLM layer never extracts facts, it only narrates over retrieved records; (b) students in the benchmark track annotate **blind** (commit-before-compare), they do not edit engine output — the triage UI below is a separate v2 *production-curation* role and must never replace the blind benchmark track.
+
+```
+ORIGINAL (as built today — two codebases)
+[PRIDE/PX/MassIVE API] ─▶ [Deterministic rule:v0.1 engine, abstention-first] ─▶ [BLIND student benchmark
+ (this repo, metadata)     (this repo; LLM = narrative only, never facts)        + harness CI gate]
+                                                                                  │
+[ARPILOT, HPC/local]: LLM text parse ─▶ OLS ontology map ─▶ .sdrf.tsv + Master Table
+
+UPGRADED (additive layers; [NEW] = UPGRADE_PLAN items, [ARPILOT] where marked)
+STAGE 1  MULTI-MODAL INGESTION & PRE-FLIGHT
+         core PX-XML/API (kept) · supp .xlsx/.pdf + OmicsDI/GEO/BioSamples [NEW]
+         byte-size manifest + .raw-header contradiction quarantine [NEW, raw part ARPILOT]
+STAGE 2  RECONCILIATION & PROVENANCE
+         deterministic rules (kept) · deterministic MS params from .raw/mqpar/DIA-NN [NEW, ARPILOT]
+         3-way sample↔file reconciliation [NEW, paper 2] · per-cell {confidence, evidence_anchor}
+         provenance sidecar [NEW]
+STAGE 3  VALIDATION, ADVERSARIAL REVIEW & HUMAN ROLES (two tracks)
+         track A (kept, frozen): blind student benchmark, commit-before-compare, harness gate
+         track B [NEW, v2]: triage UI — high-confidence cells locked, amber/red routed with
+         anchors + adversarial critique + SHA-256 receipts · gold-seed QC · error taxonomy
+         OLS ontology mapping (kept) [ARPILOT]
+STAGE 4  FAIR OUTPUTS & ANTI-LEAKAGE
+         API/MCP + master outputs (kept) · parse_sdrf hard gate [ARPILOT] ·
+         curator ORCID headers [NEW] · cohort_graph.json patient→biospecimen→plex→fraction [NEW]
+```
