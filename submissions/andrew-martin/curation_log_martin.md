@@ -212,10 +212,30 @@ One entry per accession: deepest source step reached, time taken, anything ambig
 
 ## PXD066103
 
-- **Deepest step reached:**
-- **Time taken:**
+- **Deepest step reached:** 5 (Yokoyama et al., Cancers 2025, PMID 40940979)
+- **Time taken:** FILL IN
+- **AI use:** asked Claude to explain terminology (RIME, ERBB2, interactome, mIgG control, MARCKS, TCGA) and to check JSON format/consistency. Claude also replaced a pasted tab character that broke the JSON and changed a `"null"` string to JSON `null`. No labels or rationales were provided.
 - **Ambiguities / notes:**
-- **Changed my mind:**
+  - This dataset is hosted on jPOST (JPST003937), not PRIDE, so step 2 is the jPOST page.
+  - The er_status quote is from a TCGA analysis (public database tumors), not the specimens in this dataset, so I abstained.
+- **Changed my mind (all before the first harness run):**
+  - her2_status: asserted "negative" -> asserted "positive" -> abstained. HER2 was the target of the RIME pulldown, but no source states whether the specimen was HER2-positive or -negative.
+  - sample_type: value "tumor-tissue" -> "cancer tissue" to match the paper's wording; source_step set to 5.
+  - organism_context: fixed spelling of "patient-derived".
+- **Harness disagreements (labels committed before the run in 050786a; 3/6 agree with the engine, no false assertions):**
+
+    | Field | My label | Engine | Engine's evidence / note | Harness outcome |
+    |---|---|---|---|---|
+    | disease_context | asserted "breast cancer" | asserted "breast cancer" | title | pass |
+    | organism_context | asserted "patient-derived" | asserted "human (sample source not detailed)" | species field: Homo sapiens | scope_error |
+    | sample_type | asserted "cancer tissue" | unknown | "No sample-type terms found in available metadata." | missed_value |
+    | subtype | unknown | unknown | "No subtype terms found in title, description, or keywords." | pass |
+    | er_status | abstained | unknown | "No receptor-status statement found in available metadata." | scope_error |
+    | her2_status | abstained | abstained | "Studying a receptor is not the same as the samples being receptor-positive or -negative." | pass |
+
+  - sample_type and er_status: my evidence is only in the paper (step 5), which the engine does not read.
+  - organism_context: FILL IN (the engine says the sample source is not detailed; my quote is the species list).
+  - No labels changed after the harness run.
 
 ## PXD068299
 
