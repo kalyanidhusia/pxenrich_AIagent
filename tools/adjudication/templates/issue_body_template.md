@@ -3,7 +3,7 @@
 **Open for discussion until {DATE}.** The adjudicated answer is posted at the bottom when this thread closes.
 
 ## What each curator recorded
-(All labels were committed before any comparison — the PR history is the audit trail.)
+(Pre-comparison commits are preserved where available; protocol deviations, engine exposure, or post-comparison changes are documented in each curator log and weighed during adjudication.)
 
 | Curator | Status | Value | Source step | Verbatim quote |
 |---|---|---|---|---|
