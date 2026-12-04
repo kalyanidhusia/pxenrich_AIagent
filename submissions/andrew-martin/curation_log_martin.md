@@ -239,7 +239,25 @@ One entry per accession: deepest source step reached, time taken, anything ambig
 
 ## PXD068299
 
-- **Deepest step reached:**
-- **Time taken:**
+- **Deepest step reached:** 2 (iProX IPX0013391000). No SDRF exists and the publication is pending, so steps 4 and 5 were not available.
+- **Time taken:** FILL IN
+- **AI use:** asked Claude to explain terminology (si-FoxO3a, apoptosis, DOX / doxorubicin, cell lysis and cell pellets, KEGG pathway names) and what can be learned from the raw files (file names only), and to check JSON format/consistency. Claude also replaced a pasted tab character that broke the JSON. No labels or rationales were provided.
 - **Ambiguities / notes:**
-- **Changed my mind:**
+  - This dataset is hosted on iProX, not PRIDE, so step 2 is the iProX page.
+  - The raw files fall into two subprojects: `XA02436LQ_Ctrl_DOX` / `XA02436LQ_Si_DOX` (iProX subproject titled "XA02436LQ_MDA-M...") and `DE532LQ_Ctrl.TAM` / `DE532LQ_Si.TAM` (subproject titled "DE532LQ_MCF-7..."). The description only mentions the MDA-MB-231 / DOX experiment. FILL IN: how I handled the MCF-7 / tamoxifen subproject.
+- **Changed my mind (all before the first harness run):**
+  - organism_context: "patient-derived" -> "cell line" (the material is the MDA-MB-231 cell line, not patient material).
+- **Harness disagreements (labels committed before the run in 30a5157; 3/6 agree with the engine, 1 false assertion by the harness's count):**
+
+    | Field | My label | Engine | Engine's evidence / note | Harness outcome |
+    |---|---|---|---|---|
+    | disease_context | abstained | asserted "breast cancer" | title | false_assertion |
+    | organism_context | asserted "cell line" | asserted "human (sample source not detailed)" | species field: Homo sapiens | scope_error |
+    | sample_type | asserted "MDA-MB-231" | unknown | "No sample-type terms found in available metadata." | missed_value |
+    | subtype | unknown | unknown | "No subtype terms found in title, description, or keywords." | pass |
+    | er_status | unknown | unknown | "No receptor-status statement found in available metadata." | pass |
+    | her2_status | unknown | unknown | same | pass |
+
+  - disease_context: the engine asserted breast cancer from the title ("...in breast cancer cells..."); I abstained. FILL IN: my reasoning.
+  - sample_type: the description names MDA-MB-231, but the engine found no sample-type terms.
+  - No labels changed after the harness run.
