@@ -48,4 +48,20 @@
 - changed_my_mind: "I initially recorded organism context as asserted and then changed it to mixed after reviewing how the decision ladder applies to the four named cell lines in the PRIDE protocol."
 - ai_use: "I chose the labels, selected the quotes, and wrote the rationales. AI supplied source links, explained terminology and how the status rules apply to multiple named cell lines, pointed me to the figure and Supplemental Methods, checked the main article text I pasted for explicit subtype terminology, and formatted and checked the JSON."
 
+### PXD061628
+- deepest_step_reached: 5
+- time_spent_min: 30
+- fields_decided_at: {disease_context: 1, organism_context: 5, sample_type: 5, subtype: 1, er_status: 5, her2_status: 5}
+- ambiguities: "The paper describes several experiments. I used the quantitative proteomics Methods section for the cell line and collected material. I found general receptor information in the introduction and did not find a receptor statement for the proteomics experiment."
+- changed_my_mind: "I first considered cell lines as the sample type, then specified protein precipitates after reading what the Methods say was collected."
+- ai_use: "I selected the labels and quotes and supplied the rationales. AI helped locate the iProX record and the proteomics Methods subsection, explained the distinction between the cell line and the collected material, and formatted and checked my JSON."
+
+### PXD062004
+- deepest_step_reached: 2
+- time_spent_min: 15
+- fields_decided_at: {disease_context: 1, organism_context: 2, sample_type: 1, subtype: 2, er_status: 2, her2_status: 2}
+- ambiguities: "The description names DCIS and invasive breast cancer regions and describes the tissue used. I did not find the tissue's collection source, a molecular subtype, or receptor statuses in the first two steps. ProteomeCentral lists the publication as pending."
+- changed_my_mind: "No changes to recorded labels."
+- ai_use: "I chose the labels, found the quote, and supplied the rationales. AI provided repository links, explained field definitions, checked for a linked paper, and formatted and checked my JSON."
+
 The first benchmark run was on November 16, before any label commit. The November 13 instructions directed local validation before submission. The November 19 protocol requires a commit before the first run.
