@@ -192,7 +192,7 @@ One entry per accession: deepest source step reached, time taken, anything ambig
 - **Deepest step reached:** 4
 - **Time taken:** 30 minutes
 - **AI use:** asked Claude to explain terminology (MCF10DCIS.com, RAB5A, secretome, SILAC, collective motility) and to check JSON format/consistency. Claude also moved my disease_context and sample_type entries, which I had accidentally typed into the PXD066103 lines, into the PXD062508 lines. No labels or rationales were provided.
-- **Ambiguities / notes:** FILL IN
+- **Ambiguities / notes:** 
 - **Changed my mind (before the first harness run):**
   - organism_context: value "patient-derived" -> "cell line" (MCF10DCIS.com is a cell line, not patient material).
 - **Harness disagreements (labels committed before the run in ad89dd5; 4/6 agree with the engine, no false assertions):**
@@ -207,8 +207,8 @@ One entry per accession: deepest source step reached, time taken, anything ambig
     | her2_status | unknown | unknown | same | pass |
 
   - organism_context: the engine only used the species field and did not pick up the named cell line (MCF10DCIS.com) in the description.
-  - sample_type: FILL IN.
-  - No labels changed after the harness run (so far).
+  - sample_type: after the first run I changed `asserted "MCF10A"` -> `unknown`, because MCF10A does not appear in this dataset's sources (the description names MCF10DCIS.com). Committed separately in c6d854d.
+- **Re-run after the label change (c6d854d; 5/6 agree with the engine, no false assertions):** sample_type now passes (both unknown); organism_context is still a scope_error (my "cell line" vs the engine's "human (sample source not detailed)").
 
 ## PXD066103
 
