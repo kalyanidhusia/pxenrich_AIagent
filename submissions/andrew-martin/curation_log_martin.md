@@ -191,8 +191,24 @@ One entry per accession: deepest source step reached, time taken, anything ambig
 
 - **Deepest step reached:** 4
 - **Time taken:** 30 minutes
-- **Ambiguities / notes:**
-- **Changed my mind:**
+- **AI use:** asked Claude to explain terminology (MCF10DCIS.com, RAB5A, secretome, SILAC, collective motility) and to check JSON format/consistency. Claude also moved my disease_context and sample_type entries, which I had accidentally typed into the PXD066103 lines, into the PXD062508 lines. No labels or rationales were provided.
+- **Ambiguities / notes:** FILL IN
+- **Changed my mind (before the first harness run):**
+  - organism_context: value "patient-derived" -> "cell line" (MCF10DCIS.com is a cell line, not patient material).
+- **Harness disagreements (labels committed before the run in ad89dd5; 4/6 agree with the engine, no false assertions):**
+
+    | Field | My label | Engine | Engine's evidence / note | Harness outcome |
+    |---|---|---|---|---|
+    | disease_context | asserted "breast cancer" | asserted "breast cancer" | title | pass |
+    | organism_context | asserted "cell line" | asserted "human (sample source not detailed)" | species field: Homo sapiens | scope_error |
+    | sample_type | asserted "MCF10A" | unknown | "No sample-type terms found in available metadata." | missed_value |
+    | subtype | unknown | unknown | "No subtype terms found in title, description, or keywords." | pass |
+    | er_status | unknown | unknown | "No receptor-status statement found in available metadata." | pass |
+    | her2_status | unknown | unknown | same | pass |
+
+  - organism_context: the engine only used the species field and did not pick up the named cell line (MCF10DCIS.com) in the description.
+  - sample_type: FILL IN.
+  - No labels changed after the harness run (so far).
 
 ## PXD066103
 
