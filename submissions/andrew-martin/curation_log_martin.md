@@ -140,13 +140,42 @@ One entry per accession: deepest source step reached, time taken, anything ambig
   - Most of this accession was done on my laptop and synced through my fork.
 - **Changed my mind (all before the first harness run):**
   - At first I wasn't sure the page was a good source and considered marking all six fields `unknown`. After checking the rules (`unknown` is only for when no relevant evidence exists anywhere in the trail), I decided each field separately: abstained where the title/description mention the topic but don't describe the samples, unknown where I found nothing.
+- **Harness disagreements (labels committed before the run in 590b924; 2/6 agree with the engine, 3 false assertions):**
+
+    | Field | My label | Engine | Engine's evidence / note | Harness outcome |
+    |---|---|---|---|---|
+    | disease_context | abstained | asserted "breast cancer" | title | false_assertion |
+    | organism_context | asserted "patient-derived" | asserted "human – patient-derived samples" | species field | pass |
+    | sample_type | unknown | asserted "patient-derived xenograft (PDX)" | description: "...fulvestrant caused regression of patient-derived xenografts." | false_assertion |
+    | subtype | abstained | unknown | "No subtype terms found in title, description, or keywords." | scope_error |
+    | er_status | abstained | asserted "positive" | title ("...in ER+ breast cancer") | false_assertion |
+    | her2_status | unknown | unknown | "No receptor-status statement found in available metadata." | pass |
+
+  - disease_context and er_status: the engine took "ER+ breast cancer" in the title as a statement about the samples; I treated the title as the study topic.
+  - sample_type: the engine found a sentence about patient-derived xenografts in the description that I need to review. This is all in the title, so its not too valid especially becasuse no information is found outside of the title 
+  - No labels changed after the harness run (so far).
 
 ## PXD059164
 
-- **Deepest step reached:**
-- **Time taken:**
-- **Ambiguities / notes:**
-- **Changed my mind:**
+- **Deepest step reached:** 4
+- **Time taken:** 30 minutes
+- **AI use:** asked Claude to explain terminology (MMTV-PyMT, murine, top-down proteomics, proteoform) and to check JSON format/consistency. No labels or rationales were provided.
+- **Ambiguities / notes:** 
+- **Changed my mind:** 
+- **Harness disagreements (labels committed before the run in 590b924; 4/6 agree with the engine, 2 false assertions):**
+
+    | Field | My label | Engine | Engine's evidence / note | Harness outcome |
+    |---|---|---|---|---|
+    | disease_context | abstained | abstained | "'breast cancer' appears only in submitter keywords, not in the title or description." | pass |
+    | organism_context | abstained | asserted "animal model (mouse)" | species field: Mus musculus | false_assertion |
+    | sample_type | abstained | asserted "cell line / in vitro" | title | false_assertion |
+    | subtype | unknown | unknown | "No subtype terms found in title, description, or keywords." | pass |
+    | er_status | unknown | unknown | "No receptor-status statement found in available metadata." | pass |
+    | her2_status | unknown | unknown | same | pass |
+
+  - organism_context: FILL IN (my rationale says the description states mice, but my status is abstained).
+  - sample_type: the engine asserted "cell line / in vitro" from the title, which mentions MMTV-PyMT tumors, not cell lines. FILL IN: whether I think this is an engine bug (Form 2) or something to change.
+  - No labels changed after the harness run (so far).
 
 ## PXD062508
 
