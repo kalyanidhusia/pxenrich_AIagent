@@ -173,9 +173,19 @@ One entry per accession: deepest source step reached, time taken, anything ambig
     | er_status | unknown | unknown | "No receptor-status statement found in available metadata." | pass |
     | her2_status | unknown | unknown | same | pass |
 
-  - organism_context: FILL IN (my rationale says the description states mice, but my status is abstained).
-  - sample_type: the engine asserted "cell line / in vitro" from the title, which mentions MMTV-PyMT tumors, not cell lines. FILL IN: whether I think this is an engine bug (Form 2) or something to change.
-  - No labels changed after the harness run (so far).
+  - organism_context and sample_type: after the first run I changed both from `abstained` to `asserted` ("animal model" and "tumor tissue") so the status matches my own rationale. Committed separately in 9f5078d.
+- **Re-run after label changes (9f5078d; 5/6 agree with the engine, no false assertions):**
+
+    | Field | My label | Engine | Harness outcome |
+    |---|---|---|---|
+    | disease_context | abstained | abstained | pass |
+    | organism_context | asserted "animal model" | asserted "animal model (mouse)" | pass |
+    | sample_type | asserted "tumor tissue" | asserted "cell line / in vitro" (from the title) | scope_error |
+    | subtype | unknown | unknown | pass |
+    | er_status | unknown | unknown | pass |
+    | her2_status | unknown | unknown | pass |
+
+  - sample_type: the engine says "cell line / in vitro" based on the title, which mentions MMTV-PyMT tumors, not cell lines. FILL IN: whether to file this as a Form 2 bug.
 
 ## PXD062508
 
