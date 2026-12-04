@@ -131,10 +131,15 @@ One entry per accession: deepest source step reached, time taken, anything ambig
 
 ## PXD048700
 
-- **Deepest step reached:**
-- **Time taken:**
+- **Deepest step reached:** 2 (MassIVE page MSV000093890). No linked publication found yet.
+- **Time taken:** 40 minutes
+- **AI use:** asked Claude whether the MassIVE / ProteomeCentral pages count as valid sources (the dataset is marked "Non peer-reviewed") and how `unknown` differs from `abstained`. Claude also fixed two JSON syntax problems after I synced from my laptop: a tab character pasted from ProteomeCentral inside the organism_context quote, and a disease_context line that was accidentally deleted (restored as an empty placeholder). No labels or rationales were provided.
 - **Ambiguities / notes:**
-- **Changed my mind:**
+  - This dataset is hosted on MassIVE, not PRIDE, so step 2 is the MassIVE page.
+  - The title and description talk about ER+ breast cancer and endocrine therapy, but I could not find anything describing the actual samples that were measured (what they tested on).
+  - Most of this accession was done on my laptop and synced through my fork.
+- **Changed my mind (all before the first harness run):**
+  - At first I wasn't sure the page was a good source and considered marking all six fields `unknown`. After checking the rules (`unknown` is only for when no relevant evidence exists anywhere in the trail), I decided each field separately: abstained where the title/description mention the topic but don't describe the samples, unknown where I found nothing.
 
 ## PXD059164
 
