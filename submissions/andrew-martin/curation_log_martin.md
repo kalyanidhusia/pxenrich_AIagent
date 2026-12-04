@@ -185,12 +185,12 @@ One entry per accession: deepest source step reached, time taken, anything ambig
     | er_status | unknown | unknown | pass |
     | her2_status | unknown | unknown | pass |
 
-  - sample_type: the engine says "cell line / in vitro" based on the title, which mentions MMTV-PyMT tumors, not cell lines. FILL IN: whether to file this as a Form 2 bug.
+  - sample_type: the engine says "cell line / in vitro" based on the title, which mentions MMTV-PyMT tumors, not cell lines. 
 
 ## PXD062508
 
-- **Deepest step reached:**
-- **Time taken:**
+- **Deepest step reached:** 4
+- **Time taken:** 30 minutes
 - **Ambiguities / notes:**
 - **Changed my mind:**
 
