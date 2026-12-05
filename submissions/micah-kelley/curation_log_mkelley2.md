@@ -64,4 +64,22 @@
 - changed_my_mind: "No changes to recorded labels."
 - ai_use: "I chose the labels, found the quote, and supplied the rationales. AI provided repository links, explained field definitions, checked for a linked paper, and formatted and checked my JSON."
 
+### PXD062164
+- deepest_step_reached: 2
+- time_spent_min: 20
+- fields_decided_at: {disease_context: 2, organism_context: 1, sample_type: 1, subtype: 1, er_status: 1, her2_status: 1}
+- ambiguities: "The study investigates breast cancer progression. The mass spectrometry samples in this accession were exosomes from AC16 heart cells. I used the PRIDE Diseases entry for disease context and the ProteomeCentral description for the exosomes and their origin."
+- changed_my_mind: "I first considered breast cancer from the title, then chose cardiovascular system disease after checking the PRIDE properties and the source of the exosomes. I considered unknown for subtype and chose not_evaluable after checking whether the field applies to the material analyzed."
+- ai_use: "I chose the labels, selected the quotes, and supplied the rationales. AI found source links, explained the distinction between the study's focus and the samples in the accession, reviewed how the status definitions apply, and formatted and checked my JSON."
+
+### PXD073763
+- deepest_step_reached: 5
+- time_spent_min: 20
+- fields_decided_at: {disease_context: 2, organism_context: 1, sample_type: 2, subtype: 5, er_status: 5, her2_status: 5}
+- ambiguities: "The record lists two diseases and names two cell lines. The processing protocol describes both the flash-frozen pellets and the peptide fractions prepared from them. I used the pellet description for sample type. I did not find a specific subtype or ER or HER2 status for the breast cancer samples in the sources I checked."
+- changed_my_mind: "No changes to recorded labels."
+- ai_use: "I chose the labels, selected the source passages, and supplied the rationales. AI linked the sources, explained the sample preparation terms, pointed me to the cell-culture section of the paper, and formatted and checked my JSON."
+
 The first benchmark run was on November 16, before any label commit. The November 13 instructions directed local validation before submission. The November 19 protocol requires a commit before the first run.
+
+AI helped organize my notes for the reflection.
