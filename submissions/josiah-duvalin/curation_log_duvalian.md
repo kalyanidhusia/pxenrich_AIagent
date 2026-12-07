@@ -23,7 +23,7 @@
 - ai_use: "Asked Claude what HORMAD1 is. Asked Gemini how the samples were mainly processed. No lables or rationales AI-generated."
 
 ### PXD042971
-- deepest_step_reached: x
+- deepest_step_reached: 5
 - time_spent_min: 44
 - fields_decided_at: {disease_context: 1, organism_context: 2, sample_type: 5, subtype: 5, er_status: 5, her2_status: 5}
 - ambiguities: "None"
@@ -31,9 +31,17 @@
 - ai_use: "None"
 
 ### PXD046353
-- deepest_step_reached: x
+- deepest_step_reached: 5
 - time_spent_min: 29
 - fields_decided_at: {disease_context: 1, organism_context: 5, sample_type: 2, subtype: 1, er_status: 1, her2_status: 1}
 - ambiguities: "This accession is rather similar to the first calibration accession, but the method of study was slightly different. It seemed that these two accessions are part of a series of at least 3 studies. However, this didn't make any of the records explicitly ambiguious; I just observed and deemed interesting to note."
-- changed_my_mind: "At first I labeled the sample type as mAb since that was the subject of study, but then I realized that we're looking for the sample type that the mAbs are being tested on, so I changed the label to cell culture."
+- changed_my_mind: "N/A"
+- ai_use: "None"
+
+### PXD046652
+- deepest_step_reached: 4
+- time_spent_min: 56
+- fields_decided_at: {disease_context: 1, organism_context: 4, sample_type: 2, subtype: 2, er_status: 1, her2_status: 2}
+- ambiguities: "None"
+- changed_my_mind: ""
 - ai_use: "None"
