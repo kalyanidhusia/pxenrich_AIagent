@@ -21,3 +21,11 @@
 - ambiguities: "None"
 - changed_my_mind: ""
 - ai_use: "Asked Claude what HORMAD1 is. Asked Gemini how the samples were mainly processed. No lables or rationales AI-generated."
+
+### PXD042971
+- deepest_step_reached: x
+- time_spent_min: 44
+- fields_decided_at: {disease_context: 1, organism_context: 2, sample_type: 5, subtype: 5, er_status: 5, her2_status: 5}
+- ambiguities: "None"
+- changed_my_mind: "At first I labeled the sample type as mAb since that was the subject of study, but then I realized that we're looking for the sample type that the mAbs are being tested on, so I changed the label to cell culture."
+- ai_use: "None"
