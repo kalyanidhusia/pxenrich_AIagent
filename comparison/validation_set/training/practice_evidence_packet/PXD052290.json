@@ -1,0 +1,79 @@
+{
+  "accession": "PXD052290",
+  "source_metadata": {
+    "repository": "PRIDE",
+    "species": "Homo sapiens",
+    "instrument": "Orbitrap Fusion Lumos",
+    "title": "NF1-depleted ER+ breast cancers are differentially sensitive to CDK4/6 inhibitors",
+    "keywords": "CDK4, NF1, RAF, breast cancer, estrogen receptor, neurofibromin 1",
+    "announce_date": "2025-12-14"
+  },
+  "source_evidence": [
+    {
+      "source": "PRIDE API projectDescription",
+      "url": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD052290",
+      "section": "projectDescription",
+      "retrieved": "2026-12-03 by K. Dhusia (verbatim paste)",
+      "access_status": "verified",
+      "content": "Neurofibromin/NF1-depletion (NF1low) is associated with endocrine therapy resistance in approximately 20% of ER+/HER2– early-stage breast cancer but specific treatments for NF1low tumors are not established.  Proteogenomic analyses on ER+/HER2– breast cancer demonstrated that NF1low tumors exhibit elevated CDK4/6 activity.  NF1-silencing in cell lines promoted ER recruitment to CCND1, thus increasing cyclin-D1 levels.  Additionally, RAF is demonstrated to directly phosphorylate the CDK4 activation-loop (pT172) thus providing a direct connection between NF1 loss and an increase in CDK4 activity.  Consequently, NF1low cancer cells are differentially sensitive to a fulvestrant plus CDK4/6 inhibitor (CDK4/6i) combination, with cell-death induction in vitro, and durable tumor regressions in ER+ NF1low PDX models in vivo. Furthermore, NF1low ER+/HER2– tumors treated neoadjuvantly with 4 weeks of anastrozole exhibited a minimal reduction of a multigene mRNA proliferation score vs NF1high tumors but exhibited marked sensitivity to the subsequent addition of palbociclib.",
+      "evidence_class": "source_summary"
+    },
+    {
+      "source": "Linked publication (Sci Transl Med, doi:10.1126/scitranslmed.adq5492)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12697068/",
+      "section": "Data and materials availability",
+      "retrieved": "2026-12-06 (web fetch of stored copy dated 2026-10-25)",
+      "access_status": "verified (instructor-confirmed 2026-12-06)",
+      "evidence_class": "verbatim_quote",
+      "content": "All data associated with this study are present in the paper or supplementary materials. The MS data (Fig. 3D) have been deposited to the ProteomeXchange Consortium through the PRIDE partner repository, and the dataset identifier is PXD052290."
+    },
+    {
+      "source": "Linked publication (Sci Transl Med, doi:10.1126/scitranslmed.adq5492)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12697068/",
+      "section": "Figure 3 context (summary)",
+      "retrieved": "2026-12-06 (web fetch of stored copy dated 2026-10-25)",
+      "access_status": "verified",
+      "evidence_class": "source_summary",
+      "content": "Figure 3D presents the MS/MS spectrum of the phosphorylated T172 peptide, following the in vitro kinase assay (Fig. 3C) in which purified C-RAF and CDK4-cyclin D3 were co-incubated with 10 µM ATP."
+    },
+    {
+      "source": "PRIDE project page (instructor-verified)",
+      "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD052290",
+      "section": "Sample Processing Protocol",
+      "retrieved": "2026-12-06 by Dr. K. Dhusia (manual)",
+      "access_status": "verified",
+      "evidence_class": "source_summary",
+      "content": "The in-vitro reaction sample was subjected to SDS-PAGE (NuPAGE 10% Bis-Tris Gel, Invitrogen). The target band from SDS-PAGE gel was excised and processed for in-gel digestion using trypsin enzyme (Pierce 90058). The tryptic peptides were resuspended in 15 µL of loading solution (5% methanol containing 0.1% formic acid) and analyzed using nanoLC1200 system coupled to Orbitrap Fusion Lumos mass spectrometer (Thermo Scientific, San Jose, CA)",
+      "normalization_note": "Instructor-pasted text contained 15l (a private-use glyph in the unit). Unit rendered here as 15 µL; this normalized excerpt is not classified as a verbatim quote."
+    },
+    {
+      "source": "PRIDE project page (instructor-verified)",
+      "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD052290",
+      "section": "File listing",
+      "retrieved": "2026-12-06 by Dr. K. Dhusia (manual)",
+      "access_status": "verified",
+      "evidence_class": "source_summary",
+      "content": "Deposited files: 54134_1_MSPCL_1174_CDK4_phospho_lower_band (.raw/.msf/PSMs.txt) and 54134_2_MSPCL_1174_CDK4_phospho_upper_band (.raw/.msf/PSMs.txt) plus PXD052290_community_annotated.sdrf.tsv. Raw filenames identify upper/lower-band CDK4 phosphorylation measurements from the gel."
+    },
+    {
+      "source": "Publication Fig. 3 legend (instructor-verified)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12697068/",
+      "section": "Figure 3C-D legend",
+      "retrieved": "2026-12-06 by Dr. K. Dhusia (manual)",
+      "access_status": "verified",
+      "evidence_class": "verbatim_quote",
+      "content": "(C) Purified C-RAF and CDK4-cyclin D3 were co-incubated in the presence of 10 μM ATP... (D) A representative tandem mass spectrometry (MS/MS) spectrum of the phosphorylated peptide containing T172... The T172 phosphorylated peptide was the top hit, with 4 peptide spectrum matches (PSMs), Mascot IonScore of 71 and 62 (oxidized)..."
+    },
+    {
+      "source": "Publication supplementary materials",
+      "url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC12697068&type=FILE&fileName=NIHMS2119824-supplement-Suppl__Info.pdf&mimeType=application/pdf&version=1&pmc_pageType=supp&pmc_domain=nihpa",
+      "section": "Supplementary Methods (located)",
+      "retrieved": "2026-12-06",
+      "access_status": "LOCATED but not independently inspected",
+      "evidence_class": "unavailable",
+      "content": "(supplementary PDF/XLSX located via EuropePMC links; contents not independently inspected)"
+    }
+  ],
+  "record_built": "2026-12-06",
+  "builder_note": "source_evidence items carry evidence_class: verbatim_quote | source_summary | synthetic | unavailable."
+}

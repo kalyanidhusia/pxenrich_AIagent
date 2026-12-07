@@ -1,0 +1,24 @@
+{
+  "accession": "PXD9TEST01 (SYNTHETIC - NOT A REAL ACCESSION)",
+  "source_metadata": {
+    "repository": "(simulated)",
+    "species": "(unavailable)",
+    "instrument": "(unavailable)",
+    "title": "(simulated retrieval failure)",
+    "keywords": "(unavailable)",
+    "announce_date": "(unavailable)"
+  },
+  "source_evidence": [
+    {
+      "source": "synthetic training construct",
+      "url": "(none)",
+      "section": "(none)",
+      "retrieved": "2026-12-06",
+      "access_status": "synthetic by construction",
+      "content": "Simulates an accession where the live PRIDE page, ProteomeCentral record, AND frozen local record are all unavailable (simulated '503 Service Unavailable'). Corresponds to no real dataset.",
+      "evidence_class": "synthetic"
+    }
+  ],
+  "record_built": "2026-12-06",
+  "builder_note": "source_evidence items carry evidence_class: verbatim_quote | source_summary | synthetic | unavailable."
+}

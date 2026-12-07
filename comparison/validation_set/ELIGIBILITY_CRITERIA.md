@@ -126,3 +126,52 @@ produce byte-identical:
 
 - eligible accession list;
 - selected validation set.
+
+
+---
+
+> **CLARIFICATION 2026-12-06** (appended; no prior text altered, no prior decision changed)
+>
+> **(a) Unresolved reviews.** `final_eligibility` admits a third value,
+> **`unresolved`**, for records whose biological scope cannot be established
+> (biological_review of `uncertain` or `source_unavailable`). Unresolved
+> records are not eligible for sampling unless subsequently adjudicated to `yes`.
+>
+> **(b) Publication consultation and precedence.** Biological eligibility
+> review may and should consult the linked publication's **Methods** and
+> **Data/Materials Availability** statements to determine what material the
+> DEPOSIT itself contains. Where the Data Availability statement identifies the
+> specific deposited experiment, that identification takes precedence over the
+> repository description's broader study framing.
+>
+> **(c) Accession-specific publication discovery.** The absence of a linked
+> publication in a repository record or mirror is not evidence that no
+> publication exists. Reviewers and adjudicators may locate the associated
+> publication by searching on the dataset title, submitters, or accession;
+> any publication so used must be identified by DOI/PMCID in the evidence.
+>
+> **(d) Permitted secondary evidence sources.** When the live PRIDE page is
+> unavailable, review proceeds in fallback order: frozen local review record,
+> then ProteomeCentral; established mirrors (e.g., OmicsDI) may serve as
+> secondary evidence but never override clearer PRIDE or publication evidence.
+> `source_unavailable` applies only after all permitted sources fail.
+>
+> **(e) Mixed-cohort rule.** A dataset containing both breast-cancer and
+> non-breast-cancer material is eligible when the breast-cancer material is
+> explicitly identifiable (e.g., by named cell line or labeled sample group);
+> it is `unresolved` when the groups cannot be distinguished from permitted
+> evidence. Indistinguishability, not multiplicity, is the bar for unresolved.
+>
+> **(f) Training exposure and study-family exclusions.** Accessions recorded in
+> `training_exposed_register.tsv` (SOP worked examples, demonstration video,
+> practice cases), and companion/related deposits from the same study, are
+> excluded from the final validation cohort regardless of biological
+> eligibility.
+>
+> **(g) Pre-sampling requirements.** The final deterministic selector MUST
+> programmatically enforce (f) and the criteria's existing exclusions, fail
+> loudly when the register is missing, and record in its provenance output
+> which accessions each rule removed. Registration alone does not implement
+> exclusion.
+>
+> Approved by Dr. Kalyani Dhusia on 2026-12-06.
