@@ -3,7 +3,7 @@
 - time_spent_min: ~70
 - fields_decided_at: {disease_context: 1, organism_context: 5, sample_type: 2, subtype: 1, er_status: 1, her2_status: 1}
 - ambiguities: "Steps 1-4 suggested just human organisms, but Step 5 mentioned xenographs multiple times. Not sure if the lack of ER or HER2 mentioned anywhere makes it non-evaluable, and if the step for that decision would be Step 5."
-- changed_my_mind: "Misunderstood domain of sample_type and initially labeled it as 'Homo sapien.' Relabeled as 'cell line.'"
+- changed_my_mind: "Misunderstood domain of sample_type and initially labeled it as 'Homo sapien.' Relabeled as 'cell line.' Originally labeled er_status and her2_status as non_evaluable since they weren't explicitlty mentioned, but realized that they can be safely inferred 'asserted: negative' by TNBC, which is a crucial part of the study."
 - ai_use: "Asked Claude to clarify what 'ER' in 'mitochondria-ER' meant; discovered it wasn't estrogen receptors but rather endoplasmic reticulum. No labels or rationales AI-generated."
 
 ### PXD037256
@@ -27,5 +27,13 @@
 - time_spent_min: 44
 - fields_decided_at: {disease_context: 1, organism_context: 2, sample_type: 5, subtype: 5, er_status: 5, her2_status: 5}
 - ambiguities: "None"
+- changed_my_mind: "At first I labeled the sample type as mAb since that was the subject of study, but then I realized that we're looking for the sample type that the mAbs are being tested on, so I changed the label to cell culture."
+- ai_use: "None"
+
+### PXD046353
+- deepest_step_reached: x
+- time_spent_min: 29
+- fields_decided_at: {disease_context: 1, organism_context: 5, sample_type: 2, subtype: 1, er_status: 1, her2_status: 1}
+- ambiguities: "This accession is rather similar to the first calibration accession, but the method of study was slightly different. It seemed that these two accessions are part of a series of at least 3 studies. However, this didn't make any of the records explicitly ambiguious; I just observed and deemed interesting to note."
 - changed_my_mind: "At first I labeled the sample type as mAb since that was the subject of study, but then I realized that we're looking for the sample type that the mAbs are being tested on, so I changed the label to cell culture."
 - ai_use: "None"
