@@ -1,0 +1,30 @@
+{
+  "purpose": "pxEnrich independent validation cohort eligibility screening",
+  "frozen_date": "2026-12-06",
+  "branch": "validation-set-selection",
+  "working_commit_before_freeze": "bbb86ee14ad17b8aad0c6dd39e3a67899e15b68d",
+  "origin_main_commit_used_for_prior_use_scan": "735260d93037aae7cf242f24f64e0fda88e494c6",
+  "python": "3.10.20 | packaged by conda-forge | (main, Jun 11 2026, 04:02:47) [Clang 19.1.7 ]",
+  "platform": "macOS-26.6.2-x86_64-i386-64bit",
+  "requests_version": "2.34.2",
+  "proteomecentral_query": "breast cancer",
+  "primary_repository": "PRIDE",
+  "random_seed_reserved_for_final_sampling": 20261206,
+  "target_validation_pxds": 12,
+  "candidate_records_from_live_query": 311,
+  "candidates_after_mechanical_filter_requiring_biological_review": 212,
+  "pride_records_fetched_successfully": 211,
+  "pride_api_gaps": 1,
+  "prescreen_counts": {
+    "likely_include": 165,
+    "manual_review": 46,
+    "source_api_gap": 1
+  },
+  "reproducibility_check": {
+    "candidate_manifest_sha256": "e5b5310e4b1cfc15736a4414a70ee4588b408e7b8deed8cbd547e3e943d1ccba",
+    "pride_eligibility_snapshot_sha256": "a2f76405913db11f315dffd8dc51c42db2f6f4607e723801b289eff68deb849d",
+    "eligibility_review_queue_sha256": "15adceb6a82c89e69b2ac3d8c936fa66cbed99775c3fd5bd1653a9477362bc42",
+    "offline_rebuild_identical": true
+  },
+  "important_note": "No pxEnrich, HAMLET, sdrf-skills, or direct-LLM outputs from candidate validation accessions were used for eligibility screening."
+}

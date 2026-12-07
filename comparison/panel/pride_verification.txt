@@ -1,0 +1,20 @@
+== PXD030304
+PRIDE | PXD030304 | Pan-cancer proteomic map of 949 human cell lines (ProCan-DepMapSanger)
+== PXD018830
+PRIDE | PXD018830 | DIA-MS analysis of 21 breast cancer tissues
+== PXD042941
+PRIDE | PXD042941 | Antisense oligonucleotide-mediated inclusion of the TRA2β ultraconserved poison exon induc
+== PXD007721
+PRIDE | PXD007721 | Characterization of syntenin knockout exosomes from 4T1 murine breast cancer cells
+== PXD000561
+PRIDE | PXD000561 | A draft map of the human proteome
+== PXD010154
+PRIDE | PXD010154 | A deep proteome and transcriptome abundance atlas of 29 healthy human tissues
+== PXD016999
+PRIDE | PXD016999 | A Quantitative Proteome Map of the Human Body
+== PXD002934
+PRIDE | PXD002934 | Cell surface proteomic map of HIV infection reveals antagonism of amino acid metabolism by
+== PXD014145
+PRIDE | PXD014145 | Depletion of histone methyltransferase KMT9 inhibits lung cancer cell proliferation by ind
+== PXD084802
+PRIDE | NON-JSON RESPONSE
