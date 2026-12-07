@@ -13,3 +13,11 @@
 - ambiguities: "No real ambiguities; I just need more practice and a clear definition of the domains of each field's `expected_value`"
 - changed_my_mind: "Conflated organism_context with sample_type and labled it 'mixed:cell line and organoid'; relabeled them 'asserted:H460 and MCF7.'"
 - ai_use: "Asked Claude what H460 and MCF7 are. No labels or rationales AI-generated."
+
+### PXD023666
+- deepest_step_reached: 5
+- time_spent_min: 50
+- fields_decided_at: {disease_context: 2, organism_context: 5, sample_type: 2, subtype: 2, er_status: 2, her2_status: 2}
+- ambiguities: "None"
+- changed_my_mind: ""
+- ai_use: "Asked Claude what HORMAD1 is. Asked Gemini how the samples were mainly processed. No lables or rationales AI-generated."
