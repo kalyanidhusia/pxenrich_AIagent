@@ -1,0 +1,24 @@
+{
+  "accession": "PXD074833",
+  "source_metadata": {
+    "repository": "iProX (NOT PRIDE)",
+    "species": "Nesolagus netscheri (rabbit)",
+    "instrument": "Q Exactive",
+    "title": "Rabbit Lymphoid Proteomics Data",
+    "keywords": "IgM protein, breast cancer, lymph node metastasis, sentinel lymph node",
+    "announce_date": "2026-09-29"
+  },
+  "source_evidence": [
+    {
+      "source": "pxEnrich frozen seed record + PR #20 candidate manifest",
+      "url": "(repo: data/seed/seed_datasets.json; comparison/validation_set/candidate_manifest.tsv)",
+      "section": "mechanical_status",
+      "retrieved": "2026-12-06",
+      "access_status": "verified (committed repo data)",
+      "content": "candidate_manifest.tsv: mechanical_status = exclude_non_pride. Stage-1 mechanical screening removes this accession before human biological review.",
+      "evidence_class": "source_summary"
+    }
+  ],
+  "record_built": "2026-12-06",
+  "builder_note": "source_evidence items carry evidence_class: verbatim_quote | source_summary | synthetic | unavailable."
+}

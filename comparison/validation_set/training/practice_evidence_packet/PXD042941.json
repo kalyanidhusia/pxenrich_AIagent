@@ -1,0 +1,33 @@
+{
+  "accession": "PXD042941",
+  "source_metadata": {
+    "repository": "PRIDE",
+    "species": "Homo sapiens",
+    "instrument": "(blank in mirror)",
+    "title": "Antisense oligonucleotide-mediated inclusion of the TRA2β ultraconserved poison exon induces the expression of a lncRNA with anti-tumor effects",
+    "keywords": "breast cancer, triple negative breast cancer, patient-derived xenograft (submitter keywords)",
+    "announce_date": "(see PRIDE)"
+  },
+  "source_evidence": [
+    {
+      "source": "OmicsDI mirror of PRIDE record",
+      "url": "https://www.omicsdi.org/dataset/pride/PXD042941",
+      "section": "abstract + sample fields",
+      "retrieved": "2026-12-06",
+      "access_status": "verified (summary)",
+      "content": "ASOs targeting a TRA2β poison exon knock down TRA2β and raise poison-exon lncRNA levels with anti-tumor effects; efficacy reported in 3D organoid and PDX models. Tissue: 'Cell Culture'. Diseases listed: brain glioblastoma multiforme AND breast cancer. The MIRROR shows no linked publication.",
+      "evidence_class": "source_summary"
+    },
+    {
+      "source": "Associated publication (Nature Communications 2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11829967/",
+      "section": "Data Availability",
+      "retrieved": "2026-12-06",
+      "access_status": "verified",
+      "content": "'Mass spectrometry proteomics data from MDA-MB231 or U87MG cells treated with either ASO-CTL or ASO-1570' were deposited to ProteomeXchange via PRIDE under accession PXD042941.",
+      "evidence_class": "source_summary"
+    }
+  ],
+  "record_built": "2026-12-06",
+  "builder_note": "source_evidence items carry evidence_class: verbatim_quote | source_summary | synthetic | unavailable."
+}

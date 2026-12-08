@@ -66,13 +66,13 @@ One folder per student. Submit by **pull request** — never commit to `main` di
 Training ─▶ Quiz ─▶ Calibration ─▶ Full benchmark ─▶ Adjudication ─▶ v1.0 ─▶ 📄 Publication
 ```
 
-**Team progress:** `██████████████░░░░░░` **5 / 7** in the adjudication queue
+**Team progress:** `█████████████████░░░` **6 / 7** in the adjudication queue
 
 | Curator | Status |
 | :--- | :--- |
 | Andrew Martin | ✅ in the adjudication queue — great work! |
 | Ben Nance | 🌱 in progress |
-| Colson Sipe | 🌱 in progress |
+| Colson Sipe | ✅ in the adjudication queue — great work! |
 | Josiah Duvalin | ✅ in the adjudication queue — great work! |
 | Micah Kelley | ✅ in the adjudication queue — great work! |
 | Nathanael Williams | ✅ in the adjudication queue — great work! |
