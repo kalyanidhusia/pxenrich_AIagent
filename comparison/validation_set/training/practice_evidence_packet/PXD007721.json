@@ -1,0 +1,24 @@
+{
+  "accession": "PXD007721",
+  "source_metadata": {
+    "repository": "PRIDE",
+    "species": "Bos taurus, Mus musculus",
+    "instrument": "Q Exactive",
+    "title": "Characterization of syntenin knockout exosomes from 4T1 murine breast cancer cells",
+    "keywords": "CRISPR/Cas9, Exosomes, breast cancer, syntenin",
+    "announce_date": "2025-08-24"
+  },
+  "source_evidence": [
+    {
+      "source": "OmicsDI mirror of PRIDE record",
+      "url": "https://www.omicsdi.org/dataset/pride/PXD007721",
+      "section": "abstract + sample fields",
+      "retrieved": "2026-12-06",
+      "access_status": "verified (summary; verbatim text on PRIDE page - verify locally)",
+      "content": "Study compares exosomes from wildtype 4T1 murine breast cancer cells (syntenin-high) with exosomes from two syntenin CRISPR/Cas9 knockout clones, to identify tumor-supporting factors on breast-cancer exosomes regulated by syntenin. Exosomes isolated by differential ultracentrifugation from cell-culture supernatants; label-free mass spectrometry. Disease listed: breast cancer. No publication linked on the mirror.",
+      "evidence_class": "source_summary"
+    }
+  ],
+  "record_built": "2026-12-06",
+  "builder_note": "source_evidence items carry evidence_class: verbatim_quote | source_summary | synthetic | unavailable."
+}

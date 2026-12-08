@@ -1,0 +1,24 @@
+{
+  "accession": "PXD037256",
+  "source_metadata": {
+    "repository": "PRIDE",
+    "species": "Homo sapiens",
+    "instrument": "Q Exactive",
+    "title": "Proteomic analysis of H460 and MCF7 cell lines grown in 2D and 3D culture conditions",
+    "keywords": "breast cancer, glucose metabolism, lung cancer, metastasis, tumor spheroids",
+    "announce_date": "2025-01-20"
+  },
+  "source_evidence": [
+    {
+      "source": "OmicsDI mirror of PRIDE record",
+      "url": "https://www.omicsdi.org/dataset/pride/PXD037256",
+      "section": "abstract + sample fields",
+      "retrieved": "2026-12-06",
+      "access_status": "verified (summary; verbatim text on PRIDE page - verify locally)",
+      "content": "Proteomic profiles of H460 (lung cancer) and MCF7 (breast cancer) 3D tumor spheroids compared with matched 2D cultures; spheroids grown in standard serum-free medium or low-serum (2% FBS) nutrient-restricted medium. Sample type: permanent cell lines. Conditions: 2D, 3D standard medium, 3D FBSlow. No publication linked on the mirror.",
+      "evidence_class": "source_summary"
+    }
+  ],
+  "record_built": "2026-12-06",
+  "builder_note": "source_evidence items carry evidence_class: verbatim_quote | source_summary | synthetic | unavailable."
+}
