@@ -55,9 +55,17 @@
 - ai_use: "Asked Gemini what the Mus musculus organism is, as seen in the SDRF; learned that it was a mouse, which I suspected from the description of the study. No labels or rationales AI-generated."
 
 ### PXD056499
-- deepest_step_reached: x
+- deepest_step_reached: 5
 - time_spent_min: 45
 - fields_decided_at: {disease_context: 1, organism_context: 5, sample_type: 5, subtype: 5, er_status: 5, her2_status: 5}
+- ambiguities: "None"
+- changed_my_mind: "no"
+- ai_use: "None"
+
+### PXD066045
+- deepest_step_reached: 5
+- time_spent_min: 76
+- fields_decided_at: {disease_context: 2, organism_context: 5, sample_type: 5, subtype: 5, er_status: 5, her2_status: 5}
 - ambiguities: "None"
 - changed_my_mind: "no"
 - ai_use: "None"
