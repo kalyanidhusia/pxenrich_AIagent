@@ -41,7 +41,7 @@
 ### PXD046652
 - deepest_step_reached: 4
 - time_spent_min: 56
-- fields_decided_at: {disease_context: 1, organism_context: 4, sample_type: 2, subtype: 2, er_status: 1, her2_status: 2}
+- fields_decided_at: {disease_context: 1, organism_context: 4, sample_type: 2, subtype: 2, er_status: 1, her2_status: unknown}
 - ambiguities: "None"
 - changed_my_mind: ""
 - ai_use: "None"
@@ -66,6 +66,14 @@
 - deepest_step_reached: 5
 - time_spent_min: 76
 - fields_decided_at: {disease_context: 2, organism_context: 5, sample_type: 5, subtype: 5, er_status: 5, her2_status: 5}
+- ambiguities: "None"
+- changed_my_mind: "no"
+- ai_use: "None"
+
+### PXD067744
+- deepest_step_reached: 5
+- time_spent_min: 76
+- fields_decided_at: {disease_context: 1, organism_context: 2, sample_type: 2, subtype: unknown, er_status: unknown, her2_status: unknown}
 - ambiguities: "None"
 - changed_my_mind: "no"
 - ai_use: "None"
