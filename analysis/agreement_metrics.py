@@ -224,7 +224,12 @@ def fleiss_kappa(matrix: pd.DataFrame) -> dict:
     P_bar = P_i.mean()
     p_j = counts.sum(axis=0) / counts.sum()
     P_e = float(np.square(p_j).sum())
-    kappa = (P_bar - P_e) / (1 - P_e) if P_e < 1 else 1.0
+    if P_e >= 1.0:
+        return {"kappa": None, "P_bar": round(float(P_bar), 3), "P_e": 1.0,
+                "n_raters": n, "scope": scope,
+                "reason": "kappa undefined: all ratings fall in a single category "
+                          "(no chance variation); report percent agreement instead"}
+    kappa = (P_bar - P_e) / (1 - P_e)
     return {"kappa": round(float(kappa), 3), "P_bar": round(float(P_bar), 3),
             "P_e": round(P_e, 3), "n_raters": n, "scope": scope}
 
