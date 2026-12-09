@@ -43,11 +43,40 @@ def test_engine_missing_separated():
     out = adj.diagnostic_stratification(df, eng)
     assert out["engine_output_missing"]["n_records"] == 1
 
-def test_adjudication_table_never_overwrites(tmp_path):
+def _empty_df():
+    return pd.DataFrame([], columns=["curator_folder", "accession", "field",
+                                     "status", "value", "is_valid", "is_placeholder"])
+
+def test_decisions_created_once_autogen_refreshed(tmp_path):
+    m = pd.DataFrame({"a": ["asserted"] * 12, "b": ["asserted"] * 12}, index=ITEMS)
+    eng = pd.DataFrame(columns=["accession", "field", "engine_status", "engine_value"])
+    _, a1 = adj.full_adjudication_table(m, eng, _empty_df(), out_dir=str(tmp_path))
+    dec = os.path.join(str(tmp_path), "calibration_adjudication_DECISIONS.csv")
+    open(dec, "a").write("INSTRUCTOR_EDIT\n")
+    _, a2 = adj.full_adjudication_table(m, eng, _empty_df(), out_dir=str(tmp_path))
+    assert a1 == a2 and a1.endswith(".AUTOGEN.csv")
+    assert "INSTRUCTOR_EDIT" in open(dec).read()
+
+def test_single_rater_items_flagged_insufficient(tmp_path):
     m = pd.DataFrame({"a": ["asserted"] * 12}, index=ITEMS)
     eng = pd.DataFrame(columns=["accession", "field", "engine_status", "engine_value"])
-    df = pd.DataFrame([], columns=["curator_folder", "accession", "field", "status",
-                                   "value", "is_valid", "is_placeholder"])
-    _, p1 = adj.full_adjudication_table(m, eng, df, out_dir=str(tmp_path))
-    _, p2 = adj.full_adjudication_table(m, eng, df, out_dir=str(tmp_path))
-    assert p1 != p2 and p2.endswith(".NEW.csv") and os.path.exists(p1)
+    table, _ = adj.full_adjudication_table(m, eng, _empty_df(), out_dir=str(tmp_path))
+    assert set(table["row_type"]) == {"insufficient_ratings"}
+
+def test_leave_one_out_is_anonymized():
+    m = pd.DataFrame({"alpha": ["asserted"] * 6 + ["unknown"] * 6,
+                      "beta": ["asserted"] * 6 + ["unknown"] * 5 + ["abstained"],
+                      "gamma": ["asserted"] * 5 + ["unknown"] * 7}, index=ITEMS)
+    out = adj.leave_one_out(m)
+    assert set(out["excluded_label -> result"]) == {"R1", "R2", "R3"}
+    assert not any(n in str(out) for n in ("alpha", "beta", "gamma"))
+
+def test_duplicate_gate_requires_explicit_resolution(tmp_path):
+    from run_adjudication import unresolved_duplicates
+    dups = [{"curator": "x", "accession": "PXD1", "field": "subtype"}]
+    rp = os.path.join(str(tmp_path), "res.tsv")
+    assert len(unresolved_duplicates(dups, rp)) == 1          # no file
+    open(rp, "w").write("x\tPXD1\tsubtype\t\n")
+    assert len(unresolved_duplicates(dups, rp)) == 1          # empty resolution
+    open(rp, "w").write("x\tPXD1\tsubtype\tkeep last judgment\n")
+    assert len(unresolved_duplicates(dups, rp)) == 0          # explicit resolution
