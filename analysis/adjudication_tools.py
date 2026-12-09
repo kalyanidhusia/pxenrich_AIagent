@@ -51,13 +51,15 @@ def full_adjudication_table(matrix: pd.DataFrame, engine: pd.DataFrame,
         e = eng.loc[item] if eng is not None and item in eng.index else None
         status_disagree = labels.nunique() > 1
         value_disagree = len(values) > 1
-        row_type = ("status_disagreement" if status_disagree
+        n_r = int(labels.notna().sum())
+        row_type = ("insufficient_ratings" if n_r < 2
+                    else "status_disagreement" if status_disagree
                     else "value_variants_only" if value_disagree
                     else "unanimous_confirm")
         rows.append({
             "accession": acc, "field": field, "row_type": row_type,
             **{c: labels.get(c, "") for c in matrix.columns},
-            "n_raters": int(labels.notna().sum()),
+            "n_raters": n_r,
             "n_distinct_status": int(labels.nunique()),
             "distinct_values": "; ".join(values),
             "engine_status": "ENGINE_OUTPUT_MISSING" if e is None else e["engine_status"],
@@ -66,13 +68,15 @@ def full_adjudication_table(matrix: pd.DataFrame, engine: pd.DataFrame,
             "error_tags": "", "form3_rationale": "", "adjudicator": "", "date": ""})
     out = pd.DataFrame(rows)
     os.makedirs(out_dir, exist_ok=True)
-    path = os.path.join(out_dir, "calibration_adjudication_table.csv")
-    if os.path.exists(path):  # never overwrite completed instructor decisions
-        path = path.replace(".csv", ".NEW.csv")
-        print(f"WARNING: existing adjudication table found - writing {path} instead; "
-              f"merge manually, the original was NOT touched")
-    out.to_csv(path, index=False)
-    return out, path
+    auto = os.path.join(out_dir, "calibration_adjudication_table.AUTOGEN.csv")
+    out.to_csv(auto, index=False)
+    decisions = os.path.join(out_dir, "calibration_adjudication_DECISIONS.csv")
+    if not os.path.exists(decisions):
+        out.to_csv(decisions, index=False)
+        print(f"instructor decisions file created (fill this one): {decisions}")
+    else:
+        print(f"instructor decisions file untouched: {decisions}")
+    return out, auto
 
 
 # ---- 5. Deviation-sensitivity analysis (flags stay local & uncommitted) ----
@@ -125,3 +129,24 @@ def diagnostic_stratification(df: pd.DataFrame, engine: pd.DataFrame) -> dict:
                 "n_records": int(len(missing)),
                 "items": sorted({(r.accession, r.field)
                                  for r in missing.itertuples()})}}
+
+
+def leave_one_out(matrix: pd.DataFrame) -> dict:
+    """Kappa excluding each complete rater in turn. Exports use anonymous
+    R# labels; the identity map is written only to the gitignored output dir."""
+    complete = sorted(c for c in matrix.columns if matrix[c].notna().all())
+    mapping = {c: f"R{i+1}" for i, c in enumerate(complete)}
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
+    with open(os.path.join(OUTPUT_DIR, "loo_identity_map_local.tsv"), "w") as fh:
+        fh.write("# LOCAL ONLY - never commit.\n")
+        for c, r in mapping.items():
+            fh.write(f"{r}\t{c}\n")
+    out = {}
+    for c in complete:
+        kept = [x for x in complete if x != c]
+        res = (fleiss_kappa(matrix[kept]) if len(kept) >= 2
+               else {"kappa": None, "reason": "fewer than 2 remaining raters"})
+        out[mapping[c]] = {"kappa": res.get("kappa"), "n_raters": len(kept),
+                           "reason": res.get("reason", "")}
+    return {"excluded_label -> result": out,
+            "note": "anonymous labels; mapping only in loo_identity_map_local.tsv"}
