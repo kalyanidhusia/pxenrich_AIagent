@@ -155,3 +155,7 @@ treatment, interpret personal medical records, or replace clinical care.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Funding
+
+Supported by the Arkansas INBRE program, with a grant from the National Institute of General Medical Sciences (NIGMS), P20 GM103429, of the National Institutes of Health.

@@ -13,3 +13,5 @@ data/*.db
 # Validation workflow transient files
 comparison/validation_set/*.log
 comparison/validation_set/__pycache__/
+
+.DS_Store
