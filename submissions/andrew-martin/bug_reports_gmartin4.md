@@ -63,3 +63,13 @@ One entry per confirmed disagreement where I believe my label is right and the e
 - source_step: 1
 - why_the_engine_is_wrong: "should be mixed due to the fact that there are two raw files that mention breast and brain cancer cell lines"
 - suggested_rule_fix (optional): 
+
+### BUG-gmartin4-07
+- accession: PXD045048
+- field: sample_type
+- engine_said: "unknown" (note: "No sample-type terms found in available metadata.")
+- my_label: "asserted: cell line"
+- my_evidence_quote: "Whole-cell extracts of 4T1-AKR1B1 and 4T1-GFP cells were prepared in biological triplicates."
+- source_step: 2
+- why_the_engine_is_wrong: The engine never looked into the PRIDE data set so it did not see the information I was using for the JSON accession.
+- suggested_rule_fix (optional): 
