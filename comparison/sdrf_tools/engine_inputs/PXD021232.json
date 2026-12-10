@@ -1,0 +1,130 @@
+{
+  "accession" : "PXD021232",
+  "title" : "Cancer-cell-secreted miR-122 suppresses O-GlcNAcylation to promote muscle proteolysis",
+  "additionalAttributes" : [ ],
+  "projectDescription" : "Decline in skeletal muscle mass and lower muscular strength are prognostic factors in advanced human cancers. We found that breast cancer suppressed O-linked N-acetylglucosamine (O-GlcNAc) protein modification in skeletal muscle through extracellular-vesicle-encapsulated miR-122 that targeted O-GlcNAc transferase (OGT). Specifically, O-GlcNAcylation of ryanodine receptor 1 (RYR1) Ca2+ release channel competed with NEK10-mediated phosphorylation and increased K48-linked ubiquitination and proteasomal degradation, whereas O-GlcNAcylation of sarco/endoplasmic reticulum Ca2+-ATPase (SERCA3) increased K63-linked ubiquitination and elevated protein level. Muscular protein O-GlcNAcylation was regulated by hypoxia and lactate through HIF1A-dependent OGT promoter activation, and elevated after exercise. Suppressed O-GlcNAcylation in the setting of cancer, especially through increased RYR1 protein, led to Ca2+ leak and calpain protease activation to trigger myofibrillar protein cleavage. This was associated with reduced skeletal muscle mass and contractility in tumor-bearing mice. Our findings link O-GlcNAcylation to muscular protein homeostasis and contractility, and reveal a mechanism of cancer-associated muscle dysregulation.",
+  "sampleProcessingProtocol" : "To identify proteins with O-GlcNAcylation modification, 10 mg of GA from tumor-free or MDA-MB-231 tumor-bearing mice were lysed in ice-cold tissue lysis buffer. Insoluble proteins were removed by centrifugation at 18,000 g for 10 min at 4 °C, and the supernatant was incubated overnight with CTD110.6 antibody conjugated to dynabeads (Dynabeads® antibody coupling kit; Thermo Fisher Scientific). The beads were washed in PBS and subjected to peptide digestion and MS. To characterize the PTMs of RYR1, C2C12 myotubes transfected with control siRNA or siOGT were lysed in the cell lysis buffer described above, and the protein extract was immunoprecipitated by RYR1 antibody conjugated to dynabeads. Proteins on the beads were separated by SDS-PAGE, bands on the gel were visualized by silver staining (SilverQuest™ silver staining kit; Thermo Fisher Scientific), and a region of gel containing proteins of >250 kDa was cut for in-gel digestion and MS.",
+  "dataProcessingProtocol" : "Peaks 8.5, mouse swissprot datbase, all possible PTM in the datbase were included in the searches.",
+  "projectTags" : [ "Biology/disease-driven human proteome project (b/d-hpp)", "Human proteome project" ],
+  "keywords" : [ "Mouse cancer glycosylation" ],
+  "doi" : "",
+  "submissionType" : "PARTIAL",
+  "license" : "Creative Commons Public Domain (CC0)",
+  "submissionDate" : "2020-09-01",
+  "publicationDate" : "2023-03-10",
+  "submitters" : [ {
+    "title" : "Dr",
+    "firstName" : "Majid",
+    "lastName" : "Ghassemian",
+    "identifier" : "3710197",
+    "affiliation" : "Scientist",
+    "email" : "mghassem@ucsd.edu",
+    "country" : "United States",
+    "orcid" : "0000-0003-1026-5152",
+    "name" : "Majid Ghassemian",
+    "id" : "3710197"
+  } ],
+  "labPIs" : [ {
+    "title" : "Dr",
+    "firstName" : "Emily",
+    "lastName" : "Wang1",
+    "identifier" : "214940100",
+    "affiliation" : "1Department of Pathology; University of California San Diego; La Jolla, CA 92093; USA",
+    "email" : "emilywang@ucsd.edu",
+    "country" : "",
+    "orcid" : "",
+    "name" : "Emily Wang1",
+    "id" : "214940100"
+  } ],
+  "instruments" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "MS",
+    "accession" : "MS:1002732",
+    "name" : "Orbitrap Fusion Lumos"
+  } ],
+  "softwares" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "MS",
+    "accession" : "MS:1001583",
+    "name" : "MaxQuant"
+  } ],
+  "experimentTypes" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000429",
+    "name" : "Shotgun proteomics"
+  } ],
+  "quantificationMethods" : [ ],
+  "countries" : [ "United States" ],
+  "sampleAttributes" : [ {
+    "@type" : "Tuple",
+    "key" : {
+      "cvLabel" : "EFO",
+      "accession" : "EFO:0000635",
+      "name" : "organism part"
+    },
+    "value" : [ {
+      "cvLabel" : "BTO",
+      "accession" : "BTO:0000214",
+      "name" : "cell culture"
+    } ]
+  }, {
+    "@type" : "Tuple",
+    "key" : {
+      "cvLabel" : "EFO",
+      "accession" : "OBI:0100026",
+      "name" : "organism"
+    },
+    "value" : [ {
+      "cvLabel" : "NEWT",
+      "accession" : "NEWT:10090",
+      "name" : "Mus musculus (Mouse)"
+    } ]
+  }, {
+    "@type" : "Tuple",
+    "key" : {
+      "cvLabel" : "EFO",
+      "accession" : "EFO:0000408",
+      "name" : "disease"
+    },
+    "value" : [ {
+      "cvLabel" : "DOID",
+      "accession" : "DOID:0050671",
+      "name" : "female breast cancer"
+    } ]
+  } ],
+  "organisms" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "NEWT",
+    "accession" : "NEWT:10090",
+    "name" : "Mus musculus (mouse)"
+  } ],
+  "organismParts" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "BTO",
+    "accession" : "BTO:0000214",
+    "name" : "Cell culture"
+  } ],
+  "diseases" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "DOID",
+    "accession" : "DOID:0050671",
+    "name" : "Female breast cancer"
+  } ],
+  "references" : [ {
+    "referenceLine" : "Yan W, Cao M, Ruan X, Jiang L, Lee S, Lemanek A, Ghassemian M, Pizzo DP, Wan Y, Qiao Y, Chin AR, Duggan E, Wang D, Nolan JP, Esko JD, Schenk S, Wang SE. Cancer-cell-secreted miR-122 suppresses O-GlcNAcylation to promote skeletal muscle proteolysis. Nat Cell Biol. 2022 24(5):793-804",
+    "pubmedID" : 35469018,
+    "doi" : "10.1038/s41556-022-00893-0"
+  } ],
+  "identifiedPTMStrings" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "MOD",
+    "accession" : "MOD:00398",
+    "name" : "carbamoylated residue"
+  } ],
+  "totalFileDownloads" : 934,
+  "botCount" : 439,
+  "hubCount" : 480,
+  "organicCount" : 15,
+  "otherOmicsLinks" : [ "geo:GSE156909" ]
+}

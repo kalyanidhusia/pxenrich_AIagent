@@ -1,0 +1,56 @@
+== retro10/PXD001558/bigbio__PXD001558.sdrf.tsv
+WARNING: Term: none in column 'characteristics[enrichment process]', is not found in the given ontology list pride;efo
+Most seems to be fine. There were only warnings.
+== retro10/PXD001558/HAMLET__PXD001558.sdrf.tsv
+WARNING: Term: iodoacetamide in column 'comment[alkylation reagent]', is not found in the given ontology list pride;ms
+There were validation errors.
+== retro10/PXD002619/bigbio__PXD002619.sdrf.tsv
+Everything seems to be fine. Well done.
+== retro10/PXD002619/HAMLET__PXD002619.sdrf.tsv
+ERROR: Column 'comment[fraction identifier]' contains 'not available' values but requires actual values
+There were validation errors.
+== retro10/PXD003977/bigbio__PXD003977.sdrf.tsv
+WARNING: Term: epithelial in column 'characteristics[cell type]', is not found in the given ontology list cl;bto;clo
+Most seems to be fine. There were only warnings.
+== retro10/PXD003977/HAMLET__PXD003977.sdrf.tsv
+ERROR: Column 'comment[fraction identifier]' contains 'not available' values but requires actual values
+There were validation errors.
+== retro10/PXD005554/bigbio__PXD005554.sdrf.tsv
+WARNING: Term: Extraction purification in column 'characteristics[enrichment process]', is not found in the given ontology list pride;efo
+Most seems to be fine. There were only warnings.
+== retro10/PXD005554/HAMLET__PXD005554.sdrf.tsv
+WARNING: Term: iodoacetamide in column 'comment[alkylation reagent]', is not found in the given ontology list pride;ms
+There were validation errors.
+== retro10/PXD008012/bigbio__PXD008012.sdrf.tsv
+WARNING: Term: Epithelial in column 'characteristics[cell type]', is not found in the given ontology list cl;bto;clo
+Most seems to be fine. There were only warnings.
+== retro10/PXD008012/HAMLET__PXD008012.sdrf.tsv
+WARNING: Term: dithiothreitol in column 'comment[reduction reagent]', is not found in the given ontology list pride;ms
+There were validation errors.
+== retro10/PXD012640/bigbio__PXD012640.sdrf.tsv
+Everything seems to be fine. Well done.
+== retro10/PXD012640/HAMLET__PXD012640.sdrf.tsv
+WARNING: Term: iodoacetamide in column 'comment[alkylation reagent]', is not found in the given ontology list pride;ms
+There were validation errors.
+== retro10/PXD015790/bigbio__PXD015790.sdrf.tsv
+Everything seems to be fine. Well done.
+== retro10/PXD015790/HAMLET__PXD015790.sdrf.tsv
+ERROR: Column 'comment[fraction identifier]' contains 'not available' values but requires actual values
+There were validation errors.
+== retro10/PXD018830/bigbio__PXD018830-DIA.sdrf.tsv
+WARNING: Term: Breast cancer (BC) in column 'characteristics[disease]', is not found in the given ontology list mondo;efo;doid;ncit;pato
+Most seems to be fine. There were only warnings.
+== retro10/PXD018830/HAMLET__PXD018830.sdrf.tsv
+WARNING: Term: iodoacetamide in column 'comment[alkylation reagent]', is not found in the given ontology list pride;ms
+There were validation errors.
+== retro10/PXD021232/bigbio__PXD021232.sdrf.tsv
+WARNING: Term: siOGT in column 'characteristics[treatment]', is not found in the given ontology list ncit;efo
+Most seems to be fine. There were only warnings.
+== retro10/PXD021232/HAMLET__PXD021232.sdrf.tsv
+WARNING: Term: NT=Gln->Gly substitution;AC=UNIMOD:1181;MT=Variable;TA=Q in column 'comment[modification parameters]', is not found in the given ontology list unimod;mod
+There were validation errors.
+== retro10/PXD021394/bigbio__PXD021394.sdrf.tsv
+Everything seems to be fine. Well done.
+== retro10/PXD021394/HAMLET__PXD021394.sdrf.tsv
+WARNING: Term: iodoacetamide in column 'comment[alkylation reagent]', is not found in the given ontology list pride;ms
+There were validation errors.

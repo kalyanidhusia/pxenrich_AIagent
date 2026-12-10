@@ -1,0 +1,127 @@
+{
+  "accession" : "PXD015790",
+  "title" : "Prolyl Hydroxylase Substrate Adenylosuccinate Lyase Is An 2 Oncogenic Driver In Triple Negative Breast Cancer",
+  "additionalAttributes" : [ ],
+  "projectDescription" : "Protein hydroxylation extensively regulates cellular signaling by affecting protein stability, activity, and interactome, therefore contributing to the pathogenesis of various diseases including cancers. However, because of the transient nature of the hydroxylase-substrate interaction, identifying new prolyl hydroxylation substrates remains a daunting challenge. Here, by developing a novel enzyme-substrate trapping strategy coupled with TAP-TAG or orthogonal GST- purification followed by mass spectrometry, we identify Adenylosuccinate lyase (ADSL) as a bona fide EglN2 prolyl hydroxylase substrate in triple negative breast cancer (TNBC). ADSL expression is significantly higher in TNBC than other breast cancer subtypes or normal breast tissues. Functionally, ADSL knockout greatly impairs TNBC 2-D and 3-D cell proliferation and invasiveness in vitro, as well as TNBC tumorigenesis and lung colonization in xenograft models. Mechanistically, an integrated transcriptomics and metabolomics analysis revealed that ADSL promotes the activation of the oncogenic cMYC pathway by regulating cMYC protein level via a mechanism requiring ADSL hydroxylation on proline 24. Specifically, hydroxylation-proficient ADSL, by affecting adenosine levels, represses the expression of the long non-coding RNA MIR22HG, thus upregulating the oncogene cMYC protein level and its target gene expression. Our findings identify the critical role of ADSL hydroxylation in controlling cMYC and TNBC tumorigenesis.",
+  "sampleProcessingProtocol" : "The EglN2 immunoprecipitates from MDA231 cells were eluted in 8 M Urea, reduced with 5 mM DTT and akylated with 15 mM IAA. The solution was diluted with 25 mM Tris (pH 8)to get final 2 M of urea concentration followed by digestion by trypsin. The digests were desalted on homemade C18 tips and dried in speed-Vac. The clean peptides were dissolved in 0.1% Formic acid and ready for MS analysis.",
+  "dataProcessingProtocol" : "MaxQuant, version 1.5.3.17, was used for search against Uniprot human proteome database. Carbamidomethyl modification on Cys was as fixed and oxidation on Met and acetylation on protein N-terminus as variables. PSM and protein FDRs were set to 0.01 and 0.05, respectively. LFQ was used for quantification. The unpaired two-tailed Student’s t-test was used for experiments comparing two sets of data. p-value for significance was set to <0.05.",
+  "projectTags" : [ ],
+  "keywords" : [ "Egln2 prolyl hydroxylase", "Protein hydroxylation", "Adenylosuccinate lyase (adsl)" ],
+  "doi" : "",
+  "submissionType" : "PARTIAL",
+  "license" : "Creative Commons Public Domain (CC0)",
+  "submissionDate" : "2019-10-11",
+  "publicationDate" : "2019-11-20",
+  "submitters" : [ {
+    "title" : "Dr",
+    "firstName" : "Ling",
+    "lastName" : "Xie",
+    "identifier" : "163210148",
+    "affiliation" : "UNC at Chapel Hill",
+    "email" : "xiel@email.unc.edu",
+    "country" : "United States",
+    "orcid" : "",
+    "name" : "Ling Xie",
+    "id" : "163210148"
+  } ],
+  "labPIs" : [ {
+    "title" : "Dr",
+    "firstName" : "Qing",
+    "lastName" : "Zhang",
+    "identifier" : "162830100",
+    "affiliation" : "Department of Pathology  UT Southwestern Medical Center",
+    "email" : "Qing.Zhang@UTSouthwestern.edu",
+    "country" : "",
+    "orcid" : "",
+    "name" : "Qing Zhang",
+    "id" : "162830100"
+  } ],
+  "instruments" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "MS",
+    "accession" : "MS:1001911",
+    "name" : "Q Exactive",
+    "value" : ""
+  } ],
+  "softwares" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "MS",
+    "accession" : "MS:1001583",
+    "name" : "MaxQuant"
+  } ],
+  "experimentTypes" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000427",
+    "name" : "Top-down proteomics"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000433",
+    "name" : "Affinity purification coupled with mass spectrometry proteomics"
+  } ],
+  "quantificationMethods" : [ ],
+  "countries" : [ "United States" ],
+  "sampleAttributes" : [ {
+    "@type" : "Tuple",
+    "key" : {
+      "cvLabel" : "EFO",
+      "accession" : "EFO:0000635",
+      "name" : "organism part"
+    },
+    "value" : [ {
+      "cvLabel" : "BTO",
+      "accession" : "BTO:0000214",
+      "name" : "cell culture",
+      "value" : ""
+    } ]
+  }, {
+    "@type" : "Tuple",
+    "key" : {
+      "cvLabel" : "EFO",
+      "accession" : "OBI:0100026",
+      "name" : "organism"
+    },
+    "value" : [ {
+      "cvLabel" : "NEWT",
+      "accession" : "NEWT:9606",
+      "name" : "Homo sapiens (Human)",
+      "value" : ""
+    } ]
+  } ],
+  "organisms" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "NEWT",
+    "accession" : "NEWT:9606",
+    "name" : "Homo sapiens (human)",
+    "value" : ""
+  } ],
+  "organismParts" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "BTO",
+    "accession" : "BTO:0000214",
+    "name" : "Cell culture",
+    "value" : ""
+  } ],
+  "diseases" : [ ],
+  "references" : [ {
+    "referenceLine" : "Zurlo G, Liu X, Takada M, Fan C, Simon JM, Ptacek TS, Rodriguez J, von Kriegsheim A, Liu J, Locasale JW, Robinson A, Zhang J, Holler JM, Kim B, Zikánová M, Bierau J, Xie L, Chen X, Li M, Perou CM, Zhang Q. Prolyl hydroxylase substrate adenylosuccinate lyase is an oncogenic driver in triple negative breast cancer. Nat Commun. 2019 10(1):5177",
+    "pubmedID" : 31729379,
+    "doi" : "10.1038/s41467-019-13168-4"
+  } ],
+  "identifiedPTMStrings" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "MOD",
+    "accession" : "MOD:00425",
+    "name" : "monohydroxylated residue",
+    "value" : ""
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "MOD",
+    "accession" : "MOD:00397",
+    "name" : "iodoacetamide derivatized residue",
+    "value" : ""
+  } ],
+  "totalFileDownloads" : 418,
+  "otherOmicsLinks" : [ "pride.project:PXD015773", "pride.project:PXD015787", "px:PXD015787", "geo:GSE136414", "px:PXD015773" ]
+}
