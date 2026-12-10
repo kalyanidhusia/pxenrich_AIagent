@@ -9,3 +9,11 @@ data/*.db
 .venv/
 *.log
 .DS_Store
+
+# Validation workflow transient files
+comparison/validation_set/*.log
+comparison/validation_set/__pycache__/
+
+# Private eligibility review files must never be committed
+R[0-9][0-9]_*.tsv
+reviewer_id_map_private.tsv

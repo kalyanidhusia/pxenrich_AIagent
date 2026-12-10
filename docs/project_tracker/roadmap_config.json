@@ -1,0 +1,95 @@
+{
+  "title": "pxEnrich AIagent | Project roadmap",
+  "subtitle": "2026-12-10 | 3/12 built or verified; 2 active | Status printed on each step",
+  "start_label": "START",
+  "end_label": "SUBMISSION",
+  "phases": [
+    {
+      "id": "foundation",
+      "label": "Research & infrastructure",
+      "color": "#076B9F"
+    },
+    {
+      "id": "reference",
+      "label": "Reference & comparison",
+      "color": "#D12B66"
+    },
+    {
+      "id": "development",
+      "label": "Agent development",
+      "color": "#F4A32B"
+    },
+    {
+      "id": "release",
+      "label": "Validation & deployment",
+      "color": "#007E76"
+    },
+    {
+      "id": "publication",
+      "label": "BioData Mining manuscript",
+      "color": "#7754B5"
+    }
+  ],
+  "steps": [
+    {
+      "label": "Define research gap — REPORTED",
+      "phase": "foundation",
+      "milestone": false
+    },
+    {
+      "label": "Build evidence engine — BUILT",
+      "phase": "foundation",
+      "milestone": false
+    },
+    {
+      "label": "Web API and MCP tools — BUILT",
+      "phase": "foundation",
+      "milestone": false
+    },
+    {
+      "label": "Adjudicate student reference — ACTIVE",
+      "phase": "reference",
+      "milestone": false
+    },
+    {
+      "label": "Select ten example PXDs — VERIFIED",
+      "phase": "reference",
+      "milestone": true
+    },
+    {
+      "label": "Run three-resource comparison — ACTIVE",
+      "phase": "reference",
+      "milestone": true
+    },
+    {
+      "label": "Score biological assertions — PENDING",
+      "phase": "reference",
+      "milestone": false
+    },
+    {
+      "label": "Correct biological rules v0.2 — PENDING",
+      "phase": "development",
+      "milestone": false
+    },
+    {
+      "label": "Evidence escalation and verification — PENDING",
+      "phase": "development",
+      "milestone": true
+    },
+    {
+      "label": "End-to-end acceptance tests — PENDING",
+      "phase": "release",
+      "milestone": false
+    },
+    {
+      "label": "Public web and MCP demo — PENDING",
+      "phase": "release",
+      "milestone": true
+    },
+    {
+      "label": "Submit one BioData Mining paper — PENDING",
+      "phase": "publication",
+      "milestone": true
+    }
+  ]
+}

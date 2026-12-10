@@ -1,0 +1,430 @@
+{
+  "title": "pxEnrich AIagent | Project roadmap",
+  "as_of": "2026-12-10",
+  "start_label": "START",
+  "end_label": "SUBMISSION",
+  "phases": [
+    {
+      "id": "foundation",
+      "label": "Research & infrastructure",
+      "color": "#076B9F"
+    },
+    {
+      "id": "reference",
+      "label": "Reference & comparison",
+      "color": "#D12B66"
+    },
+    {
+      "id": "development",
+      "label": "Agent development",
+      "color": "#F4A32B"
+    },
+    {
+      "id": "release",
+      "label": "Validation & deployment",
+      "color": "#007E76"
+    },
+    {
+      "id": "publication",
+      "label": "BioData Mining manuscript",
+      "color": "#7754B5"
+    }
+  ],
+  "steps": [
+    {
+      "id": "research",
+      "label": "Define research gap",
+      "phase": "foundation",
+      "status": "reported",
+      "evidence": "Prior project results: 962-dataset landscape; exact analysis receipts still to archive.",
+      "acceptance": "Archive source data, code and summary results.",
+      "milestone": false
+    },
+    {
+      "id": "engine",
+      "label": "Build evidence engine",
+      "phase": "foundation",
+      "status": "implemented",
+      "evidence": "`pxenrich/extraction.py` (rule:v0.1), `models.py`, `db.py`, `ingest/`.",
+      "acceptance": "Clean-checkout ingest and extraction tests.",
+      "milestone": false
+    },
+    {
+      "id": "interfaces",
+      "label": "Web API and MCP tools",
+      "phase": "foundation",
+      "status": "implemented",
+      "evidence": "`pxenrich/api.py`, `frontend/`, `pxenrich/mcp_server.py`: four tool definitions.",
+      "acceptance": "Smoke-test web API and each MCP tool.",
+      "milestone": false
+    },
+    {
+      "id": "student_reference",
+      "label": "Adjudicate student reference",
+      "phase": "reference",
+      "status": "active",
+      "evidence": "PRs #14/#23/#27; tracker reports 6/7 in adjudication queue, not adjudicated.",
+      "acceptance": "Resolve disagreements and freeze development reference with provenance.",
+      "milestone": false
+    },
+    {
+      "id": "panel",
+      "label": "Select ten example PXDs",
+      "phase": "reference",
+      "status": "verified",
+      "evidence": "User-approved fixed retrospective panel; related cohorts retained.",
+      "acceptance": "Ten IDs recorded; no new selection required.",
+      "milestone": true
+    },
+    {
+      "id": "comparison",
+      "label": "Run three-resource comparison",
+      "phase": "reference",
+      "status": "active",
+      "evidence": "Local logs: 6 external validations completed (BigBio 3 pass incl. warning; HAMLET 3 fail).",
+      "acceptance": "Pin 20 artifacts and ten inputs, run v0.1, validate 20 SDRFs and generate six-field coverage CSV/figure.",
+      "milestone": true
+    },
+    {
+      "id": "reference_scoring",
+      "label": "Score biological assertions",
+      "phase": "reference",
+      "status": "pending",
+      "evidence": "No completed correctness table verified.",
+      "acceptance": "Adjudicate example claims; score support, scope, recall and coverage.",
+      "milestone": false
+    },
+    {
+      "id": "rule_v02",
+      "label": "Correct biological rules v0.2",
+      "phase": "development",
+      "status": "pending",
+      "evidence": "Main still reports rule:v0.1.",
+      "acceptance": "Freeze reference, fix documented failures, run regressions.",
+      "milestone": false
+    },
+    {
+      "id": "agent",
+      "label": "Evidence escalation and verification",
+      "phase": "development",
+      "status": "pending",
+      "evidence": "Current code supports retrieval and optional narrative; autonomous escalation not verified.",
+      "acceptance": "Trace planning, source retrieval, scope verification and justified abstention on a fixed suite.",
+      "milestone": true
+    },
+    {
+      "id": "acceptance",
+      "label": "End-to-end acceptance tests",
+      "phase": "release",
+      "status": "pending",
+      "evidence": "Runtime acceptance receipts not independently verified.",
+      "acceptance": "Pass clean-checkout tests, answer grounding, missing-source and clinical-boundary cases.",
+      "milestone": false
+    },
+    {
+      "id": "deployment",
+      "label": "Public web and MCP demo",
+      "phase": "release",
+      "status": "pending",
+      "evidence": "Deployment instructions exist; public endpoint unverified.",
+      "acceptance": "Test HTTPS endpoints, client integration, secrets, rate limits and release tag.",
+      "milestone": true
+    },
+    {
+      "id": "paper",
+      "label": "Submit one BioData Mining paper",
+      "phase": "publication",
+      "status": "pending",
+      "evidence": "Protocol PR #19 merged; results and manuscript not complete.",
+      "acceptance": "Amend protocol if needed; freeze evaluation, run direct LLM and feasible specialist comparator, finish figures and manuscript.",
+      "milestone": true
+    }
+  ],
+  "student_queue": {
+    "current": 6,
+    "target": 7,
+    "evidence": "submissions/README.md, GitHub audit 2026-12-10 UTC"
+  },
+  "datasets": [
+    {
+      "accession": "PXD002619",
+      "context": "Clinical tumors / reference material",
+      "bigbio_artifact": {
+        "status": "reported",
+        "evidence": "User local artifact listing, Dec 9 2026."
+      },
+      "hamlet_artifact": {
+        "status": "reported",
+        "evidence": "User local artifact listing, Dec 9 2026."
+      },
+      "bigbio_validation": {
+        "status": "pass",
+        "evidence": "User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned."
+      },
+      "hamlet_validation": {
+        "status": "fail",
+        "evidence": "User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned."
+      },
+      "pxenrich": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "scoring": {
+        "status": "unverified",
+        "evidence": ""
+      }
+    },
+    {
+      "accession": "PXD018830",
+      "context": "Breast-tumor DIA",
+      "bigbio_artifact": {
+        "status": "reported",
+        "evidence": "User local artifact listing, Dec 9 2026."
+      },
+      "hamlet_artifact": {
+        "status": "reported",
+        "evidence": "User local artifact listing, Dec 9 2026."
+      },
+      "bigbio_validation": {
+        "status": "pass_warning",
+        "evidence": "User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned."
+      },
+      "hamlet_validation": {
+        "status": "fail",
+        "evidence": "User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned."
+      },
+      "pxenrich": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "scoring": {
+        "status": "unverified",
+        "evidence": ""
+      }
+    },
+    {
+      "accession": "PXD015790",
+      "context": "TNBC experiment",
+      "bigbio_artifact": {
+        "status": "reported",
+        "evidence": "User local artifact listing, Dec 9 2026."
+      },
+      "hamlet_artifact": {
+        "status": "reported",
+        "evidence": "User local artifact listing, Dec 9 2026."
+      },
+      "bigbio_validation": {
+        "status": "pass",
+        "evidence": "User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned."
+      },
+      "hamlet_validation": {
+        "status": "fail",
+        "evidence": "User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned."
+      },
+      "pxenrich": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "scoring": {
+        "status": "unverified",
+        "evidence": ""
+      }
+    },
+    {
+      "accession": "PXD005554",
+      "context": "Mixed breast/ovarian ECM",
+      "bigbio_artifact": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "hamlet_artifact": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "bigbio_validation": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "hamlet_validation": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "pxenrich": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "scoring": {
+        "status": "unverified",
+        "evidence": ""
+      }
+    },
+    {
+      "accession": "PXD008012",
+      "context": "Breast cancer phosphoproteomics",
+      "bigbio_artifact": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "hamlet_artifact": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "bigbio_validation": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "hamlet_validation": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "pxenrich": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "scoring": {
+        "status": "unverified",
+        "evidence": ""
+      }
+    },
+    {
+      "accession": "PXD003977",
+      "context": "MCF-7 proteome",
+      "bigbio_artifact": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "hamlet_artifact": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "bigbio_validation": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "hamlet_validation": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "pxenrich": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "scoring": {
+        "status": "unverified",
+        "evidence": ""
+      }
+    },
+    {
+      "accession": "PXD021394",
+      "context": "Clinical cohort (related to PXD018830)",
+      "bigbio_artifact": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "hamlet_artifact": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "bigbio_validation": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "hamlet_validation": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "pxenrich": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "scoring": {
+        "status": "unverified",
+        "evidence": ""
+      }
+    },
+    {
+      "accession": "PXD001558",
+      "context": "Cancer/endothelial models",
+      "bigbio_artifact": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "hamlet_artifact": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "bigbio_validation": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "hamlet_validation": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "pxenrich": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "scoring": {
+        "status": "unverified",
+        "evidence": ""
+      }
+    },
+    {
+      "accession": "PXD012640",
+      "context": "Mixed cell systems",
+      "bigbio_artifact": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "hamlet_artifact": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "bigbio_validation": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "hamlet_validation": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "pxenrich": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "scoring": {
+        "status": "unverified",
+        "evidence": ""
+      }
+    },
+    {
+      "accession": "PXD021232",
+      "context": "Mouse cancer-associated muscle",
+      "bigbio_artifact": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "hamlet_artifact": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "bigbio_validation": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "hamlet_validation": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "pxenrich": {
+        "status": "unverified",
+        "evidence": ""
+      },
+      "scoring": {
+        "status": "unverified",
+        "evidence": ""
+      }
+    }
+  ]
+}
