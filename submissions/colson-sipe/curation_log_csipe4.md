@@ -3,7 +3,7 @@
 - time_spent_min: 35
 - fields_decided_at: {disease_context: 1, organism_context: 2, sample_type: 2, subtype: 1, er_status: 1, her2_status: 1}
 - ambiguities: "The PRIDE description calls the analyzed cells TNBC. In the rules card it says to derive TNBC if the three receptor statuses are all negative, but was not sure if this was an assumption I should make both ways. Also er_status said abstained which I believe is because it says mitochondria-ER, which from my understanding does not refer to estrogen receptors like we were looking for."
-- changed_my_mind: "Yes. I originally had er and her2_status as abstained but changed it to asserted negative based on TNBC."
+- changed_my_mind: "Yes. I originally had er and her2_status as abstained but changed it to asserted negative based on TNBC after seeing the harness' results."
 - ai_use: "Used Chat to help me with formatting and confirm certain rules. Not used for any benchmark decisions though."
 
 ### PXD037256
