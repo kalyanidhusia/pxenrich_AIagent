@@ -1,0 +1,150 @@
+{
+  "accession" : "PXD008012",
+  "title" : "In vivo phosphoproteomics reveals kinase activity profiles that predict treatment  outcome in triple-negative breast cancer",
+  "additionalAttributes" : [ ],
+  "projectDescription" : "Triple-negative  breast  cancer  (TNBC) lacks  prognostic  and  predictive markers.  We  used  high-throughput  phosphoproteomics  to build  a functional TNBC taxonomy.  A  cluster of 159 phosphosites was upregulated in relapsed cases of a training set (n=34  patients).  Eleven  hyperactive  kinases  accounted  for  this  phosphoprofile. A  massspectrometry-to-immunohistochemistry  translation  step  that  assessed  113  TNBC  validation specimens revealed  that 6/12 kinases (PRKCE,  KIT,  PNKP,  ERK, CDK6, and P70S6K) preserved independent prognostic value. The kinases split the validation  set  into  two  patterns:  one  (0/6 hyperactive  kinases;  29%  of  the  patients)  associated  with  a  93.5%  cure  rate.  The  other   (≥1  hyperactive  kinase;  37  subpatterns)  was  associated with  a  9.5-fold  higher relapse  risk.  Each  kinase  pattern  agglutinated  different  mutational  patterns.  Drug  regimens  designed  based  on  these  six  kinases  showed  synergistic  activity  in  vitro  and in  vivo.  Our  results  elucidated  novel  phosphosites/kinases  that  are  implicated  in  TNBC  and  provide  a  ready-to-use,  actionable target-based clinical classification system for TNBC",
+  "sampleProcessingProtocol" : "Proteins were extracted and digested with Lys-C/trypsin. Phosphopeptides were purified with Ti4+-IMAC micro-columns and analyzed by LC-MS/MS on an Orbitrap Elite",
+  "dataProcessingProtocol" : "Raw data was processed with MaxQuant 1.3.0.5 using the standard settings",
+  "projectTags" : [ "Prime-xs project", "Biomedical" ],
+  "keywords" : [ "Phophoproteomics", "Kinases", "Triple negative breast cancer" ],
+  "doi" : "",
+  "submissionType" : "PARTIAL",
+  "license" : "Creative Commons Public Domain (CC0)",
+  "submissionDate" : "2018-07-23",
+  "publicationDate" : "2018-07-23",
+  "submitters" : [ {
+    "title" : "Mr",
+    "firstName" : "Javier",
+    "lastName" : "Munoz",
+    "identifier" : "27280149",
+    "affiliation" : "CNIO",
+    "email" : "jmunozpe@cnio.es",
+    "country" : "Spain",
+    "orcid" : "0000-0003-3288-3496",
+    "name" : "Javier Munoz",
+    "id" : "27280149"
+  } ],
+  "labPIs" : [ {
+    "title" : "Dr",
+    "firstName" : "Miguel",
+    "lastName" : "Quintela-Fandino",
+    "identifier" : "111210100",
+    "affiliation" : "Breast Cancer Clinical Research Unit, CNIO, Spanish National Cancer Research Centre, Spain",
+    "email" : "mquintela@cnio.es",
+    "country" : "",
+    "orcid" : "",
+    "name" : "Miguel Quintela-Fandino",
+    "id" : "111210100"
+  } ],
+  "instruments" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "MS",
+    "accession" : "MS:1001910",
+    "name" : "LTQ Orbitrap Elite"
+  } ],
+  "softwares" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "MS",
+    "accession" : "MS:1001583",
+    "name" : "MaxQuant"
+  } ],
+  "experimentTypes" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000429",
+    "name" : "Shotgun proteomics"
+  } ],
+  "quantificationMethods" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "PRIDE",
+    "accession" : "PRIDE:0000425",
+    "name" : "MS1 intensity based label-free quantification method"
+  } ],
+  "countries" : [ "Spain" ],
+  "sampleAttributes" : [ {
+    "@type" : "Tuple",
+    "key" : {
+      "cvLabel" : "EFO",
+      "accession" : "EFO:0000635",
+      "name" : "organism part"
+    },
+    "value" : [ {
+      "cvLabel" : "BTO",
+      "accession" : "BTO:0000214",
+      "name" : "cell culture"
+    }, {
+      "cvLabel" : "BTO",
+      "accession" : "BTO:0000149",
+      "name" : "breast"
+    }, {
+      "cvLabel" : "CL",
+      "accession" : "UBERON:0000310",
+      "name" : "breast"
+    } ]
+  }, {
+    "@type" : "Tuple",
+    "key" : {
+      "cvLabel" : "EFO",
+      "accession" : "OBI:0100026",
+      "name" : "organism"
+    },
+    "value" : [ {
+      "cvLabel" : "NEWT",
+      "accession" : "NEWT:9606",
+      "name" : "Homo sapiens (Human)"
+    } ]
+  }, {
+    "@type" : "Tuple",
+    "key" : {
+      "cvLabel" : "EFO",
+      "accession" : "EFO:0000408",
+      "name" : "disease"
+    },
+    "value" : [ {
+      "cvLabel" : "DOID",
+      "accession" : "DOID:1612",
+      "name" : "breast cancer"
+    } ]
+  } ],
+  "organisms" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "NEWT",
+    "accession" : "NEWT:9606",
+    "name" : "Homo sapiens (human)"
+  } ],
+  "organismParts" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "BTO",
+    "accession" : "BTO:0000214",
+    "name" : "Cell culture"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "BTO",
+    "accession" : "BTO:0000149",
+    "name" : "Breast"
+  }, {
+    "@type" : "CvParam",
+    "cvLabel" : "CL",
+    "accession" : "UBERON:0000310",
+    "name" : "Breast"
+  } ],
+  "diseases" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "DOID",
+    "accession" : "DOID:1612",
+    "name" : "Breast cancer"
+  } ],
+  "references" : [ {
+    "referenceLine" : "Zagorac I, Fernandez-Gaitero S, Penning R, Post H, Bueno MJ, Mouron S, Manso L, Morente MM, Alonso S, Serra V, Muñoz J, Gómez-López G, Lopez-Acosta JF, Jimenez-Renard V, Gris-Oliver A, Al-Shahrour F, Piñeiro-Yañez E, Montoya-Suarez JL, Apala JV, Moreno-Torres A, Colomer R, Dopazo A, Heck AJR, Altelaar M, Quintela-Fandino M. In vivo phosphoproteomics reveals kinase activity profiles that predict treatment outcome in triple-negative breast cancer. Nat Commun. 2018 9(1):3501",
+    "pubmedID" : 30158526,
+    "doi" : "10.1038/s41467-018-05742-z"
+  } ],
+  "identifiedPTMStrings" : [ {
+    "@type" : "CvParam",
+    "cvLabel" : "MOD",
+    "accession" : "MOD:00696",
+    "name" : "phosphorylated residue"
+  } ],
+  "totalFileDownloads" : 24356,
+  "otherOmicsLinks" : [ "insdc.sra:SRP152502" ]
+}
