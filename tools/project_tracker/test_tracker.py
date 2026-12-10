@@ -39,4 +39,33 @@ class TrackerTests(unittest.TestCase):
         c=copy.deepcopy(self.cfg); c['datasets'][1]['accession']=c['datasets'][0]['accession']
         with self.assertRaises(ValueError): check(c)
 
+    def test_root_readme_omits_accession_table(self):
+        root=markdown(self.cfg,'docs/project_tracker/',include_comparison=False)
+        detail=markdown(self.cfg,'')
+        self.assertNotIn('PXD002619',root)
+        self.assertNotIn('Fixed ten-PXD retrospective comparison',root)
+        self.assertIn('docs/project_tracker/README.md',root)
+        self.assertIn('PXD002619',detail)
+        self.assertIn('comparison_status.csv',detail)
+        self.assertIn('External validation outcomes',root)
+    def test_readme_replaces_old_table(self):
+        old=patch_readme('# Project\n\n## Core principles\nKeep me\n',markdown(self.cfg,'docs/project_tracker/'))
+        new=patch_readme(old,markdown(self.cfg,'docs/project_tracker/',include_comparison=False))
+        self.assertNotIn('PXD002619',new)
+        self.assertEqual(new.split(END)[1],old.split(END)[1])
+        self.assertEqual(new,patch_readme(new,markdown(self.cfg,'docs/project_tracker/',include_comparison=False)))
+    def test_visual_config_and_status_line(self):
+        from roadmap_figure import layout_centerline, fit_label
+        from update_tracker import step_display_label
+        import numpy as np
+        tiles,outline,_,_=layout_centerline(12,1.0,.04)
+        _,old,_,_=layout_centerline(12,1.0,0)
+        self.assertFalse(np.allclose(outline,old))
+        for i,(tile,step) in enumerate(zip(tiles,self.cfg['steps'])):
+            label=step_display_label(step)
+            fit=fit_label(tile,i+1,label,step.get('milestone',False),1.0,20)
+            self.assertIsNotNone(fit,step['id'])
+            self.assertLessEqual(abs(fit['angle']),20)
+            self.assertEqual(fit['lines'][-1],label.splitlines()[-1])
+
 if __name__=='__main__': unittest.main()
