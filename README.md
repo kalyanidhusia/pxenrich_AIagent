@@ -179,3 +179,10 @@ treatment, interpret personal medical records, or replace clinical care.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Funding and Acknowledgments
+
+This work and the `pxEnrich` software package were supported by the National Institute of General Medical Sciences of the National Institutes of Health under Award Number **P20GM103429** (AR-INBRE). In accordance with federal funding acknowledgment requirements, federal funds accounted for **[XX]%** (**$[federal_amount]**) of total project costs and non-federal sources accounted for **[XX]%** (**$[non_federal_amount]**). The content is solely the responsibility of the authors and does not necessarily represent the official views of the National Institutes of Health.
+## Funding and Acknowledgments
+
+This work and the `pxEnrich` software package were supported by the National Institute of General Medical Sciences of the National Institutes of Health under Award Number **P20GM103429** (AR-INBRE). In accordance with federal funding acknowledgment requirements, federal funds accounted for **100%** (**$[federal_amount]**) of total project cost.
