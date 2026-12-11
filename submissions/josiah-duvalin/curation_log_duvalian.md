@@ -3,7 +3,7 @@
 - time_spent_min: ~70
 - fields_decided_at: {disease_context: 1, organism_context: 5, sample_type: 2, subtype: 1, er_status: 1, her2_status: 1}
 - ambiguities: "Steps 1-4 suggested just human organisms, but Step 5 mentioned xenographs multiple times. Not sure if the lack of ER or HER2 mentioned anywhere makes it non-evaluable, and if the step for that decision would be Step 5."
-- changed_my_mind: "Misunderstood domain of sample_type and initially labeled it as 'Homo sapien.' Relabeled as 'cell line.' Originally labeled er_status and her2_status as non_evaluable since they weren't explicitlty mentioned, but realized that they can be safely inferred 'asserted: negative' by TNBC, which is a crucial part of the study."
+- changed_my_mind: "Misunderstood domain of sample_type and initially labeled it as 'Homo sapien.' Relabeled as 'cell line.' Originally labeled er_status and her2_status as non_evaluable since they weren't explicitlty mentioned, but realized that they can be safely inferred 'asserted: negative' by TNBC, which is a crucial part of the study. This second change of mind came when I was filling out records for PXD053436, which was also a TNBC subtype. I realized that TNBC inherently meant a negative ER and HER2 status, and changed my mind based on that realization in this accession. Since I had not run the benchmark harness until after I had completed all the records and accessions, the change of mind could not have originated from the harness results."
 - ai_use: "Asked Claude to clarify what 'ER' in 'mitochondria-ER' meant; discovered it wasn't estrogen receptors but rather endoplasmic reticulum. No labels or rationales AI-generated."
 
 ### PXD037256
