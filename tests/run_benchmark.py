@@ -120,6 +120,11 @@ def main() -> int:
         return 2
     report = score(records, include_holdout)
     print(json.dumps(report, indent=2))
+    if report["n_scored"] == 0 and report["n_skipped"] > 0 and all(
+            r.get("outcome") == "dataset_missing" for r in report["failures"]):
+        print("HINT: no record was scored because the local evidence index is empty or "
+              "missing. Build it once with:  python -m pxenrich.ingest.run_ingest --seed",
+              file=sys.stderr)
     # Non-zero exit when any false assertion occurs: a confident answer
     # without support is a defect (brief §12).
     return 1 if report["false_assertion_rate"] > 0 else 0
