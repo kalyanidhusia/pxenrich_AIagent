@@ -1,0 +1,13 @@
+id,phase,label,status,evidence,acceptance
+research,foundation,Define research gap,reported,Prior project results: 962-dataset landscape; exact analysis receipts still to archive.,"Archive source data, code and summary results."
+engine,foundation,Build evidence engine,implemented,"`pxenrich/extraction.py` (rule:v0.1), `models.py`, `db.py`, `ingest/`.",Clean-checkout ingest and extraction tests.
+interfaces,foundation,Web API and MCP tools,implemented,"`pxenrich/api.py`, `frontend/`, `pxenrich/mcp_server.py`: four tool definitions.",Smoke-test web API and each MCP tool.
+student_reference,reference,Adjudicate student reference,active,"PRs #14/#23/#27; tracker reports 6/7 in adjudication queue, not adjudicated.",Resolve disagreements and freeze development reference with provenance.
+panel,reference,Select ten example PXDs,verified,User-approved fixed retrospective panel; related cohorts retained.,Ten IDs recorded; no new selection required.
+comparison,reference,Run three-resource comparison,active,Local logs: 6 external validations completed (BigBio 3 pass incl. warning; HAMLET 3 fail).,"Pin 20 artifacts and ten inputs, run v0.1, validate 20 SDRFs and generate six-field coverage CSV/figure."
+reference_scoring,reference,Score biological assertions,pending,No completed correctness table verified.,"Adjudicate example claims; score support, scope, recall and coverage."
+rule_v02,development,Correct biological rules v0.2,pending,Main still reports rule:v0.1.,"Freeze reference, fix documented failures, run regressions."
+agent,development,Evidence escalation and verification,pending,Current code supports retrieval and optional narrative; autonomous escalation not verified.,"Trace planning, source retrieval, scope verification and justified abstention on a fixed suite."
+acceptance,release,End-to-end acceptance tests,pending,Runtime acceptance receipts not independently verified.,"Pass clean-checkout tests, answer grounding, missing-source and clinical-boundary cases."
+deployment,release,Public web and MCP demo,pending,Deployment instructions exist; public endpoint unverified.,"Test HTTPS endpoints, client integration, secrets, rate limits and release tag."
+paper,publication,Submit one BioData Mining paper,pending,Protocol PR #19 merged; results and manuscript not complete.,"Amend protocol if needed; freeze evaluation, run direct LLM and feasible specialist comparator, finish figures and manuscript."

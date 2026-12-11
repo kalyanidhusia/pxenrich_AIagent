@@ -1,0 +1,11 @@
+accession,context,bigbio_artifact,bigbio_artifact_evidence,hamlet_artifact,hamlet_artifact_evidence,bigbio_validation,bigbio_validation_evidence,hamlet_validation,hamlet_validation_evidence,pxenrich,pxenrich_evidence,scoring,scoring_evidence
+PXD002619,Clinical tumors / reference material,reported,"User local artifact listing, Dec 9 2026.",reported,"User local artifact listing, Dec 9 2026.",pass,"User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned.",fail,"User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned.",unverified,,unverified,
+PXD018830,Breast-tumor DIA,reported,"User local artifact listing, Dec 9 2026.",reported,"User local artifact listing, Dec 9 2026.",pass_warning,"User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned.",fail,"User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned.",unverified,,unverified,
+PXD015790,TNBC experiment,reported,"User local artifact listing, Dec 9 2026.",reported,"User local artifact listing, Dec 9 2026.",pass,"User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned.",fail,"User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned.",unverified,,unverified,
+PXD005554,Mixed breast/ovarian ECM,unverified,,unverified,,unverified,,unverified,,unverified,,unverified,
+PXD008012,Breast cancer phosphoproteomics,unverified,,unverified,,unverified,,unverified,,unverified,,unverified,
+PXD003977,MCF-7 proteome,unverified,,unverified,,unverified,,unverified,,unverified,,unverified,
+PXD021394,Clinical cohort (related to PXD018830),unverified,,unverified,,unverified,,unverified,,unverified,,unverified,
+PXD001558,Cancer/endothelial models,unverified,,unverified,,unverified,,unverified,,unverified,,unverified,
+PXD012640,Mixed cell systems,unverified,,unverified,,unverified,,unverified,,unverified,,unverified,
+PXD021232,Mouse cancer-associated muscle,unverified,,unverified,,unverified,,unverified,,unverified,,unverified,
