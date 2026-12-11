@@ -17,6 +17,29 @@ MCP server (4 tools) ───┘           │                         ▲
                                                          ProteomeCentral · PRIDE · MassIVE
 ```
 
+<!-- project-tracker:start -->
+## pxEnrich AIagent — Project tracker
+
+Evidence snapshot: **2026-12-10** · One product, one BioData Mining manuscript.
+
+![Serpentine project roadmap: numbered milestones and status labels](docs/project_tracker/pxenrich_roadmap.svg)
+
+**3/12** milestones implemented or verified (2 code implemented, 1 verified); **2** active. This is a milestone count, not an estimate of remaining effort.
+
+| Progress indicator | Count | Progress |
+|---|---:|---|
+| Curators in adjudication queue | 6/7 | `██████████████░░` |
+| Example accessions selected | 10/10 | `████████████████` |
+| External artifacts reported/available | 6/20 | `█████░░░░░░░░░░░` |
+| External validation outcomes (pass or fail) | 6/20 | `█████░░░░░░░░░░░` |
+| pxEnrich example runs complete | 0/10 | `░░░░░░░░░░░░░░░░` |
+| Example accessions correctness-scored | 0/10 | `░░░░░░░░░░░░░░░░` |
+
+Student queue counts are not completed adjudications. Validation progress counts completed outcomes, not passing results.
+
+[Detailed comparison and progress](docs/project_tracker/README.md) · [Milestone evidence](docs/project_tracker/STATUS.md).
+<!-- project-tracker:end -->
+
 ## Core principles (non-negotiable, encoded in code and tests)
 
 * **The LLM is not the database.** Retrieval and normalization are
@@ -143,6 +166,7 @@ docs/                architecture, deployment, data provenance
 ## Documentation
 
 * [docs/pxEnrich_BenchmarkCurationAssignment.md](docs/pxEnrich_BenchmarkCurationAssignment.md) - check assignment and other details here.
+* [docs/ELIGIBILITY_REVIEW_START_HERE.md](docs/ELIGIBILITY_REVIEW_START_HERE.md): biological eligibility review, with steps, dates and private submission (due January 15, 2027).
 * [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — components, data flow, design decisions
 * [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) — deploying the demo + MCP endpoint
 * [docs/DATA_PROVENANCE.md](docs/DATA_PROVENANCE.md) — sources, logging, security posture
@@ -155,3 +179,7 @@ treatment, interpret personal medical records, or replace clinical care.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Funding
+
+Supported by the Arkansas INBRE program, with a grant from the National Institute of General Medical Sciences (NIGMS), P20 GM103429, of the National Institutes of Health.

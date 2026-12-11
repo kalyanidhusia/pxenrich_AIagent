@@ -323,3 +323,23 @@ Each amendment states:
 - whether the change affects the primary analysis, secondary analysis, or interpretation.
 
 No prior protocol text is silently rewritten after lock.
+
+---
+## AMENDMENT 2026-12-09 — Experiment A-extended: retrospective 10-dataset artifact comparison
+**What changed:** adds a retrospective, availability-selected comparison set of
+10 breast-cancer PXDs for descriptive cross-ecosystem analysis (bigbio vs
+HAMLET historical artifacts vs pxEnrich engine output): PXD002619, PXD018830,
+PXD015790 (SS2A anchors) + PXD005554, PXD008012, PXD003977, PXD021394,
+PXD001558, PXD012640, PXD021232. Selection: programmatic intersection of both
+stores (1,088 pairs), breast-cancer evidence screen (37), then biological
+variety (tissue/cell-line, TNBC/ER+, mixed-disease, mouse model, cohort size)
+— never tool performance. Selection code and candidate tables committed.
+**Why:** the SS2B engineering panel has both-store artifact coverage for only
+5/10 members (verified 2026-12-09); a dedicated availability-selected set is
+required for a complete 3-way descriptive figure.
+**Independence note:** none of the 10 overlap student training, development
+cases, or the benchmark corpus (verified: zero intersection with the 68
+benchmark accessions). This set remains descriptive (coverage/validity/
+representation); correctness scoring stays governed by SS2C.
+**Outputs inspected before change:** artifact presence and bigbio SDRF biology
+columns only; no correctness evaluation of any arm was performed.

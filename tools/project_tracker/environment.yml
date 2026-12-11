@@ -1,0 +1,11 @@
+name: roadmap
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib>=3.8
+  - jsonschema
+  - pyyaml

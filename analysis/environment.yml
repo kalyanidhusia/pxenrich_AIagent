@@ -1,0 +1,16 @@
+# Reproducible analysis environment (conda-first per project convention)
+# Create:  conda env create -f analysis/environment.yml
+# Run:     conda activate pxenrich-analysis
+name: pxenrich-analysis
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - jupyter
+  - nbconvert
+  - sdrf-pipelines

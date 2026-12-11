@@ -1,0 +1,42 @@
+# Source pins for Experiment A-extended, recorded 2026-12-10
+
+## agentic-metadata
+remote:  https://github.com/CompOmics/agentic-metadata
+commit:  7ad999fb58e60aac1a144d53f0356b28b5ff8d1e
+license: NO LICENSE FILE FOUND
+
+## HAMLET
+remote:  https://github.com/NCEMS/HAMLET
+commit:  7e19a6cfc2d56fc2ba2e019e733cddcc1dad59e4
+license: LICENSE: MIT License
+
+## proteomics-sample-metadata
+remote:  https://github.com/bigbio/proteomics-sample-metadata
+commit:  724c4be070ea74ba450d5f1decac72c47e3f2afd
+license: LICENSE:                     GNU GENERAL PUBLIC LICENSE
+
+## sdrf-annotated-datasets
+remote:  https://github.com/bigbio/sdrf-annotated-datasets
+commit:  873d2b1a93bc476e0ab60fb41dabf1ad8f8b9dc4
+license: LICENSE:                                  Apache License
+
+## sdrf-pipelines
+remote:  https://github.com/bigbio/sdrf-pipelines
+commit:  8250b0f297abb1406b240ce527dc9e3337dafe21
+license: LICENSE:                                  Apache License
+
+## sdrf-skills
+remote:  https://github.com/bigbio/sdrf-skills
+commit:  b30868e4e59b0772e7c34b159df5cb216a19c151
+license: LICENSE: MIT License
+
+## sdrf-templates
+remote:  https://github.com/bigbio/sdrf-templates
+commit:  04d69d9928e7db1b3d765f58d3c612ebab710569
+license: LICENSE:                                  Apache License
+
+## validator
+sdrf-pipelines 0.1.6
+
+## pxEnrich
+commit:  902ac2bef421761af819aa33bd30c056888d42df

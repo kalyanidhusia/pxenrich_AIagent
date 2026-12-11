@@ -1,0 +1,38 @@
+accession	anchor	n_samples	organism	disease	cell_line	tissue
+PXD001558	False	123	homo sapiens	breast cancer	HUVEC; MDAMB231 subpopulation LM2-4175; MDAMB231 subpopulation LM2-4176; MDAMB231 subpopulation LM2-4177	not applicable
+PXD002619	True	99	Homo sapiens	breast cancer		Breast cancer cell
+PXD003977	False	120	Homo sapiens	breast adenocarcinoma	MCF-7	breast
+PXD005554	False	142	homo sapiens	metastatic ovarian high grade serous adenocarcinoma; normal; triple-negative breast cancer		breast; omentum
+PXD008012	False	141	Homo sapiens	Triple-negative breast cancer	BT483; HCC1143; HCC1937; HCC38	breast
+PXD008246	False	1	Homo sapiens	breast cancer		Cell culture
+PXD010474	False	3	Homo sapiens	not available		Breast cancer cell line
+PXD011999	False	2	Homo sapiens	breast cancer		Epithelial cell
+PXD012640	False	4	Homo sapiens	childhood acute monocytic leukemia; pleomorphic breast carcinoma	SUM159PT; THP-1	blood; breast
+PXD013836	False	3	Homo sapiens	breast adenocarcinoma		Cell culture
+PXD015790	True	4	Homo sapiens	triple-negative breast carcinoma		Cell culture
+PXD017376	False	1	Homo sapiens	breast cancer	MCF-7	cell culture
+PXD018830	True	25	Homo sapiens	Breast cancer (BC); Control		Breast epithelium
+PXD019590	False	2	Homo sapiens	breast cancer	MCF7	cell culture
+PXD020585	False	3	Homo sapiens	breast cancer		not available
+PXD021232	False	4	Mus musculus	Female breast cancer; normal		cell culture; gastrocnemius
+PXD021394	False	24	Homo sapiens	breast cancer		breast
+PXD022826	False	3	Homo sapiens	breast cancer		Epithelial cell
+PXD024139	False	4	Homo sapiens	breast adenocarcinoma	MDA-MB-231 cell	breast
+PXD024373	False	2	Homo sapiens	breast cancer	MDA-MB-231; authenticated by short tandem repeat DNA profiling	breast cancer cell line
+PXD026226	False	4	Homo sapiens	breast cancer		Breast
+PXD027087	False	2	Homo sapiens	breast cancer		Epithelial cell
+PXD030730	False	2	Homo sapiens	breast cancer	MDA-MB-231	cell culture
+PXD030749	False	2	Homo sapiens	invasive breast carcinoma	MCF-7	Breast
+PXD037317	False	2	Homo sapiens	breast adenocarcinoma		Epithelial cell
+PXD039394	False	1	homo sapiens	breast adenocarcinoma	MDA-MB-231	not applicable
+PXD040200	False	2	Homo sapiens	triple-negative breast carcinoma		Epithelial cell
+PXD042908	False	10	Homo sapiens	invasive breast carcinoma	MCF-7	breast
+PXD045526	False	2	Homo sapiens	breast cancer		Mcf-7 cell
+PXD050619	False	4	Homo sapiens	breast cancer		Breast epithelium
+PXD051842	False	1	Homo sapiens	breast adenocarcinoma		not available
+PXD055157	False	2	Homo sapiens	breast cancer		Cell culture
+PXD056528	False	3	Homo sapiens	breast cancer	MDA-MB-231 cell; not available	cell culture
+PXD059593	False	2	Homo sapiens	breast cancer		Cell culture
+PXD061454	False	1	Homo sapiens	breast adenocarcinoma		not available
+PXD065054	False	1	Homo sapiens	breast cancer		Mammary gland
+PXD067788	False	1	homo sapiens	breast adenocarcinoma	MDA-MB-231	not applicable
