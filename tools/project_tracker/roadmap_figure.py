@@ -23,7 +23,7 @@ from matplotlib.patches import PathPatch, Polygon, FancyBboxPatch
 from matplotlib.textpath import TextPath
 from matplotlib.transforms import Affine2D
 import numpy as np
-from scipy.interpolate import CubicSpline, PchipInterpolator
+from scipy.interpolate import CubicSpline, PchipInterpolator, splprep, splev
 from jsonschema import Draft202012Validator
 
 DPI = 300
@@ -66,10 +66,14 @@ def load_config(path: Path) -> dict:
     for p in cfg['phases']:
         p['label'] = clean(p['label'], 'phase label')
     for s in cfg['steps']:
-        s['label'] = clean(s['label'], 'step label')
+        s['label'] = '\n'.join(clean(line, 'step label line') for line in s['label'].splitlines())
+        if not s['label']:
+            raise ValueError('Step label may not be blank.')
     cfg.setdefault('start_label','START')
     cfg.setdefault('end_label','FINISH')
     cfg.setdefault('subtitle','')
+    cfg.setdefault('max_tilt_deg', 20)
+    cfg.setdefault('spline_smoothing', 0.04)
     # Only used phases appear in the legend, preserving declared order.
     cfg['phases'] = [p for p in cfg['phases'] if p['id'] in used]
     return cfg
@@ -142,7 +146,7 @@ def wrap_greedy(s, max_width, size, weight='normal', split_long=True):
     return lines
 
 
-def layout_centerline(n, scale):
+def layout_centerline(n, scale, smoothing=0.04):
     """Construct asymmetric sweeping rows and alternating C2-continuous turns."""
     rows = 1 if n<=4 else max(2, round(math.sqrt(.65*n)))
     pitches = np.array([3.05 + (.18 if i%3==0 else -.12 if i%3==1 else .05) for i in range(rows-1)])
@@ -155,19 +159,34 @@ def layout_centerline(n, scale):
         xend=run-shift if direction==1 else shift
         if rows==1: xend=run
         t=np.linspace(0,1,17)
-        amp = [.38,-.25,.34,-.40,.28][r%5] if rows>1 else .15
-        wave = (amp*np.sin(np.pi*t)**2 + .11*np.sin(2*np.pi*t)*np.sin(np.pi*t)**2)
+        amp = [.55,-.38,.48,-.50,.40][r%5] if rows>1 else .20
+        wave = (amp*np.sin(np.pi*t)**2 + .20*np.sin(2*np.pi*t)*np.sin(np.pi*t)**2)
         row=np.column_stack((xstart+(xend-xstart)*t,y+wave))
         pts.extend(row if r==0 else row[1:])
         if r<rows-1:
             radius=pitches[r]/2; theta=np.linspace(0,np.pi,19)
             turn=np.column_stack((xend+direction*radius*np.sin(theta),y-radius*(1-np.cos(theta))))
             pts.extend(turn[1:]); y-=pitches[r]; xstart=xend
-    anchors=np.asarray(pts)*scale
+    # Smooth unscaled coordinates so the smoothing budget does not vary with
+    # the label-fit scale. Keep the original clamped spline as a safe fallback.
+    anchors=np.asarray(pts)
     u=np.r_[0,np.cumsum(np.linalg.norm(np.diff(anchors,axis=0),axis=1))]
-    spline=CubicSpline(u,anchors,axis=0,bc_type=((1,[1.,0.]),(1,[1. if rows%2 else -1.,0.])))
-    # Numerical arc-length inversion on a dense mesh; identical s-intervals for all tiles.
-    dense_u=np.linspace(0,u[-1],max(3000,n*280))
+    u/=u[-1]
+    dense_u=np.linspace(0,1,max(3000,n*280))
+    length=np.sum(np.linalg.norm(np.diff(anchors,axis=0),axis=1))
+    clamped=CubicSpline(u,anchors,axis=0,bc_type=((1,[length,0.]),(1,[(1. if rows%2 else -1.)*length,0.])))
+    def original(v, der=0): return clamped(v,der)*scale
+    spline=original
+    if smoothing>0:
+        # A weighted fit keeps the terminal cap positions nearly fixed.
+        weights=np.ones(len(anchors)); weights[[0,-1]]=30
+        tck,_=splprep(anchors.T,u=u,w=weights,s=smoothing,k=3)
+        def smooth(v,der=0): return np.stack(splev(v,tck,der=der),axis=-1)*scale
+        d=smooth(dense_u,1); dd=smooth(dense_u,2)
+        speed=np.linalg.norm(d,axis=1)
+        curvature=np.abs(d[:,0]*dd[:,1]-d[:,1]*dd[:,0])/np.maximum(speed,1e-12)**3
+        if np.min(speed)>1e-9 and np.max(curvature)*.84*scale<.98:
+            spline=smooth
     dense_xy=spline(dense_u)
     s=np.r_[0,np.cumsum(np.linalg.norm(np.diff(dense_xy,axis=0),axis=1))]
     inv=PchipInterpolator(s,dense_u)
@@ -204,12 +223,13 @@ def rotation(angle):
     a=np.deg2rad(angle); return np.array([[np.cos(a),-np.sin(a)],[np.sin(a),np.cos(a)]])
 
 
-def fit_label(tile, number, label, milestone, scale):
+def fit_label(tile, number, label, milestone, scale, max_tilt_deg=20):
     poly,c,t,n,_,_=tile; region=MplPath(poly,closed=True)
     tangent_angle=read_angle(t)
-    # Favor upright labels, but align with the tangent on turns if required.
-    angles=sorted(set(round(a,2) for a in (0,tangent_angle,tangent_angle*.65,tangent_angle*.35,
-                       np.clip(tangent_angle+15,-90,90),np.clip(tangent_angle-15,-90,90))),key=abs)
+    # Every candidate is limited to the configured tilt, including turns.
+    angles=sorted(set(round(float(np.clip(a,-max_tilt_deg,max_tilt_deg)),2)
+                      for a in (0,tangent_angle,tangent_angle*.65,tangent_angle*.35,
+                                tangent_angle+15,tangent_angle-15)),key=abs)
     offsets=[(0,0),(.10,0),(-.10,0),(0,.10),(0,-.10),(.12,.12),(-.12,.12),(.12,-.12),(-.12,-.12)]
     margin=.085
     for size in np.arange(14.,MIN_LABEL_PT-.01,-.5):
@@ -220,10 +240,13 @@ def fit_label(tile, number, label, milestone, scale):
         number_w=nw+(.10+2*diamond if milestone else 0)
         # Try several widths to obtain different line partitions (not just one greedy wrap).
         candidates=[]
-        max_word=max(width(w,size,'bold') for w in label.split())
+        paragraphs=label.splitlines()
         for w in np.linspace(2.40*scale,.65*scale,20):
-            lines=tuple(wrap_greedy(label,w,size,'bold',split_long=max_word>2.40*scale))
-            if len(lines)<=4 and lines not in candidates: candidates.append(lines)
+            # Explicit newlines are mandatory. Never split a word or a status.
+            lines=tuple(line for paragraph in paragraphs
+                        for line in ( [paragraph] if paragraph.startswith('— ') else
+                                      wrap_greedy(paragraph,w,size,'bold',split_long=False)))
+            if len(lines)<=5 and lines not in candidates: candidates.append(lines)
         candidates.sort(key=lambda ll:(len(ll),max(width(l,size,'bold') for l in ll)))
         feasible=[]
         for lines in candidates:
@@ -312,14 +335,15 @@ def render(cfg, out: Path, pdf=False):
     n=len(cfg['steps']); phase={p['id']:p for p in cfg['phases']}
     # If needed, enlarge geometry rather than reduce text below the readable minimum.
     for scale in (1.,1.12,1.25,1.4,1.6,1.85,2.15,2.5,3.):
-        tiles,outline,rows,tile_length=layout_centerline(n,scale)
-        fits=[fit_label(tile,i+1,s['label'],s.get('milestone',False),scale) for i,(tile,s) in enumerate(zip(tiles,cfg['steps']))]
+        tiles,outline,rows,tile_length=layout_centerline(n,scale,cfg.get('spline_smoothing',0.04))
+        fits=[fit_label(tile,i+1,s['label'],s.get('milestone',False),scale,cfg.get('max_tilt_deg',20)) for i,(tile,s) in enumerate(zip(tiles,cfg['steps']))]
         if all(f is not None for f in fits): break
     else:
         bad=[str(i+1) for i,f in enumerate(fits) if f is None]
         raise ValueError('Cannot fit readable labels for steps '+', '.join(bad)+'. Shorten these labels.')
     first=tiles[0]; last=tiles[-1]
     cap0=(first[4][0]+first[5][0])/2; cap1=(last[4][-1]+last[5][-1])/2
+    # Keep the badges horizontal, as in the original design.
     dir0=np.array([-1.,0.]); dir1=np.array([1. if rows%2 else -1.,0.])
     start=badge_geometry(cap0,dir0,cfg['start_label']); end=badge_geometry(cap1,dir1,cfg['end_label'])
     xmin,ymin=outline.min(axis=0); xmax,ymax=outline.max(axis=0)
