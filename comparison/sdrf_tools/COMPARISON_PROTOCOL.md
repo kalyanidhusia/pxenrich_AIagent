@@ -343,3 +343,34 @@ benchmark accessions). This set remains descriptive (coverage/validity/
 representation); correctness scoring stays governed by SS2C.
 **Outputs inspected before change:** artifact presence and bigbio SDRF biology
 columns only; no correctness evaluation of any arm was performed.
+
+---
+
+## CLARIFICATION 2026-12-10 — Retrospective provenance and independence
+
+Experiment A-extended remains a retrospective descriptive comparison,
+not an independent holdout.
+
+The reported zero intersection with the earlier benchmark accession
+list does not establish absence of previous inspection. The three
+anchor datasets had been examined previously, including descriptive
+coverage and structural validation work. No biological correctness
+evaluation was used for selection. The exact timing of earlier
+validation results relative to the selection decision is not asserted.
+
+The retrospective selection exercise also exposed biological
+annotations for candidates outside the final ten-PXD panel.
+
+These accessions, an additional conservatively excluded screening
+case, and a verified same-study companion have been recorded in the
+eligibility exclusion registers. Private reviewer assignments are
+regenerated before release. The frozen candidate queue is unchanged.
+
+HAMLET artifacts are identified by their pinned repository commit,
+original store path and file checksum. Two artifacts originate from
+v2.0.0 result directories; the remaining eight originate from the
+store-explorer directory. A uniform HAMLET generation version is
+not claimed.
+
+This clarification affects provenance and independence interpretation,
+not the biological eligibility criteria or primary scoring endpoints.
