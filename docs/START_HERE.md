@@ -34,7 +34,7 @@ Welcome. You are building the ground-truth benchmark that an AI system is graded
 |---|---|
 | **Mon Nov 24** | The 2 calibration accessions (12 records) committed & PR'd — labeled independently, no discussing them |
 | **Fri Dec 5** | All 10 accessions: three files in your PR |
-| **Fri Dec 12** | Group adjudication done; final labels merged; benchmark v1.0 tagged |
+| **Fri Dec 11** | Group adjudication done; final labels merged; benchmark v1.0 tagged |
 | **Fri Jan 15, 2027** | Eligibility review: both files emailed privately (see `ELIGIBILITY_REVIEW_START_HERE.md`) |
 | January | Frozen holdout scored at final evaluation |
 

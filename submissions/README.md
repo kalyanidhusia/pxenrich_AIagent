@@ -19,8 +19,12 @@ One folder per student. Submit by **pull request** — never commit to `main` di
 3. Validate locally before pushing:
 
    ```
+   python -m pxenrich.ingest.run_ingest --seed      # build the evidence index once
    python tests/run_benchmark.py submissions/<your-folder>/benchmark_<lastname>.jsonl
    ```
+
+   Commit your labels before you run these. If every record comes back as
+   `dataset_missing`, the index has not been built yet, so run the first command.
 
 4. Open a PR titled `Benchmark: <Your Name> (<n> records)`. CI runs the same
    harness on your file and posts the score report on the PR.
@@ -78,7 +82,7 @@ Training ─▶ Quiz ─▶ Calibration ─▶ Full benchmark ─▶ Adjudicatio
 | Nathanael Williams | ✅ in the adjudication queue — great work! |
 | Oliver Pham | ✅ in the adjudication queue — great work! |
 
-*Every label you commit becomes part of a citable, versioned scientific reference standard — the journey ends with your name on it.* _(auto-updated 2026-12-10 08:02 UTC)_
+*Every label you commit becomes part of a citable, versioned scientific reference standard — the journey ends with your name on it.* _(auto-updated 2026-12-12 02:11 UTC)_
 <!-- tracker-end -->
 
 > Submission status only — individual accuracy and agreement are **never** posted

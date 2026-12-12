@@ -51,6 +51,9 @@ jobs:
           sys.exit(1 if bad else 0)
           EOF
 
+      - name: Build the evidence index from the bundled seed (offline)
+        run: python -m pxenrich.ingest.run_ingest --seed
+
       - name: Run benchmark harness (score report — disagreements are findings, not failures)
         continue-on-error: true
         run: |

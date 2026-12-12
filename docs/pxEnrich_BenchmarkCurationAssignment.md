@@ -153,7 +153,7 @@ Two unusual scoring notes:
 | --- | --- |
 | **Mon Nov 24** | 2 calibration accessions (12 records) committed & PR'd — independently; no discussing them |
 | **Fri Dec 5** | All 10 accessions: three files in your PR |
-| **Fri Dec 12** | Adjudication done; final labels merged; benchmark v1.0 tagged |
+| **Fri Dec 11** | Adjudication done; final labels merged; benchmark v1.0 tagged |
 | January | Holdout scored at final evaluation |
 
 ## AI-use policy
