@@ -22,7 +22,7 @@ MCP server (4 tools) ───┘           │                         ▲
 
 Evidence snapshot: **2026-12-10** · One product, one BioData Mining manuscript.
 
-![Serpentine project roadmap: numbered milestones and status labels](docs/project_tracker/pxenrich_roadmap.svg)
+![Serpentine project roadmap: numbered milestones and status labels](docs/project_tracker/claude_pxenrich_roadmap.png)
 
 **3/12** milestones implemented or verified (2 code implemented, 1 verified); **2** active. This is a milestone count, not an estimate of remaining effort.
 
