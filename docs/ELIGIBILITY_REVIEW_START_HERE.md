@@ -1,6 +1,6 @@
 # Start here: biological eligibility review
 
-Welcome back, and thank you for the care you put into the benchmark. This is the next assignment in the pxEnrich project. You will decide, one dataset at a time, whether the material measured in a public proteomics deposit represents breast cancer. Your decisions determine which datasets can enter the independent evaluation in the paper, so this is real research work with your name on it.
+Welcome back, and thank you for the care you put into the benchmark. This is the next assignment in the pxEnrich project. You will decide, one dataset at a time, whether the material measured in a public proteomics deposit represents breast cancer. Your reviews will help us choose datasets for the independent evaluation in our paper.
 
 This page gives you the steps in order, with dates. Everything you need is linked from here.
 
@@ -13,7 +13,7 @@ This page gives you the steps in order, with dates. Everything you need is linke
 | **Monday, January 4, 2027** | Suggested checkpoint. Aim to have your shared set finished by this date. This is guidance and not a deadline. |
 | **Friday, January 15, 2027, 11:59 PM Central Time** | Final deadline. Both completed files are emailed privately to Dr. Dhusia. |
 
-The review is self-paced over the winter break. Once you are comfortable with the SOP, most accessions take roughly ten to fifteen minutes, and you will have between 46 and 47 accessions, so please plan for about ten to twelve hours in total. These times are estimates, and a careful slow review is always better than a fast one.
+The review is self-paced over the winter break. Once you are comfortable with the SOP, most accessions take roughly ten to fifteen minutes, and you will have between 45 and 46 accessions, so please plan for about ten to twelve hours in total. These times are estimates, and a careful slow review is always better than a fast one.
 
 ## The steps, in order
 
@@ -31,16 +31,18 @@ The review is self-paced over the winter break. Once you are comfortable with th
 
 ### Step 1 commands
 
-Please run these from inside your copy of the repository. They bring in the new instructions and the validator. They do not touch your benchmark work.
+Keep your earlier benchmark work as it is. Create a separate copy of the repository for this assignment. Run the following commands from the parent directory of your existing repository.
 
 ```bash
-git checkout main
-git pull https://github.com/kalyanidhusia/pxenrich_AIagent.git main
+git clone --branch main --single-branch https://github.com/kalyanidhusia/pxenrich_AIagent.git pxenrich-eligibility
+cd pxenrich-eligibility
 ```
 
 ### Step 4, the practice exercise
 
-Please fill in `comparison/validation_set/training/practice_submission_template.tsv` for the five practice cases and email it to Dr. Dhusia with this subject line.
+Copy `comparison/validation_set/training/practice_submission_template.tsv` to a private folder outside the repository. Complete the five practice cases and email the completed TSV to Dr. Dhusia with the subject line below.
+
+Use your name in the reviewer column for this private practice exercise. You will receive your reviewer ID later. Do not run the actual assignment validator on the practice file because the practice set includes a synthetic accession.
 
 ```text
 pxEnrich | Eligibility practice | Your Name
