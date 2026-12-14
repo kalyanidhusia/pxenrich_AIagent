@@ -112,6 +112,22 @@ class SelectorTests(unittest.TestCase):
         self.assertEqual(len(as_model["primary_model"]), 3)
         self.assertEqual(as_animal["pools"]["animal_model"], 12)
 
+    def test_unseparated_xenograft_is_valid_and_never_sampled(self):
+        queue, decisions, classes, excluded = world()
+        for i in range(8, 12):
+            classes[acc(i)] = "xenograft_unseparated"
+        cfg = dict(CFG, xenograft_stratum="primary_model")
+        cohort, reserve, report = select(queue, decisions, classes, excluded, cfg)
+        seen = {a for v in cohort.values() for a in v} | {a for v in reserve.values() for a in v}
+        self.assertFalse(seen & {acc(i) for i in range(8, 12)})
+        self.assertEqual(report["n_xenograft_unseparated"], 4)
+        self.assertEqual(report["pools"]["primary_model"], 4)
+
+    def test_unseparated_xenograft_does_not_need_the_mapping(self):
+        queue, decisions, classes, excluded = world()
+        classes[acc(10)] = "xenograft_unseparated"
+        select(queue, decisions, classes, excluded, CFG)   # mapping still pending, must not raise
+
     def test_excluded_accession_needs_no_decision(self):
         queue, decisions, classes, excluded = world()
         self.assertNotIn(acc(36), decisions)

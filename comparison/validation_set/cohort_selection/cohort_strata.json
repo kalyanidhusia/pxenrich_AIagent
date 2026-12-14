@@ -1,5 +1,5 @@
 {
-  "_comment": "Locked by COMPARISON_PROTOCOL.md AMENDMENT 2026-12-14. Change only by a dated amendment.",
+  "_comment": "Locked by COMPARISON_PROTOCOL.md AMENDMENT 2026-12-14 and 2026-12-14B. Change only by a dated amendment.",
   "seed": 20261206,
   "targets": {
     "primary_clinical": 15,
@@ -7,6 +7,6 @@
     "animal_model": 6,
     "negative_control": 10
   },
-  "xenograft_stratum": "pending_expert_decision",
+  "xenograft_stratum": "primary_model",
   "negative_reasons": ["breast_cancer_context_only", "not_breast_cancer_material"]
 }
