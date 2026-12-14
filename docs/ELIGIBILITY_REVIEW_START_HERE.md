@@ -12,6 +12,8 @@ This page gives you the steps in order, with dates. Everything you need is linke
 | **Within two working days of your practice email** | Dr. Dhusia returns feedback, your authorization to begin, your reviewer ID and your two assignment files. |
 | **Monday, January 4, 2027** | Suggested checkpoint. Aim to have your shared set finished by this date. This is guidance and not a deadline. |
 | **Friday, January 15, 2027, 11:59 PM Central Time** | Final deadline. Both completed files are emailed privately to Dr. Dhusia. |
+| **Friday, January 29, 2027** | The next round begins. Reference labeling assignments are sent. See "What comes after January 15" below. |
+| **Friday, February 19, 2027** | Reference labeling is due. |
 
 The review is self-paced over the winter break. Once you are comfortable with the SOP, most accessions take roughly ten to fifteen minutes, and you will have between 45 and 46 accessions, so please plan for about ten to twelve hours in total. These times are estimates, and a careful slow review is always better than a fast one.
 
@@ -66,6 +68,21 @@ The practice exercise is not graded. Its purpose is to let you try the method sa
 | Your submission | An email reply to Dr. Dhusia, with two attachments |
 
 Your earlier benchmark files stay where they are, in `submissions/<your-folder>/`, and nothing about them changes.
+
+## What comes after January 15
+
+Nothing in this section changes your current assignment. It is here so that you can plan your spring.
+
+A cancer proteomics expert has reviewed the project and joined it as our scientific advisor. The expert agreed with the approach and suggested ways to make the final evaluation stronger. With Dr. Faith's agreement, we have adopted them.
+
+After the eligibility review, there will be one more round, called reference labeling. It works much like the benchmark you already completed.
+
+- We will select 46 datasets from the ones you and your teammates judged. They will include patient specimens, laboratory models, animal models, and some datasets that are not breast cancer at all.
+- Each of you will label a share of them on seven fields. These are the six fields you know from the benchmark, plus PR status.
+- Dr. Dhusia will label every dataset independently as the second reviewer, so the workload for each of you is about 55 to 70 judgments. The benchmark was 60.
+- Assignments will be sent on Friday, January 29, 2027, and the work is due on Friday, February 19, 2027.
+
+Full instructions will be posted in January. The paper is now planned for submission in March 2027.
 
 ## Questions
 

@@ -374,3 +374,45 @@ not claimed.
 
 This clarification affects provenance and independence interpretation,
 not the biological eligibility criteria or primary scoring endpoints.
+
+---
+
+## AMENDMENT 2026-12-14: Independent evaluation design after expert review
+
+**What changed.** This amendment revises section 2C (independent validation set) and section 14 (human reference and adjudication). The primary endpoint in section 1 is unchanged.
+
+1. **Human-only primary cohort.** The primary independent evaluation is restricted to human-derived specimens. Animal models are evaluated as a separate secondary set and are not pooled into the primary estimate.
+
+2. **Specimen class.** At eligibility adjudication, the instructor records one specimen class for every eligible accession in the sidecar file `comparison/validation_set/cohort_selection/specimen_class.tsv`. The classes are `clinical_specimen`, `experimental_model` (for example human cell lines and organoids), `xenograft` and `animal_model`. Clinical specimens and experimental models of human disease are sampled and reported as separate strata. The stratum that receives xenografts awaits the domain expert's decision. The selector refuses to run while that setting is pending, and the decision will be recorded by a dated amendment before selection.
+
+3. **Cohort size.** The target of "at least 12 independent PXDs" is replaced by fixed targets: 15 clinical specimens and 15 experimental models in the primary cohort, 6 animal models in the secondary set, and 10 biologically ineligible negative controls, for 46 accessions. If one human stratum has fewer eligible accessions than its target, the unfilled slots are taken from the other human stratum, and the shortfall is reported. Other shortfalls are reported and not backfilled. A selected accession that later proves unusable is replaced by the next accession in the committed reserve order for its stratum, and each replacement is recorded by a dated amendment.
+
+4. **Negative controls.** Ten accessions adjudicated as not eligible are sampled, split evenly between the reason codes `breast_cancer_context_only` and `not_breast_cancer_material` where available. They receive reference labels in the same way as the primary cohort. The negative-control result is the proportion of these accessions for which a system asserts breast cancer as the disease of the measured material, or asserts a breast cancer subtype or receptor status. It is reported separately and is not pooled into the primary estimate.
+
+5. **Seven scored fields.** PR status is added as a scored field in the independent evaluation, alongside disease context, organism context, sample type, subtype, ER status and HER2 status. The development benchmark remains a six-field resource and is not relabeled under this amendment.
+
+6. **Reference labels come first.** Each selected accession is labeled on the seven fields by two reviewers who work independently and who are blind to every system output: one student reviewer and the instructor. System outputs are then compared with the frozen reference by committed code. This satisfies the two-reviewer requirement in section 14. System assertions that the reference cannot decide, such as scope errors, are reviewed by two reviewers who are blind to system identity.
+
+7. **Safeguards for the instructor as reviewer.** The instructor developed pxEnrich. Two safeguards therefore apply. First, no system output for a cohort accession is generated or viewed between cohort selection and the freezing of both sets of reference labels, and the SHA-256 of each frozen label file is recorded before any system is run. Second, the instructor does not resolve disagreements between her own labels and a student's labels. Differences that the committed normalization rules classify as value variants are not disagreements. The remaining disagreements are settled by the designated domain expert, who records an assessment before seeing either reviewer's label. If the remaining disagreements exceed the number the expert has agreed to review, which will be recorded by a dated amendment before labeling begins, the excess is resolved by a third student reviewer who is blind to both labels and to all system outputs, and the expert reviews a random sample of those resolutions. Each resolved disagreement records whether the expert or a third reviewer settled it, so that results can be reported with that distinction.
+
+8. **Expert review of eligibility decisions.** The domain expert reviews the eligibility disagreements that internal adjudication cannot settle, together with a seeded random sample of cases on which the student reviewers agree. In every case the expert's assessment is recorded before any student or computational answer is shown. The sample sizes will be fixed by a dated amendment before January 15, 2027.
+
+9. **Second review of solo accessions.** Each solo accession has one student reviewer. The second review named in project documents is the instructor's verification of every solo recommendation during adjudication.
+
+10. **Engine-exposed accessions.** In addition to the training-exposure and study-family exclusions, accessions present in the bundled seed index (`data/seed/seed_datasets.json`) are not eligible for sampling, because the engine has already produced output for them. On this date that removes 22 further accessions from the 212-accession queue, leaving 181 candidates. These accessions remain in the student review assignments and contribute to the eligibility agreement statistics only.
+
+11. **Selector.** The deterministic selector required by `SAMPLING_REQUIREMENTS.md` is implemented in `comparison/validation_set/cohort_selection/select_independent_cohort.py`, with its tests and its locked configuration `cohort_strata.json`. It uses the sampling seed reserved in `PROVENANCE.json` (20261206).
+
+12. **Specimen-level heterogeneity, exploratory.** The accession-level scope of pxEnrich assertions is a stated limitation. As a secondary descriptive analysis of Experiment A-extended, the specimen-level values in the community SDRF files are compared with the accession-level engine status for the same field. This analysis was first run on 2026-12-14, before this amendment, and found more than one specimen-level disease value in 4 of the 10 accessions. It is therefore exploratory and is reported as such.
+
+13. **Schedule.** Reference labeling is assigned on January 29, 2027 and is due on February 19, 2027. The target submission date is March 19, 2027.
+
+14. **Rule lock.** `rule:v0.2` is locked by a tagged commit before the first student eligibility submission is opened, and no later than January 15, 2027. This is earlier than the lock point in section 3, because the instructor reads the candidate datasets during eligibility adjudication and reference labeling. A rule change made after that tag does not enter the primary analysis. If `rule:v0.2` is not locked by that date, the primary analysis uses `rule:v0.1`, and any later version is reported as a secondary result.
+
+15. **Demonstration cases.** Demonstration, showcase and documentation examples are drawn only from datasets already used in development, training or the retrospective comparison, or from synthetic fixtures. No cohort accession is used for demonstration, rule development or debugging before scoring is complete.
+
+**Why.** The designated cancer-proteomics domain expert reviewed the project brief on 2026-12-14 and recommended items 1, 2, 4 and 5, the review of agreed cases in item 8, and attention to specimen-level granularity. The project leader agreed to a larger cohort and a March submission on the same day, and the instructor then set the cohort targets in item 3. Twelve accessions could not support separate reporting of the strata the expert requested.
+
+**Outputs inspected before this change.** No student eligibility review had been returned. No reference label existed for any queue accession, and the cohort had not been selected. The instructor had seen the automatic eligibility prescreen for the queue, which concerns eligibility only. Engine output existed for the seed-index accessions, which item 10 removes. An earlier exploratory survey applied preliminary extraction rules in bulk to breast-cancer-related PRIDE records, and per-accession outputs from that survey are not consulted during cohort selection or reference labeling. The exploratory result in item 12 concerns the retrospective set only.
+
+**Effect on the analysis.** The population and size of the primary analysis change, and PR status is added to the scored fields. The primary endpoint, the comparison systems and the scoring definitions are unchanged. The lock point for `rule:v0.2` moves earlier. The animal-model set, the negative-control result and the heterogeneity analysis are secondary.
