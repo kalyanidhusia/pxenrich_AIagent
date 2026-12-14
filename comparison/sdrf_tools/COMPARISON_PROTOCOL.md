@@ -416,3 +416,43 @@ not the biological eligibility criteria or primary scoring endpoints.
 **Outputs inspected before this change.** No student eligibility review had been returned. No reference label existed for any queue accession, and the cohort had not been selected. The instructor had seen the automatic eligibility prescreen for the queue, which concerns eligibility only. Engine output existed for the seed-index accessions, which item 10 removes. An earlier exploratory survey applied preliminary extraction rules in bulk to breast-cancer-related PRIDE records, and per-accession outputs from that survey are not consulted during cohort selection or reference labeling. The exploratory result in item 12 concerns the retrospective set only.
 
 **Effect on the analysis.** The population and size of the primary analysis change, and PR status is added to the scored fields. The primary endpoint, the comparison systems and the scoring definitions are unchanged. The lock point for `rule:v0.2` moves earlier. The animal-model set, the negative-control result and the heterogeneity analysis are secondary.
+
+---
+
+## AMENDMENT 2026-12-14B: Expert decisions on xenografts, triple-negative inference and review sizes
+
+**What changed.** This amendment records three decisions that AMENDMENT 2026-12-14 left open. The designated domain expert gave them in writing on 2026-12-14.
+
+1. **Xenografts.** Patient-derived xenografts count as experimental models of human disease in the primary human cohort, provided that the human and murine contributions to the measured proteome can be distinguished. At specimen class assignment, the instructor records `xenograft` only when the source documents that separation, for example a species-specific database search or reported human-specific peptides. A xenograft without documented separation is recorded as `xenograft_unseparated`. It remains biologically eligible, it is not sampled in any stratum, and its count is reported. The reason for each choice is recorded in the `basis` column of `specimen_class.tsv`. The setting `xenograft_stratum` in `cohort_strata.json` is now `primary_model`.
+
+2. **Triple-negative inference.** When a credible source explicitly describes a tumor or a cell line as triple negative, ER, PR and HER2 may each be recorded as negative. Every such label is marked as inferred from the triple-negative statement, and it is kept distinct from a label supported by documented receptor assay results. The inference applies only to the specimens that the source describes as triple negative, and it is never extended to the other specimens in a mixed deposit. This policy governs the reference labels of the independent evaluation, the adjudication of the development benchmark, and `rule:v0.2`. The evidence basis, assay or inferred, is recorded for each receptor reference label. In the primary endpoint, an inferred negative that rests on an explicit triple-negative statement for the correct specimens is a supported assertion. Results by evidence basis are reported as a secondary analysis.
+
+3. **Expert review sizes.** The expert reviews up to 15 cases in each of two rounds, and records an assessment before any student, instructor or computational answer is shown.
+
+   - **Round 1, eligibility, late January 2027.** Up to 9 cases are drawn from the eligibility disagreements that internal adjudication cannot settle. At least 6 cases are drawn from accessions on which the reviewing parties agree, split evenly between agreed eligible and agreed not eligible where available. If fewer than 9 disagreements exist, the remaining places go to agreed cases. Draws use the reserved seed 20261206 with the label `expert_round1`. A disagreement that is not sent to the expert stays `unresolved` and is never sampled.
+
+   - **Round 2, reference labels, late February 2027.** Every disagreement between the student label and the instructor label that remains after normalization goes to a third student reviewer, who is blind to both labels and to all system outputs. The expert independently adjudicates 10 of those disagreements, drawn with the seed 20261206 and the label `expert_round2` and spread as evenly as possible across the seven fields, together with 5 agreed items drawn the same way. The expert's decision is final for every case the expert reviews. For the 10 disagreements, agreement between the third reviewer's resolution and the expert's decision is reported as a check on the third-reviewer procedure. This fixes the numbers that items 7 and 8 of AMENDMENT 2026-12-14 left to a later amendment.
+
+**Why.** The domain expert answered the three open questions on 2026-12-14. Fixing them now, before any student eligibility review is returned and before any cohort accession is selected, keeps them prospective.
+
+**Outputs inspected before this change.** No student eligibility review had been returned, no cohort accession had been selected, and no reference label existed. The triple-negative question arose from the development benchmark, where reviewers disagreed on the calibration accession PXD046327 and where `rule:v0.1` treats ER and HER2 inconsistently for that accession. The expert was told that students and current rules disagreed. The expert was not shown any individual student label or any engine output.
+
+**Effect on the analysis.** The primary endpoint is unchanged. The triple-negative policy determines how receptor labels are set in the reference and how supported assertions are judged. The xenograft decision determines the composition of the experimental-model stratum. The evidence-basis breakdown and the third-reviewer check are secondary.
+
+---
+
+## CLARIFICATION 2026-12-14: How the round 1 expert decisions are recorded
+
+**What is clarified.** AMENDMENT 2026-12-14B fixed the size of the expert's round 1 review of eligibility. This note states how its results enter the record. It adds no analysis and it changes no endpoint.
+
+1. Internal adjudication of every assigned accession is completed before the round 1 cases are drawn. The cases are drawn once and are not redrawn.
+
+2. The expert's decision is final for each round 1 case the expert answers, including a case on which the students and the instructor had agreed. The number of agreed cases the expert overturns is reported with an exact binomial 95% interval, as a descriptive estimate of the error that remains in the agreed eligibility decisions. Decisions outside the reviewed cases are not changed on the basis of that estimate. Each selected accession is examined again by two reviewers during reference labeling, and item 3 of AMENDMENT 2026-12-14 governs its replacement if it proves unusable.
+
+3. If the expert returns no answer for a case, a disagreement stays `unresolved`, and an agreed case keeps the decision it had before the draw. The number of unanswered cases is reported.
+
+4. The published decision table records who settled each accession as a role, `instructor` or `expert`, and it records no names. The reason codes of adjudicated decisions are the codes of the approved submission format.
+
+**Why.** These rules are built into the intake tool, `comparison/validation_set/review_intake/intake_reviews.py`. The tool and this note are committed together, before any review is returned, so that none of these rules can be chosen after the data are seen.
+
+**Outputs inspected before this change.** None. No student eligibility review had been returned, and the tool was tested only on synthetic submissions.

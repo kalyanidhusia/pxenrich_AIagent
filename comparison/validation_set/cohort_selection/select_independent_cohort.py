@@ -18,7 +18,8 @@ What it does, in order
    classes, and stops with an error if anything needed is missing.
 4. Draws each stratum with a fixed public seed:
      primary_clinical   eligible, human clinical specimens
-     primary_model      eligible, experimental models of human disease
+     primary_model      eligible, experimental models of human disease, including
+                        xenografts whose human and host proteins can be distinguished
      animal_model       eligible, animal models (reported separately)
      negative_control   adjudicated as NOT eligible (biologically ineligible)
    Unresolved accessions are never sampled.
@@ -45,7 +46,10 @@ VSET = HERE.parent
 REPO = VSET.parent.parent
 
 ELIGIBILITY = {"yes", "no", "unresolved"}
-CLASSES = {"clinical_specimen", "experimental_model", "xenograft", "animal_model"}
+CLASSES = {"clinical_specimen", "experimental_model", "xenograft", "xenograft_unseparated", "animal_model"}
+# "xenograft" means the human and host contributions to the measured proteome can be distinguished.
+# "xenograft_unseparated" means they cannot. It is a valid class, and it is never sampled
+# (COMPARISON_PROTOCOL.md, AMENDMENT 2026-12-14B).
 XENOGRAFT_OPTIONS = {"primary_model", "animal_model"}
 STRATA = ("primary_clinical", "primary_model", "animal_model", "negative_control")
 
@@ -177,8 +181,9 @@ def select(queue, decisions, classes, excluded, cfg):
             pools["primary_model"].append(a)
         elif c == "animal_model":
             pools["animal_model"].append(a)
-        else:  # xenograft
+        elif c == "xenograft":
             pools[xeno_to].append(a)
+        # xenograft_unseparated is eligible but is not placed in any stratum
     pools["negative_control"] = [a for a in candidates if decisions[a]["final_eligibility"] == "no"]
 
     seed, targets = cfg["seed"], cfg["targets"]
@@ -233,6 +238,7 @@ def select(queue, decisions, classes, excluded, cfg):
         "n_candidates": len(candidates),
         "n_unresolved": sum(1 for a in candidates if decisions[a]["final_eligibility"] == "unresolved"),
         "n_xenograft": len(xeno),
+        "n_xenograft_unseparated": sum(1 for a in eligible if classes[a] == "xenograft_unseparated"),
     }
     return cohort, reserve, report
 
@@ -308,7 +314,8 @@ def main():
         accs = sorted(by_reason.get(why, []))
         lines.append(f"- {why} ({len(accs)}): " + (", ".join(accs) if accs else "none") + ".")
     lines += ["", f"Candidates after removal: {report['n_candidates']}. Unresolved and never sampled: "
-              f"{report['n_unresolved']}. Eligible xenografts: {report['n_xenograft']}.", "",
+              f"{report['n_unresolved']}. Eligible xenografts with separable human and host proteins: {report['n_xenograft']}. "
+              f"Eligible xenografts without that separation, never sampled: {report['n_xenograft_unseparated']}.", "",
               "## Strata", "", "| Stratum | Available | Target | Selected |", "|---|---:|---:|---:|"]
     for s in STRATA:
         lines.append(f"| {s} | {report['pools'][s]} | {report['targets'][s]} | {report['selected'][s]} |")
