@@ -5,25 +5,25 @@ This note was generated on 2026-12-10 by `make_review_assignments.py`. It contai
 ## Inputs
 
 - Frozen queue: `eligibility_review_queue.tsv`, 212 candidates, SHA-256 `15adceb6a82c89e69b2ac3d8c936fa66cbed99775c3fd5bd1653a9477362bc42` (verified against `FROZEN_INPUTS.sha256`).
-- Training-exposed accessions removed before assignment (2): PXD051458, PXD060347.
-- Study-family accessions removed before assignment (0): none in the queue.
-- Accessions assigned: 210.
+- Training-exposed accessions removed before assignment (8): PXD003544, PXD005554, PXD008246, PXD020585, PXD021394, PXD024139, PXD051458, PXD060347.
+- Study-family accessions removed before assignment (1): PXD015773.
+- Accessions assigned: 203.
 
 ## Allocation
 
 - Public seed: 20261210. The eligible accessions are sorted, shuffled with this seed, and the first 14 form the shared set.
 - Shared set: 14 accessions, reviewed independently by all 6 reviewers (the agreement set).
-- Solo sets: the remaining 196 accessions, dealt in turn to reviewer IDs R01 to R06. Each solo accession has one student reviewer, and the instructor verifies every solo recommendation during adjudication.
+- Solo sets: the remaining 189 accessions, dealt in turn to reviewer IDs R01 to R06. Each solo accession has one student reviewer, and the instructor verifies every solo recommendation during adjudication.
 - Reviewer IDs are mapped to students by a private random draw that does not use the public seed. The mapping is held only by the instructor, outside this repository.
 
 | Reviewer ID | Shared | Solo | Total |
 |---|---:|---:|---:|
-| R01 | 14 | 33 | 47 |
-| R02 | 14 | 33 | 47 |
-| R03 | 14 | 33 | 47 |
-| R04 | 14 | 33 | 47 |
-| R05 | 14 | 32 | 46 |
-| R06 | 14 | 32 | 46 |
+| R01 | 14 | 32 | 46 |
+| R02 | 14 | 32 | 46 |
+| R03 | 14 | 32 | 46 |
+| R04 | 14 | 31 | 45 |
+| R05 | 14 | 31 | 45 |
+| R06 | 14 | 31 | 45 |
 
 ## Commitment hashes of the private assignment files
 
@@ -31,18 +31,18 @@ These SHA-256 values allow the released, de-identified assignment files to be ve
 
 | File | SHA-256 |
 |---|---|
-| `R01_shared_assigned.tsv` | `7878963abe6cf23a4e370b0cfdee5ab2e8e10c5758abe640207f00f8d3342ac1` |
-| `R01_solo_assigned.tsv` | `1dabe517897c9c5c9b6164fff87d45be31f9d4b8d6f4d14e57d2f523be67c188` |
-| `R02_shared_assigned.tsv` | `69034a6f980fa04d6a21dad93f782b8eb30843516ff353b9f0d144cac0db2134` |
-| `R02_solo_assigned.tsv` | `32c9e86d4cebdb168590c35d17bb7748aed2d85a003619f17961ef78189f96ac` |
-| `R03_shared_assigned.tsv` | `4d0475249494c1f6e92d7157dde311f4ac79e813c44c1cd443b28d055624abca` |
-| `R03_solo_assigned.tsv` | `1e022fd4081c02e76efbe76ed5fb268664e2c6ac8516e84a40e783af7c27e9d9` |
-| `R04_shared_assigned.tsv` | `aa0c16d961b2716b0ccd63862749b517f29167e5326a74fe1162e12a9d03b4c3` |
-| `R04_solo_assigned.tsv` | `324da4948ec358840088158bf516cbec319a8017c04e04122eaaf8ad511fdf02` |
-| `R05_shared_assigned.tsv` | `1165a9083ac0d8b50f3393e8313cc4de514497b8a51a14d3fa5d2ea47251efbe` |
-| `R05_solo_assigned.tsv` | `1a90a08cbf5a299c653949708b2f4f40b14b1f7df89dec5fde3801262d72fd4c` |
-| `R06_shared_assigned.tsv` | `7eadba90d5a421462ea91bf8c83eea98e8a48484ae35b821d14a677db0c112f1` |
-| `R06_solo_assigned.tsv` | `b71cfcb7059d3fe7483c695e9192670f8ff46e54fe8aeadf3bc689f0ace77d83` |
+| `R01_shared_assigned.tsv` | `1918f718ab73b015ccc95f1258410b98c136d950bfc64f3c9129d1393c698a11` |
+| `R01_solo_assigned.tsv` | `ad9e78e2ebf43afd8a6f2a3a6c0920206b737fcada7f7c84dbf099ba3baf3cb5` |
+| `R02_shared_assigned.tsv` | `f75270be4fd72997c025865b1e9cb6bf4a2206e5d285366de653d179b933de43` |
+| `R02_solo_assigned.tsv` | `f86ecb8dbf2ee332ee9e6a99e2d189aef016a66186af056ec21377664832723f` |
+| `R03_shared_assigned.tsv` | `01013fac89aecb16a32743a2e2e687b28193086e05d40df0d6471b14469cd50d` |
+| `R03_solo_assigned.tsv` | `eb050010b3cc1acada385a914a40188c9b4dfd59d4e61051a49f6dc19f35ee1d` |
+| `R04_shared_assigned.tsv` | `461f67860d2a4f862d5d113ddc138bebef11421d50662c4a182c57dd9dad2543` |
+| `R04_solo_assigned.tsv` | `6e3683b4b80cb418d5e5e6e8e9a6b496c9901b6e0624a7f0b819c74902d8ed97` |
+| `R05_shared_assigned.tsv` | `9aa388ee24cbdf9dba60f00e0679880462f8302979260f383d8db0ea7bb87d9f` |
+| `R05_solo_assigned.tsv` | `7bf8474642d095aa51ceb8d8727d50208bb2e50765545d65a2cd50d67c057415` |
+| `R06_shared_assigned.tsv` | `cf2d7debc490ecfd278cf109990e275213c45bc7c791fd21892cb4961e22dba4` |
+| `R06_solo_assigned.tsv` | `d21a7caa7b2f1c752b93ef5422bbe9145ca3d03a64cb7065f87de87b035eca18` |
 
 ## Process
 
