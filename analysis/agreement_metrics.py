@@ -62,6 +62,19 @@ ERROR_TAXONOMY = (
 # Loading
 # ---------------------------------------------------------------------------
 
+def parse_source_step(value):
+    """Return source_step as an int, or None when it is missing or is not a whole
+    number. A student may write a word such as "unknown"; that record is kept and
+    falls in the "unstated" band, and the student's file is never changed."""
+    if value is None or isinstance(value, bool):
+        return None
+    try:
+        number = float(str(value).strip())
+    except ValueError:
+        return None
+    return int(number) if number.is_integer() else None
+
+
 def load_submissions(sub_dir: str = SUBMISSIONS_DIR) -> pd.DataFrame:
     """Load every student JSONL under submissions/<folder>/ into one frame.
 
@@ -96,7 +109,7 @@ def load_submissions(sub_dir: str = SUBMISSIONS_DIR) -> pd.DataFrame:
                         "field": r.get("field"),
                         "status": status,
                         "value": (r.get("expected_value") or None),
-                        "source_step": int(step) if step not in (None, "") else None,
+                        "source_step": parse_source_step(step),
                         "evidence_quote": r.get("evidence_quote"),
                         "rationale": r.get("rationale"),
                         "set": r.get("set"),

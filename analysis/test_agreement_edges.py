@@ -80,3 +80,18 @@ def test_duplicate_gate_requires_explicit_resolution(tmp_path):
     assert len(unresolved_duplicates(dups, rp)) == 1          # empty resolution
     open(rp, "w").write("x\tPXD1\tsubtype\tkeep last judgment\n")
     assert len(unresolved_duplicates(dups, rp)) == 0          # explicit resolution
+
+def test_source_step_that_is_not_a_number_is_kept_as_unstated(tmp_path):
+    import json
+    from agreement_metrics import load_submissions, parse_source_step
+    assert [parse_source_step(v) for v in (3, "4", " 5 ", 2.0, "unknown", "", None, True, 2.5)] == \
+        [3, 4, 5, 2, None, None, None, None, None]
+    folder = tmp_path / "student-x"
+    folder.mkdir()
+    base = {"accession": "PXD1", "field": "subtype", "expected_status": "unknown", "expected_value": None}
+    with open(folder / "benchmark.jsonl", "w", encoding="utf-8") as fh:
+        fh.write(json.dumps(dict(base, source_step="unknown")) + "\n")
+        fh.write(json.dumps(dict(base, field="er_status", source_step=3)) + "\n")
+    df = load_submissions(str(tmp_path))
+    assert len(df) == 2                                            # the record is kept, not dropped
+    assert df["source_step"].isna().sum() == 1 and df["source_step"].max() == 3
