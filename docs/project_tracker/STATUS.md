@@ -1,6 +1,6 @@
 # pxEnrich AIagent — Evidence and acceptance criteria
 
-Snapshot: 2026-12-10
+Snapshot: 2026-12-14
 
 Status: BUILT = implemented, not necessarily tested; VERIFIED = named acceptance gate met; REPORTED = local/prior evidence; ACTIVE = in progress; PENDING = not established; BLOCKED = known blocker.
 
@@ -25,64 +25,64 @@ Student tracker evidence: submissions/README.md, GitHub audit 2026-12-10 UTC
 
 | Accession | Context | Component | Status | Evidence |
 |---|---|---|---|---|
-| PXD002619 | Clinical tumors / reference material | bigbio_artifact | Reported | User local artifact listing, Dec 9 2026. |
-| PXD002619 | Clinical tumors / reference material | hamlet_artifact | Reported | User local artifact listing, Dec 9 2026. |
-| PXD002619 | Clinical tumors / reference material | bigbio_validation | Pass | User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned. |
-| PXD002619 | Clinical tumors / reference material | hamlet_validation | Fail | User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned. |
+| PXD002619 | Clinical tumors / reference material | bigbio_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD002619 | Clinical tumors / reference material | hamlet_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD002619 | Clinical tumors / reference material | bigbio_validation | Pass | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
+| PXD002619 | Clinical tumors / reference material | hamlet_validation | Fail | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
 | PXD002619 | Clinical tumors / reference material | pxenrich | Unverified | — |
 | PXD002619 | Clinical tumors / reference material | scoring | Unverified | — |
-| PXD018830 | Breast-tumor DIA | bigbio_artifact | Reported | User local artifact listing, Dec 9 2026. |
-| PXD018830 | Breast-tumor DIA | hamlet_artifact | Reported | User local artifact listing, Dec 9 2026. |
-| PXD018830 | Breast-tumor DIA | bigbio_validation | Pass + warning | User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned. |
-| PXD018830 | Breast-tumor DIA | hamlet_validation | Fail | User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned. |
+| PXD018830 | Breast-tumor DIA | bigbio_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD018830 | Breast-tumor DIA | hamlet_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD018830 | Breast-tumor DIA | bigbio_validation | Pass + warning | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
+| PXD018830 | Breast-tumor DIA | hamlet_validation | Fail | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
 | PXD018830 | Breast-tumor DIA | pxenrich | Unverified | — |
 | PXD018830 | Breast-tumor DIA | scoring | Unverified | — |
-| PXD015790 | TNBC experiment | bigbio_artifact | Reported | User local artifact listing, Dec 9 2026. |
-| PXD015790 | TNBC experiment | hamlet_artifact | Reported | User local artifact listing, Dec 9 2026. |
-| PXD015790 | TNBC experiment | bigbio_validation | Pass | User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned. |
-| PXD015790 | TNBC experiment | hamlet_validation | Fail | User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned. |
+| PXD015790 | TNBC experiment | bigbio_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD015790 | TNBC experiment | hamlet_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD015790 | TNBC experiment | bigbio_validation | Pass | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
+| PXD015790 | TNBC experiment | hamlet_validation | Fail | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
 | PXD015790 | TNBC experiment | pxenrich | Unverified | — |
 | PXD015790 | TNBC experiment | scoring | Unverified | — |
-| PXD005554 | Mixed breast/ovarian ECM | bigbio_artifact | Unverified | — |
-| PXD005554 | Mixed breast/ovarian ECM | hamlet_artifact | Unverified | — |
-| PXD005554 | Mixed breast/ovarian ECM | bigbio_validation | Unverified | — |
-| PXD005554 | Mixed breast/ovarian ECM | hamlet_validation | Unverified | — |
+| PXD005554 | Mixed breast/ovarian ECM | bigbio_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD005554 | Mixed breast/ovarian ECM | hamlet_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD005554 | Mixed breast/ovarian ECM | bigbio_validation | Pass + warning | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
+| PXD005554 | Mixed breast/ovarian ECM | hamlet_validation | Fail | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
 | PXD005554 | Mixed breast/ovarian ECM | pxenrich | Unverified | — |
 | PXD005554 | Mixed breast/ovarian ECM | scoring | Unverified | — |
-| PXD008012 | Breast cancer phosphoproteomics | bigbio_artifact | Unverified | — |
-| PXD008012 | Breast cancer phosphoproteomics | hamlet_artifact | Unverified | — |
-| PXD008012 | Breast cancer phosphoproteomics | bigbio_validation | Unverified | — |
-| PXD008012 | Breast cancer phosphoproteomics | hamlet_validation | Unverified | — |
+| PXD008012 | Breast cancer phosphoproteomics | bigbio_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD008012 | Breast cancer phosphoproteomics | hamlet_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD008012 | Breast cancer phosphoproteomics | bigbio_validation | Pass + warning | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
+| PXD008012 | Breast cancer phosphoproteomics | hamlet_validation | Fail | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
 | PXD008012 | Breast cancer phosphoproteomics | pxenrich | Unverified | — |
 | PXD008012 | Breast cancer phosphoproteomics | scoring | Unverified | — |
-| PXD003977 | MCF-7 proteome | bigbio_artifact | Unverified | — |
-| PXD003977 | MCF-7 proteome | hamlet_artifact | Unverified | — |
-| PXD003977 | MCF-7 proteome | bigbio_validation | Unverified | — |
-| PXD003977 | MCF-7 proteome | hamlet_validation | Unverified | — |
+| PXD003977 | MCF-7 proteome | bigbio_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD003977 | MCF-7 proteome | hamlet_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD003977 | MCF-7 proteome | bigbio_validation | Pass + warning | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
+| PXD003977 | MCF-7 proteome | hamlet_validation | Fail | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
 | PXD003977 | MCF-7 proteome | pxenrich | Unverified | — |
 | PXD003977 | MCF-7 proteome | scoring | Unverified | — |
-| PXD021394 | Clinical cohort (related to PXD018830) | bigbio_artifact | Unverified | — |
-| PXD021394 | Clinical cohort (related to PXD018830) | hamlet_artifact | Unverified | — |
-| PXD021394 | Clinical cohort (related to PXD018830) | bigbio_validation | Unverified | — |
-| PXD021394 | Clinical cohort (related to PXD018830) | hamlet_validation | Unverified | — |
+| PXD021394 | Clinical cohort (related to PXD018830) | bigbio_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD021394 | Clinical cohort (related to PXD018830) | hamlet_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD021394 | Clinical cohort (related to PXD018830) | bigbio_validation | Pass | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
+| PXD021394 | Clinical cohort (related to PXD018830) | hamlet_validation | Fail | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
 | PXD021394 | Clinical cohort (related to PXD018830) | pxenrich | Unverified | — |
 | PXD021394 | Clinical cohort (related to PXD018830) | scoring | Unverified | — |
-| PXD001558 | Cancer/endothelial models | bigbio_artifact | Unverified | — |
-| PXD001558 | Cancer/endothelial models | hamlet_artifact | Unverified | — |
-| PXD001558 | Cancer/endothelial models | bigbio_validation | Unverified | — |
-| PXD001558 | Cancer/endothelial models | hamlet_validation | Unverified | — |
+| PXD001558 | Cancer/endothelial models | bigbio_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD001558 | Cancer/endothelial models | hamlet_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD001558 | Cancer/endothelial models | bigbio_validation | Pass + warning | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
+| PXD001558 | Cancer/endothelial models | hamlet_validation | Fail | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
 | PXD001558 | Cancer/endothelial models | pxenrich | Unverified | — |
 | PXD001558 | Cancer/endothelial models | scoring | Unverified | — |
-| PXD012640 | Mixed cell systems | bigbio_artifact | Unverified | — |
-| PXD012640 | Mixed cell systems | hamlet_artifact | Unverified | — |
-| PXD012640 | Mixed cell systems | bigbio_validation | Unverified | — |
-| PXD012640 | Mixed cell systems | hamlet_validation | Unverified | — |
+| PXD012640 | Mixed cell systems | bigbio_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD012640 | Mixed cell systems | hamlet_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD012640 | Mixed cell systems | bigbio_validation | Pass | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
+| PXD012640 | Mixed cell systems | hamlet_validation | Fail | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
 | PXD012640 | Mixed cell systems | pxenrich | Unverified | — |
 | PXD012640 | Mixed cell systems | scoring | Unverified | — |
-| PXD021232 | Mouse cancer-associated muscle | bigbio_artifact | Unverified | — |
-| PXD021232 | Mouse cancer-associated muscle | hamlet_artifact | Unverified | — |
-| PXD021232 | Mouse cancer-associated muscle | bigbio_validation | Unverified | — |
-| PXD021232 | Mouse cancer-associated muscle | hamlet_validation | Unverified | — |
+| PXD021232 | Mouse cancer-associated muscle | bigbio_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD021232 | Mouse cancer-associated muscle | hamlet_artifact | Available | comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32 |
+| PXD021232 | Mouse cancer-associated muscle | bigbio_validation | Pass + warning | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
+| PXD021232 | Mouse cancer-associated muscle | hamlet_validation | Fail | comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32 |
 | PXD021232 | Mouse cancer-associated muscle | pxenrich | Unverified | — |
 | PXD021232 | Mouse cancer-associated muscle | scoring | Unverified | — |
 

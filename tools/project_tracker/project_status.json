@@ -1,6 +1,6 @@
 {
   "title": "pxEnrich AIagent | Project roadmap",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-14",
   "start_label": "START",
   "end_label": "SUBMISSION",
   "phases": [
@@ -150,20 +150,20 @@
       "accession": "PXD002619",
       "context": "Clinical tumors / reference material",
       "bigbio_artifact": {
-        "status": "reported",
-        "evidence": "User local artifact listing, Dec 9 2026."
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "hamlet_artifact": {
-        "status": "reported",
-        "evidence": "User local artifact listing, Dec 9 2026."
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "bigbio_validation": {
         "status": "pass",
-        "evidence": "User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned."
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "hamlet_validation": {
         "status": "fail",
-        "evidence": "User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned."
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "pxenrich": {
         "status": "unverified",
@@ -178,20 +178,20 @@
       "accession": "PXD018830",
       "context": "Breast-tumor DIA",
       "bigbio_artifact": {
-        "status": "reported",
-        "evidence": "User local artifact listing, Dec 9 2026."
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "hamlet_artifact": {
-        "status": "reported",
-        "evidence": "User local artifact listing, Dec 9 2026."
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "bigbio_validation": {
         "status": "pass_warning",
-        "evidence": "User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned."
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "hamlet_validation": {
         "status": "fail",
-        "evidence": "User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned."
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "pxenrich": {
         "status": "unverified",
@@ -206,20 +206,20 @@
       "accession": "PXD015790",
       "context": "TNBC experiment",
       "bigbio_artifact": {
-        "status": "reported",
-        "evidence": "User local artifact listing, Dec 9 2026."
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "hamlet_artifact": {
-        "status": "reported",
-        "evidence": "User local artifact listing, Dec 9 2026."
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "bigbio_validation": {
         "status": "pass",
-        "evidence": "User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned."
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "hamlet_validation": {
         "status": "fail",
-        "evidence": "User local completed validator logs, Dec 9 2026; exact version/hash not yet pinned."
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "pxenrich": {
         "status": "unverified",
@@ -234,20 +234,20 @@
       "accession": "PXD005554",
       "context": "Mixed breast/ovarian ECM",
       "bigbio_artifact": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "hamlet_artifact": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "bigbio_validation": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "pass_warning",
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "hamlet_validation": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "fail",
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "pxenrich": {
         "status": "unverified",
@@ -262,20 +262,20 @@
       "accession": "PXD008012",
       "context": "Breast cancer phosphoproteomics",
       "bigbio_artifact": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "hamlet_artifact": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "bigbio_validation": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "pass_warning",
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "hamlet_validation": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "fail",
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "pxenrich": {
         "status": "unverified",
@@ -290,20 +290,20 @@
       "accession": "PXD003977",
       "context": "MCF-7 proteome",
       "bigbio_artifact": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "hamlet_artifact": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "bigbio_validation": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "pass_warning",
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "hamlet_validation": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "fail",
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "pxenrich": {
         "status": "unverified",
@@ -318,20 +318,20 @@
       "accession": "PXD021394",
       "context": "Clinical cohort (related to PXD018830)",
       "bigbio_artifact": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "hamlet_artifact": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "bigbio_validation": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "pass",
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "hamlet_validation": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "fail",
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "pxenrich": {
         "status": "unverified",
@@ -346,20 +346,20 @@
       "accession": "PXD001558",
       "context": "Cancer/endothelial models",
       "bigbio_artifact": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "hamlet_artifact": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "bigbio_validation": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "pass_warning",
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "hamlet_validation": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "fail",
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "pxenrich": {
         "status": "unverified",
@@ -374,20 +374,20 @@
       "accession": "PXD012640",
       "context": "Mixed cell systems",
       "bigbio_artifact": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "hamlet_artifact": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "bigbio_validation": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "pass",
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "hamlet_validation": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "fail",
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "pxenrich": {
         "status": "unverified",
@@ -402,20 +402,20 @@
       "accession": "PXD021232",
       "context": "Mouse cancer-associated muscle",
       "bigbio_artifact": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "hamlet_artifact": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "available",
+        "evidence": "comparison/sdrf_tools/retro10 (20 files, SHA256SUMS verified), merged in PR #32"
       },
       "bigbio_validation": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "pass_warning",
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "hamlet_validation": {
-        "status": "unverified",
-        "evidence": ""
+        "status": "fail",
+        "evidence": "comparison/sdrf_tools/retro10/validation_results.txt, sdrf-pipelines 0.1.6, merged in PR #32"
       },
       "pxenrich": {
         "status": "unverified",
