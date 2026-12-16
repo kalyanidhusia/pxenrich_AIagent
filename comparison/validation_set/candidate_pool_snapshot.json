@@ -1,0 +1,2809 @@
+{
+  "query": "breast cancer",
+  "retrieved_at": "2026-12-07T01:03:41.025777+00:00",
+  "proteomecentral_endpoint": "https://proteomecentral.proteomexchange.org/api/proxi/v0.1/datasets",
+  "taint_reference": "origin/main",
+  "taint_reference_sha": "735260d93037aae7cf242f24f64e0fda88e494c6",
+  "n_unique_accessions": 311,
+  "records": [
+    {
+      "accession": "PXD000066",
+      "title": "In-depth membrane proteomic study of breast cancer tissues",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "Human Proteome Project, ProteomeXchange project tag: Chromosome-centric Human Proteome Project (C-HPP), breast cancer, membrane protein"
+    },
+    {
+      "accession": "PXD000246",
+      "title": "Human breast cancer cell line LC-MS/MS",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "breast cancer, cell line"
+    },
+    {
+      "accession": "PXD000281",
+      "title": "Retinoic acid receptor alpha is associated with tamoxifen resistance in breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "4800 Proteomics Analyzer, Agilent instrument model, LTQ Orbitrap",
+      "announce_date": "",
+      "keywords": "IPG-IEF, breast cancer, drug resistance, nLC-MS, subcellular fractionation, tamoxifen"
+    },
+    {
+      "accession": "PXD000309",
+      "title": "Proteomic portrait of human breast cancer progression identifies novel prognostic markers",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap",
+      "announce_date": "",
+      "keywords": "breast cancer"
+    },
+    {
+      "accession": "PXD000599",
+      "title": "Phosphoproteomic analysis of breast epithelial cells with isogenic knockin of PIK3CA mutations",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "LS-MS/MS, PIK3CA, breast cancer, mutation, phosphorylation"
+    },
+    {
+      "accession": "PXD001460",
+      "title": "Activating Mutations in PIK3CA result in Widespread Modulation of the Tyrosine Phosphoproteome",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Elite",
+      "announce_date": "",
+      "keywords": "PIK3CA, breast cancer, phosphoproteomics, tyrosine"
+    },
+    {
+      "accession": "PXD001533",
+      "title": "Integrative analysis of genomics and proteomics data on clinical breast cancer tissue specimens extracted with acid guanidinium thiocyanate-phenol-chloroform",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap, Q Exactive",
+      "announce_date": "",
+      "keywords": "RNA Bee, acid guanidinium phenol-chloroform, breast cancer, proteogenomics, sample preparation, shotgun proteomics"
+    },
+    {
+      "accession": "PXD001686",
+      "title": "LC-MS/MS analysis of tumour interstitial fluid from human breast cancers",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "Interstitial fluid, breast cancer"
+    },
+    {
+      "accession": "PXD001739",
+      "title": "The tyrosine phosphatase Pez (PTPN14) inhibits metastasis by altering protein trafficking",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "PTPN14, Pez, breast cancer, metastasis, tyrosine phosphatase"
+    },
+    {
+      "accession": "PXD001847",
+      "title": "Global Analysis of Protein Folding Thermodynamics for Disease State Characterization, MCF7 vs MCF10A",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "MCF-10A, MCF-7, MDA-MB-231, SILAC, breast cancer, chemical denaturation, protein folding"
+    },
+    {
+      "accession": "PXD001848",
+      "title": "Global Analysis of Protein Folding Thermodynamics for Disease State Characterization, MCF7 vs MDAMB231",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "MCF-10A, MCF-7, MDA-MB-231, SILAC, breast cancer, chemical denaturation, protein folding"
+    },
+    {
+      "accession": "PXD002057",
+      "title": "Proteomic analysis identifies novel pathways linking epithelial-to-mesenchymal transition with resistance to HER2-targeted therapy",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "EMT, HER2, acquired resistance, breast cancer"
+    },
+    {
+      "accession": "PXD002281",
+      "title": "Identification of HER2 peptides for quantification in formalin-fixed paraffin-embedded breast cancer tissues",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "LTQ Orbitrap Velos, breast cancer, formalin-fixed parrafin-embedded tissues (FFPE), human receptor tyrosine-protein kinase erbB-2 (HER2)"
+    },
+    {
+      "accession": "PXD003539",
+      "title": "NCI60 proteome by PCT-SWATH -  Quantitative Proteome Landscape of the NCI-60 Cancer Cell Lines",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "TripleTOF 5600",
+      "announce_date": "",
+      "keywords": "NCI-60 cell, PCT, SWATH, brain tumor, breast cancer, colon cancer, drug sensitivity, luekemia, lung cancer, melanoma, ovarian cancer, prostate cancer, renal cancer"
+    },
+    {
+      "accession": "PXD003544",
+      "title": "Quantitative phosphoproteomic analysis reveals reciprocal activation of receptor tyrosine kinases between cancer epithelial cells and their interacting stromal fibroblast cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "LC/MS-MS, breast cancer, epithelial cell, fibroblast, kinase, phosphorylation, tumor"
+    },
+    {
+      "accession": "PXD003632",
+      "title": "Proteomic characterization of microdissected epithelium, tumor cells, and stroma from breast tissues",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap",
+      "announce_date": "",
+      "keywords": "breast cancer, microdissection, tumor microenvironment"
+    },
+    {
+      "accession": "PXD003915",
+      "title": "Analysis of HER2 genomic binding in breast cancer cells identifies a global role in direct gene regulation",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "HER2, RIME, breast cancer"
+    },
+    {
+      "accession": "PXD004195",
+      "title": "Proteomic and phosphoproteomic profiling of ErbB2-dependent signalling",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap",
+      "announce_date": "",
+      "keywords": "ErbB2, SILAC, breast cancer, phosphoproteomics"
+    },
+    {
+      "accession": "PXD004648",
+      "title": "ER-RIME in wt-MCF7 and MCF7-LTED",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "MCF7, RIME, breast cancer"
+    },
+    {
+      "accession": "PXD004658",
+      "title": "Proteomic profiling of human cancer pseudopodia for the identification of anti-metastatic drug candidates",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "breast cancer, metastasis, migration, pseudopodia"
+    },
+    {
+      "accession": "PXD004701",
+      "title": "proteotypes of 76 breast cancer cell lines by PCT-SWATH",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "TripleTOF 5600",
+      "announce_date": "",
+      "keywords": "SWATH-MS, breast cancer, pressure cycling technology"
+    },
+    {
+      "accession": "PXD004807",
+      "title": "Comparative shotgun proteomics in wt-SUM44 and SUM44-LTED, using RIME and dimethyl-labelling",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "RIME, SUM44, breast cancer, dimethyl-labelling"
+    },
+    {
+      "accession": "PXD005032",
+      "title": "Phosphoproteomics of EGF stimulated MCF7 cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "EGF, breast cancer, phosphoproteomics"
+    },
+    {
+      "accession": "PXD005157",
+      "title": "Differential proteomic comparison of the breast cancer secretome using a quantitative paired analysis workflow",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Elite, Q Exactive",
+      "announce_date": "",
+      "keywords": "breast cancer, paired analysis, tumor microenvironment"
+    },
+    {
+      "accession": "PXD005514",
+      "title": "TUMOUR KINOME RE-WIRING GOVERNS RESISTANCE TO PALBOCICLIB IN OESTROGEN RECEPTOR POSITIVE BREAST CANCERS, HIGHLIGHTING NEW THERAPEUTIC MODALITIES",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive Plus",
+      "announce_date": "",
+      "keywords": "Palbociclib, breast cancer, phosphoproteomics, resistance"
+    },
+    {
+      "accession": "PXD005554",
+      "title": "Analysis of ECM-enriched samples using different methods",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "ECM, breast cancer, ovarian cancer"
+    },
+    {
+      "accession": "PXD005611",
+      "title": "Resistance to Palbociclib requires multiple targetable mechanisms highlighting the potential of drug holidays and drug switching to improve therapeutic outcome",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "Palbociclib, breast cancer, resistance"
+    },
+    {
+      "accession": "PXD005860",
+      "title": "Proteomic analysis of lung metastases in a murine breast cancer model reveals divergent influence of CTSB and CTSL overexpression",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "LTQ Orbitrap",
+      "announce_date": "",
+      "keywords": "breast cancer, dimethyl-labelling, metastasis, murine"
+    },
+    {
+      "accession": "PXD006430",
+      "title": "Proteomic and phosphoproteomics profiling of breast cancer cells with altered expression level of the protein phosphatase TRAP",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos, Q Exactive",
+      "announce_date": "",
+      "keywords": "ACP5, CD44, MDA-MB-231, SILAC, TGF, TGFbeta, TMT, TRAP, breast cancer, cell adhesion, extracellular matrix, migration, proliferation"
+    },
+    {
+      "accession": "PXD006449",
+      "title": "A systematic multi-omics investigation of breast cancer metabolism mapping its tiered regulation",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "breast cancer, metabolic modeling, metabolomics, phosphoproteomics"
+    },
+    {
+      "accession": "PXD006535",
+      "title": "Hypoxia-induced proteomic remodeling of human mammary cancer associated fibroblast",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Elite",
+      "announce_date": "",
+      "keywords": "CAF, angiogenesis, breast cancer, hypoxia, secretome"
+    },
+    {
+      "accession": "PXD006750",
+      "title": "T cells facilitate brain metastasis of breast cancer.",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "T cell response, brain metastasis, breast cancer, human."
+    },
+    {
+      "accession": "PXD007051",
+      "title": "Phosphoproteomics reveals network rewiring to a pro-adhesion state in Annexin-1-deficient mammary epithelial cells",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "LTQ Orbitrap",
+      "announce_date": "",
+      "keywords": "Annexin-1, adhesion, breast cancer, mammary epithelial cells, network analysis, phosphoproteomics"
+    },
+    {
+      "accession": "PXD007217",
+      "title": "Plasma proteomic profiling of small size HER2-positive breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "TripleTOF 5600",
+      "announce_date": "",
+      "keywords": "breast cancer, label-free, lymph node, plasma biomarker, prognosis, shotgun proteomics"
+    },
+    {
+      "accession": "PXD007543",
+      "title": "A compendium of co-regulated protein complexes in breast cancer reveals collateral loss events",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "breast cancer, collateral loss, protein complex, protein-protein interaction"
+    },
+    {
+      "accession": "PXD007671",
+      "title": "PKM2 methylation by CARM1 activates aerobic glycolysis to promote tumorigenesis",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "LC-MS, breast cancer"
+    },
+    {
+      "accession": "PXD007721",
+      "title": "Characterization of syntenin knockout exosomes from 4T1 murine breast cancer cells",
+      "repository": "PRIDE",
+      "species": "Bos taurus, Mus musculus",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "CRISPR/Cas9, Exosomes, breast cancer, syntenin"
+    },
+    {
+      "accession": "PXD007968",
+      "title": "A quantitative mass spectrometry-based approach to monitor the dynamics of endogenous chromatin-associated protein complexes",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "4-hydrotamoxifen, Estrogen Rece, Patient Derived Xenografts (PDX), ProteomeXchange project tag: Breast Cancer, RIME, TMT, breast cancer, clinical samples, isobaric labelling, qPLEX-RIME"
+    },
+    {
+      "accession": "PXD008246",
+      "title": "Identification of novel LIMK2 phosphorylation substrates",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap",
+      "announce_date": "",
+      "keywords": "LIMK2, breast cancer, invasion, phosphorylation"
+    },
+    {
+      "accession": "PXD008443",
+      "title": "Serum proteomics in early onset breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap",
+      "announce_date": "",
+      "keywords": "breast cancer, iTRAQ"
+    },
+    {
+      "accession": "PXD008719",
+      "title": "Curcumin exerts its potential antitumor effects in a context dependent fashion",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "Curcumin, anti-cancer drug, breast cancer, cancer-associated fibroblast, co-culture, proteome profiling"
+    },
+    {
+      "accession": "PXD008778",
+      "title": "p140Cap interactome in breast cancer cells",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "breast cancer, co-IP, nanoLC-MS/MS, p140Cap"
+    },
+    {
+      "accession": "PXD008805",
+      "title": "Asparagine bioavailability governs metastasis in a model of breast cancer",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "Asparagine Synthetase, Q-Exactive, TMT, breast cancer"
+    },
+    {
+      "accession": "PXD009182",
+      "title": "ATIP3-interacting partners    .",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "GFP, GFP-ATIP3, MCF-7 cell line, breast cancer, immunoprecipitation"
+    },
+    {
+      "accession": "PXD009328",
+      "title": "Molecular changes during extended endocrine treatment of breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "breast cancer, dormancy, letrozole, sequential samples"
+    },
+    {
+      "accession": "PXD009488",
+      "title": "Protein profiling of stress-activated breast cancer cell models",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "TripleTOF 5600",
+      "announce_date": "",
+      "keywords": "SWATH, breast cancer"
+    },
+    {
+      "accession": "PXD009553",
+      "title": "Quantitative proteomic profiling reveals key pathways in the anti-cancer action of methoxychalcone derivatives in triple negative breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Elite",
+      "announce_date": "",
+      "keywords": "breast cancer, cancer, cell lines, drugs"
+    },
+    {
+      "accession": "PXD010454",
+      "title": "Comparative glycomics study of N-glycans in breast cancer cell line MCF7 versus normal cell line",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "Glycoproteomics (B/D-HPP), LC-ESI/MS, MCF7 cell, ProteomeXchange project tag: Cancer (B/D-HPP), breast cancer"
+    },
+    {
+      "accession": "PXD010574",
+      "title": "Human HER2-breast cancer cell line, trastuzumab-resistant, LC-MSMS",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "ProteomeXchange project tag: Cancer (B/D-HPP), SILAC, breast cancer"
+    },
+    {
+      "accession": "PXD010687",
+      "title": "Characterization of the Src-regulated kinome  identifies SGK1 as a key mediator of Src-induced transformation",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap, Q Exactive",
+      "announce_date": "",
+      "keywords": "breast cancer, cancer, kinome, src"
+    },
+    {
+      "accession": "PXD010960",
+      "title": "Porcine breast extracellular matrix hydrogel for spatial tissue culture",
+      "repository": "PRIDE",
+      "species": "Sus scrofa domesticus (domestic pig)",
+      "instrument": "Bruker Daltonics solarix series",
+      "announce_date": "",
+      "keywords": "3D culture, ECM, ProteomeXchange project tag: Cancer (B/D-HPP), breast cancer, hydrogel, porcine, scaffold"
+    },
+    {
+      "accession": "PXD011250",
+      "title": "TFIIIC dinamically binds Alu elements to control gene expression through chromatin looping",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "Alu, TFIIIC, breast cancer"
+    },
+    {
+      "accession": "PXD011632",
+      "title": "Tks5 protein Interactome      .",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "SH3PXD2A, Tks5, breast cancer, invadopodia, invasion"
+    },
+    {
+      "accession": "PXD012630",
+      "title": "Estrogen Receptor alpha (ERÎ±) interactome before and after RNAse treatment in human breast cancer cells nuclei",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "RNAse treatment, breast cancer, estrogen receptor alpha, interactome"
+    },
+    {
+      "accession": "PXD012689",
+      "title": "Sulfisoxazole inhibits exosome secretion for potential breast cancer treatment",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q-Tof Ultima",
+      "announce_date": "",
+      "keywords": "Sulfisoxazole, breast cancer, exosome"
+    },
+    {
+      "accession": "PXD012781",
+      "title": "IP-MS of LSD1 and ER in treated Breast cancer cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "breast cancer, estrogen receptor, lysisne deaminase, pulldown"
+    },
+    {
+      "accession": "PXD012848",
+      "title": "Isobaric tags for relative and absolute quantification based on quantitative proteomic analysis on inhibitor of apoptosis protein-like protein-2 knocked-down MCF-7 breast cancer cells",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "MCF-7, breast cancer, inhibitor of apoptosis protein-like protein-2, isobaric tags for relative and absolute quantification"
+    },
+    {
+      "accession": "PXD012977",
+      "title": "Proteomic profiling of the oncogenic septin 9 reveals isoform-specific interactions in breast cancer cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ",
+      "announce_date": "",
+      "keywords": "SEPT9, breast cancer, septin interactome, septins"
+    },
+    {
+      "accession": "PXD013334",
+      "title": "Stress-induced lncRNA LAS3 fosters fitness of cancer cells by regulating SART3-mediated spliceosome recycling",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive, Q Exactive HF",
+      "announce_date": "",
+      "keywords": "SART3, breast cancer, hypoxia, intron retention, long non-coding RNAs"
+    },
+    {
+      "accession": "PXD013397",
+      "title": "Prognostic Markers in Triple-Negative Breast Cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "ultrafleXtreme",
+      "announce_date": "",
+      "keywords": "MALDI imaging, breast cancer, triple-negative"
+    },
+    {
+      "accession": "PXD013431",
+      "title": "In-depth proteomic analysis for discovery of response prediction markers in breast cancer chemotherpy using needle biopsy FFPE tissue",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "FFPE, breast cancer, chemotherapy, label-free quantification"
+    },
+    {
+      "accession": "PXD013489",
+      "title": "Connecting extracellular vesicle uptake and exosome biogenesis: intercellular communication in breast cancer cells is ITGB3-dependent",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "ITGB3, breast cancer, extracellular vesicle"
+    },
+    {
+      "accession": "PXD013757",
+      "title": "Proteome of Human breast cancer cell line (MDA-MB-231) with sileced MASTL vs NT control",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "MASTL, SILAC, breast cancer, cell adhesion, cell contractility, cell migration"
+    },
+    {
+      "accession": "PXD013833",
+      "title": "Vitamin C-induced breast cancer cell death is associated with remodeling the redox state of cysteine-containing proteins involved in translation and cell cycle progression",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion ETD",
+      "announce_date": "",
+      "keywords": "ProteomeXchange project tag: Exposure, Vitamin C, ascorbic acid, breast cancer, dehydroascorbic acid, exposure to ascorbic acid, exposure to dehydroascorbic acid, oxidative stress, redoxome"
+    },
+    {
+      "accession": "PXD013966",
+      "title": "LC-MS/MS of MDA-MB468 breast cancer cells grown under normal and glucose deprivation conditions",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "LC.MS/MS, breast cancer, label-free"
+    },
+    {
+      "accession": "PXD014328",
+      "title": "Co-exposure to preadipocytes and Dioxin increase breast cancer cells aggressiveness through the generation of polynuclear giants cells.",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "breast cancer, exposomics"
+    },
+    {
+      "accession": "PXD015014",
+      "title": "Chemical and phosphoproteomics illuminate the cellular mode of action of AKT inhibitors",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Elite, Orbitrap Fusion, Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "AKT inhibitors, breast cancer, chemical proteomics, phosphoproteomics"
+    },
+    {
+      "accession": "PXD015016",
+      "title": "Dynamic incorporation of histone H3 variants into chromatin is essential for acquisition of aggressive traits and metastatic colonization",
+      "repository": "MassIVE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "Chromatin, Histones, MAP Kinase, MCF10A Cells, Reductive Dimethylation, breast cancer"
+    },
+    {
+      "accession": "PXD015773",
+      "title": "Prolyl Hydroxylase Substrate Adenylosuccinate Lyase Is An Oncogenic Driver In Triple Negative Breast Cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos, Q Exactive",
+      "announce_date": "",
+      "keywords": "PTM, breast cancer, hydroxylation"
+    },
+    {
+      "accession": "PXD016276",
+      "title": "Cell density-dependent ferroptosis in breast cancer is induced by accumulation of polyunsaturated fatty acid-enriched triacylglycerides",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "PUFA, breast cancer, cell density, ferroptosis, triacylglycerides"
+    },
+    {
+      "accession": "PXD016316",
+      "title": "Transgelin silencing induces different processes in differrent breast cancer cell lines",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Elite",
+      "announce_date": "",
+      "keywords": "Transgelin, apoptosis, breast cancer, cytoskeleton, metastasis, migration"
+    },
+    {
+      "accession": "PXD016655",
+      "title": "Proteomics analysis of novel serum protein biomarkers for the diagnosis of trastuzumab-resistant breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "Biology/Disease-Driven Human Proteome Project (B/D-HPP), Human Proteome Project, ProteomeXchange project tag: Cancer (B/D-HPP), breast cancer, serum"
+    },
+    {
+      "accession": "PXD016688",
+      "title": "Proteomic analysis of CRISPR Cas 9 mediated mdig deletion in triple negative breast cancer cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "biomarker, breast cancer, mdig, signaling pathways"
+    },
+    {
+      "accession": "PXD016748",
+      "title": "grape leaves polyphenols inhibit breast cancer malignancy",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "breast cancer, polyphenols"
+    },
+    {
+      "accession": "PXD017209",
+      "title": "A mouse SWATH-MS reference spectral library enables deconvolution of species-specific proteomic alterations in human tumour xenografts",
+      "repository": "PRIDE",
+      "species": "Homo sapiens, Mus musculus",
+      "instrument": "TripleTOF 5600",
+      "announce_date": "",
+      "keywords": "Biology/Disease-Driven Human Proteome Project (B/D-HPP), DCIS, Human Proteome Project, ProteomeXchange project tag: Cancer (B/D-HPP), SWATH-MS, breast cancer, xenograft model"
+    },
+    {
+      "accession": "PXD017303",
+      "title": "Consequences of Cyp2c44 deletion on proteome of the microsomal fraction of primary polyoma middle T (PyMT) tumors",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "Lymphangiogenesis, WDFY1, breast cancer, macrophage, metastasis"
+    },
+    {
+      "accession": "PXD017336",
+      "title": "Consequences of Cyp2c44 deletion in the polyoma middle T (PyMT) breast cancer tumor proteome",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "Lymphangiogenesis, WDFY1, breast cancer, macrophage, metastasis"
+    },
+    {
+      "accession": "PXD017398",
+      "title": "MaTAR25 RNA Antisense Pulldown and Mass Spectrometry",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Orbitrap Fusion Lumos, Q Exactive",
+      "announce_date": "",
+      "keywords": "MaTAR25, biotin-oligos, breast cancer, lncRNA, protein interaction"
+    },
+    {
+      "accession": "PXD017691",
+      "title": "Clinical application of multiple reaction monitoring-mass spectrometry to HER2 measurements as a potential diagnostic tool for breast cancer therapy",
+      "repository": "PanoramaPublic",
+      "species": "Homo sapiens",
+      "instrument": "6490 Triple Quadrupole LC/MS",
+      "announce_date": "",
+      "keywords": "breast cancer, formalin-fixed paraffin-embedded (FFPE), human epidermal growth factor receptor 2 (HER2), multiple reaction monitoring-mass spectrometry (MRM-MS), targeted proteomics"
+    },
+    {
+      "accession": "PXD018343",
+      "title": "Proteome and PTMs analyses of mammary CAFs",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Elite",
+      "announce_date": "",
+      "keywords": "acetylome, breast cancer, cancer-associated fibroblasts, epigenetics, phosphoproteome"
+    },
+    {
+      "accession": "PXD018559",
+      "title": "A comprehensive enhancer screen identifies TRAM2 as a key mediator of YAP oncogenesis",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion, Q Exactive HF-X",
+      "announce_date": "",
+      "keywords": "TRAM2, YAP, breast cancer, enhancer, gene regulation, invasion, migration, proliferation"
+    },
+    {
+      "accession": "PXD018577",
+      "title": "Toxicoproteomic-based screening discloses pivotal downregulated mechanisms triggered by chronic pesticide exposure in breast cancer patients.",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "LCMS, ProteomeXchange project tag: Exposure, Toxicoproteomic, breast cancer, exposure to pesticide, pesticide exposure"
+    },
+    {
+      "accession": "PXD018929",
+      "title": "Novel Aza-Podophyllotoxin Derivative in Triple Negative Breast Cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Elite",
+      "announce_date": "",
+      "keywords": "breast cancer, drug treatment"
+    },
+    {
+      "accession": "PXD019037",
+      "title": "Impact of extracellular matrix on breast cancer progression: a biomechanical and shotgun proteomic analysis .  ver LC-MSMS",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "breast cancer, extracellular matrix, nano LC-MS/MS"
+    },
+    {
+      "accession": "PXD019438",
+      "title": "TET2 is a component of the ER complex and controls 5mC to 5hmC conversion at ER cis-regulatory regions",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos, Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "Estrogen receptor alpha, TET2, breast cancer, qPLEX-RIME"
+    },
+    {
+      "accession": "PXD019639",
+      "title": "The protein interaction landscape of breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos, Q Exactive",
+      "announce_date": "",
+      "keywords": "AKT, BRCA1, Spinophilin, breast cancer, protein-protein interaction network"
+    },
+    {
+      "accession": "PXD019993",
+      "title": "Microtubule-associated serine/threonine-protein kinase-like (MASTL) surfaceome proteomics analysis",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "MASTL, SILAC, breast cancer, cell adhesion, cell contractility, cell migration, surfaceome proteomics"
+    },
+    {
+      "accession": "PXD020254",
+      "title": "Optimized Workflow for In-depth N-glycosylation Analysis of 2D and 3D Breast Cancer Cell Cultures and Xenografted Tumors",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "N-glycoproteomics, breast cancer, intact N-glycopeptides, zwitterionic hydrophilic interaction chromatography"
+    },
+    {
+      "accession": "PXD020524",
+      "title": "Histone H1 profiling in breast cancer samples",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "ProteomeXchange project tag: EPIC-XS, breast cancer, histone H1"
+    },
+    {
+      "accession": "PXD020585",
+      "title": "human breast cancer cell line LC-MS/MS",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "Hhuman, MDA-MB-231, NEDD4, breast cancer"
+    },
+    {
+      "accession": "PXD020743",
+      "title": "Tubulin Tyrosine Ligase Like 4 (TTLL4) overexpression in breast cancer cells alters exosome biogenesis and promotes brain metastasis",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "breast cancer, exosome, metastasis, microtubule, polyglutamylation"
+    },
+    {
+      "accession": "PXD021394",
+      "title": "DIA-MS analysis of 24 breast cancer tissues",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "DIA, breast cancer"
+    },
+    {
+      "accession": "PXD021413",
+      "title": "Inflammatory Signaling is Regulated by Fucosylation in Metastatic Breast Cancer Cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "N-glycsoylation, NF-ÎºB, breast cancer, fucosylation, metastasis"
+    },
+    {
+      "accession": "PXD021491",
+      "title": "Molecular characterization of triple negative breast cancer formaldehyde-fixed paraffin-embedded samples by DIA  proteomics",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "DIA, DIA+, FFPE, ProteomeXchange project tag: EPIC-XS, breast cancer"
+    },
+    {
+      "accession": "PXD021509",
+      "title": "High throughput microfluidic 3D biomimetic model enabling quantitative description of human breast tumor microenvironment",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "alginate, breast cancer, microfluidics, proteomic profiling, tumor microenvironment"
+    },
+    {
+      "accession": "PXD021539",
+      "title": "Identification of drivers of breast cancer invasion by secretome analysis: insight into CTGF signaling",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "TripleTOF 5600",
+      "announce_date": "",
+      "keywords": "breast cancer, secretome, signaling"
+    },
+    {
+      "accession": "PXD021544",
+      "title": "Human cancer cell MCF-7 IP-PTEN MS",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "MS, PTEN, breast cancer"
+    },
+    {
+      "accession": "PXD021590",
+      "title": "Peptide profiles in interstitial fluid of breast cancer samples with high or low CD10+ CAF infiltration",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "breast cancer, tumor interstitial fluid"
+    },
+    {
+      "accession": "PXD021893",
+      "title": "Quantification of HER2 by Immunopeptide Enrichment and Targeted Mass Spectrometry in Formalin-Fixed Paraffin-Embedded (FFPE) and Frozen Breast Cancer Tissues",
+      "repository": "PanoramaPublic",
+      "species": "Homo sapiens",
+      "instrument": "QTRAP 6500",
+      "announce_date": "",
+      "keywords": "FFPE, Formalin-Fixed Paraffin-Embedded, HER2, breast cancer, immuno-MRM, immunopeptide enrichment, microheterogeneity, multiple reaction monitoring, targeted mass spectrometry"
+    },
+    {
+      "accession": "PXD022008",
+      "title": "Proteomic analysis of human mammospheres treated with lysine and estradiol",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "LC-MS, ProteomeXchange project tag: Exposure, breast cancer, dissemination, essential amino acids, exposure to estradiol, exposure to lysine, lysine"
+    },
+    {
+      "accession": "PXD022506",
+      "title": "Discovery of biomarkers in radioresistant MCF7R breast cancer xenografts",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Elite",
+      "announce_date": "",
+      "keywords": "MCF7, breast cancer, radioresistance, xenografts"
+    },
+    {
+      "accession": "PXD022583",
+      "title": "dezocine pull down LC-MSMS in MDA-MB-231 CELLS",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "MDA-MB-231, ProteomeXchange project tag: Human Proteome Project, breast cancer"
+    },
+    {
+      "accession": "PXD022596",
+      "title": "SOX4 AND SMARCA4 COOPERATIVELY REGULATE PI3K SIGNALING THROUGH TRANSCRIPTIONAL ACTIVATION OF TGFBR2 IN TRIPLE NEGATIVE BREAST CANCER",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "PI3 kinase, SMARCA4, SOX4, SWI/SNF, TGFBR2, breast cancer, chromatin, epigenetics, transcription"
+    },
+    {
+      "accession": "PXD022811",
+      "title": "SOX4 AND SMARCA4 COOPERATIVELY REGULATE PI3K SIGNALING THROUGH TRANSCRIPTIONAL ACTIVATION OF TGFBR2 IN BASAL LIKE BREAST CANCER",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "PI3 kinase, SMARCA4, SOX4, SWI/SNF, TGFBR2, breast cancer, chromatin, epigenetics, transcription"
+    },
+    {
+      "accession": "PXD023023",
+      "title": "Proteomic profiling of stromal reprogramming in canine simple mammary carcinomas using laser-capture microdissected FFPE tissue",
+      "repository": "PRIDE",
+      "species": "Canis lupus familiaris",
+      "instrument": "Q Exactive HF-X",
+      "announce_date": "",
+      "keywords": "Tumour microenvironment, breast cancer, cancer-associated fibroblasts, cancer-associated stroma, canine breast cancer, comparative oncology, tumour stroma"
+    },
+    {
+      "accession": "PXD023666",
+      "title": "HORMAD1 interactome by affinity purification-mass spectrometry",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "Aurora B, HORMAD1, breast cancer, mitosis, spindle assembly checkpoint"
+    },
+    {
+      "accession": "PXD024139",
+      "title": "Intensity-based absolute quantification (iBAQ) of proteins in MDA-MB231",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive Plus",
+      "announce_date": "",
+      "keywords": "MDA-MB231, absolute protein quantification, breast cancer, iBAQ"
+    },
+    {
+      "accession": "PXD024150",
+      "title": "Proteomic analysis of triple negative mouse breast cancer isografts after electro-hyperthermia treatment",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "Orbitrap, breast cancer, stress response"
+    },
+    {
+      "accession": "PXD024190",
+      "title": "Proteomic landscape of multi-layered breast cancer internal tumor heterogeneity",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "Intratumor heterogeneity, breast cancer"
+    },
+    {
+      "accession": "PXD024276",
+      "title": "Trastuzumab modulates the protein cargo of extracellular vesicles released by ERBB2+ breast cancer cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "CD63., HER2, TOP1, breast cancer, electron microscopy, extracellular vesicles, proteomic analysis, trastuzumab"
+    },
+    {
+      "accession": "PXD024293",
+      "title": "LC-MSMS of microplasts derived from macrophage conditioned medium treated breast adenocarcinoma MCF-7 cells. Pooja Kamal Melwani, M.Sc., Nishad S, PhD, Badri Narain Pandey, PhD, Radiation Signalling and Cancer Biology Section, Radiation Biology & Health S",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "Cytoplasts, Large extracellular vesicles, MCF-7, Microplasts, breast cancer"
+    },
+    {
+      "accession": "PXD024300",
+      "title": "Proteomic and pathway profiling of four Breast Cancer cell lines  exosomes",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "TripleTOF 5600",
+      "announce_date": "",
+      "keywords": "Biomarker discovery, Differentially-expressed proteins, breast cancer, exosomes, proteomic profile"
+    },
+    {
+      "accession": "PXD024304",
+      "title": "Proteomic and pathway profiling of four Breast Cancer cell lines.",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "TripleTOF 5600",
+      "announce_date": "",
+      "keywords": "Biomarker discovery, Differentially-expressed proteins, breast cancer, exosomes, proteomic profile"
+    },
+    {
+      "accession": "PXD024337",
+      "title": "Immunoprecipitated PARP1 interactome",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "APEX2 proximity labelling, PARP1, RIME, VCP, breast cancer, trapped PARP1"
+    },
+    {
+      "accession": "PXD024644",
+      "title": "LMTK3 inhibition affects microtubule stability",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "LMTK3, NUSAP1, ProteomeXchange project tag: Human Proteome Project, breast cancer, kinase inhibitor, tubulin"
+    },
+    {
+      "accession": "PXD024672",
+      "title": "Indentification of B7H3 WT/NQ N-Glycosites",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "B7H3, Glycosites, breast cancer"
+    },
+    {
+      "accession": "PXD024799",
+      "title": "Histone post-translational modification analysis from low-abundance clinical samples",
+      "repository": "PRIDE",
+      "species": "Homo sapiens, Mus musculus",
+      "instrument": "Q Exactive HF, Q Exactive Plus",
+      "announce_date": "",
+      "keywords": "ProteomeXchange project tag: EPIC-XS, breast cancer, histone post-translational modification, laser microdissection"
+    },
+    {
+      "accession": "PXD025457",
+      "title": "Quantitative tyrosine phosphoproteome profiling of GAS6-AXL signaling network",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Eclipse",
+      "announce_date": "",
+      "keywords": "AXL, TMT, breast cancer, mas spectrometry, phosphorylation"
+    },
+    {
+      "accession": "PXD025600",
+      "title": "Glutamine-fructose-6-phosphate transaminase 2 (GFPT2) is upregulated in breast epithelial-mesenchymal transition and involved in oxidative stress regulation.",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "EMT, GFPT2, breast cancer, claudin-low, metabolism, oxidative stress"
+    },
+    {
+      "accession": "PXD025616",
+      "title": "Comparative mass spectrometry of extracellular vesicles",
+      "repository": "PRIDE",
+      "species": "Homo sapiens, Mus musculus",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "MB231 cells, breast cancer, extracellular vesicles"
+    },
+    {
+      "accession": "PXD025633",
+      "title": "The The Secretome of Human Neonatal Mesenchymal Stem Cells Modulates Doxorubicin-induced CytotoxicitySecretome of Human Neonatal Mesenchymal Stem Cells Modulates Doxorubicin-induced Cytotoxicity",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "3D cultures, breast cancer, mesenchymal stem/stromal cells, secretome"
+    },
+    {
+      "accession": "PXD025858",
+      "title": "Glutamine-fructose-6-phosphate transaminase 2 (GFPT2) is upregulated in breast epithelial-mesenchymal transition and involved in oxidative stress regulation.",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "EMT, GFPT2, breast cancer, claudin-low, metabolism, oxidative stress"
+    },
+    {
+      "accession": "PXD025929",
+      "title": "A regulatory network comprising let-7 miRNA and SMUG1 is associated with good prognosis in breast cancer survival",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap",
+      "announce_date": "",
+      "keywords": "DNA repair, RNA and ribonucleoprotein biogenesis, SMUG1, breast cancer, hsa-let-7b-5p, modified bases"
+    },
+    {
+      "accession": "PXD025931",
+      "title": "The protein interaction landscape of breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos, Q Exactive",
+      "announce_date": "",
+      "keywords": "breast cancer, ph, ub"
+    },
+    {
+      "accession": "PXD026214",
+      "title": "Consequences of sEH deletion in the polyoma middle T (PyMT) breast cancer tumor proteome",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "Lymphangiogenesis, breast cancer, macrophage, metastasis"
+    },
+    {
+      "accession": "PXD026609",
+      "title": "Leucyl-tRNA synthetase is a tumor suppressor in breast cancer and enables tumor suppressive translation",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "LARS, LC-MS, TMT, breast cancer"
+    },
+    {
+      "accession": "PXD026626",
+      "title": "Pathogenic BRCA1 variants disrupt PLK1-regulation of mitotic spindle orientation and luminal differentiation",
+      "repository": "MassIVE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "BRCA1, PLK1, breast cancer, luminal differentiation, mitosis, pathogenic mutation, spindle orientation"
+    },
+    {
+      "accession": "PXD026724",
+      "title": "Cavin3 released from caveolae interacts with BRCA1 to regulate the cellular stress response",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "BRCA1, breast cancer, caveolae, cavin proteins"
+    },
+    {
+      "accession": "PXD026763",
+      "title": "Human MDA-MB-231 breast cancer cells overexpressing miR-183-5p and its isomiRs",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "MDA-MB-231, breast cancer, miR-183-5p, miRNA"
+    },
+    {
+      "accession": "PXD026864",
+      "title": "DOT1 Like Histone Lysine Methyltransferase (DOT1L) and  Menin 1 (MEN1) interaction proteomics in breast cancer cell nuclei",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "DOT1L, MEN1, breast cancer, endocrine therapy resistance, interaction proteomics"
+    },
+    {
+      "accession": "PXD026939",
+      "title": "Highly multiplexed quantitative phosphosite assay for biology and preclinical studies",
+      "repository": "PanoramaPublic",
+      "species": "Homo sapiens",
+      "instrument": "TSQ Quantiva",
+      "announce_date": "",
+      "keywords": "CPTAC, breast cancer, medulloblastoma, multiple reaction monitoring, post-translational modifications, selected reaction monitoring, targeted mass spectrometry"
+    },
+    {
+      "accession": "PXD027186",
+      "title": "GFP-DLC1 interactome in MCF7 breast cancer cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Elite",
+      "announce_date": "",
+      "keywords": "DLC1, MCF7, RhoGAP, breast cancer"
+    },
+    {
+      "accession": "PXD027746",
+      "title": "Identification of differently expressed proteins in breast cancer progression",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "6410 Triple Quadrupole LC/MS",
+      "announce_date": "",
+      "keywords": "2D-DIGE, ProteomeXchange project tag: Cancer (B/D-HPP), breast cancer, mass spectometry"
+    },
+    {
+      "accession": "PXD027964",
+      "title": "Nicotinamide N-methyltransferase promotes metastatic colonisation via cancer cell stromal mimicry",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "LC-MS, NNMT, TMT, breast cancer"
+    },
+    {
+      "accession": "PXD028061",
+      "title": "Phosphoproteomic analysis identifies supervillin as a new ERK3 substrate regulating cytokinesis and ploidy of breast cancer cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap",
+      "announce_date": "",
+      "keywords": "ERK3, Phosphoprotoemic, breast cancer, cytokinesis, ploidy, supervillin"
+    },
+    {
+      "accession": "PXD028107",
+      "title": "Defining the Tumor Microenvironment by Integration of Im-munohistochemistry and Extracellular Matrix Targeted Imaging Mass Spectrometry",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "ECM, PTEN, breast cancer, imaging mass spectrometry (IMS), immunohistochemistry (IHC), stroma, tumor microenvironment"
+    },
+    {
+      "accession": "PXD028114",
+      "title": "RNA-binding proteins associating with the 3â€™UTR of the ATP6V1A transcript in SIRT1 knock-down cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "ATP6V1A, RNA-binding proteins, SIRT1, breast cancer"
+    },
+    {
+      "accession": "PXD028335",
+      "title": "Oncogene-Mediated Metabolic Gene Signature Predicts Breast Cancer Outcome",
+      "repository": "PRIDE",
+      "species": "Homo sapiens, Mus musculus",
+      "instrument": "LTQ Orbitrap Elite",
+      "announce_date": "",
+      "keywords": "TROP2, breast cancer"
+    },
+    {
+      "accession": "PXD028537",
+      "title": "PGRMC1 promotes progestin-dependent proliferation of breast cancer cells by binding prohibitins resulting in activation of ERÎ± signaling",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Elite",
+      "announce_date": "",
+      "keywords": "PGRMC1, PHB1, PHB2, breast cancer, estrogen receptor, hormone therapy, progesterone, progestins"
+    },
+    {
+      "accession": "PXD028554",
+      "title": "Mechanisms associated with systemic effects of cancer",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Orbitrap Eclipse",
+      "announce_date": "",
+      "keywords": "breast cancer, functional limitations, miR-486, skeletal muscle"
+    },
+    {
+      "accession": "PXD028953",
+      "title": "Proteomics of extracellular matrix from eIF4E deficient mouse mammary fat pad",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Q Exactive Plus",
+      "announce_date": "",
+      "keywords": "breast cancer, eIF4E, extracellular matrix, mammary fat pad"
+    },
+    {
+      "accession": "PXD029020",
+      "title": "Human breast cancer cell LC-MS/MS",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "ACQUITY UPLC I-Class",
+      "announce_date": "",
+      "keywords": "breast cancer, cell"
+    },
+    {
+      "accession": "PXD029350",
+      "title": "Multiplexed isobaric quantitative cross-linking reveals drug-induced interactome changes in breast cancer cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "breast cancer, cross-linking"
+    },
+    {
+      "accession": "PXD030328",
+      "title": "The protein profile of mammary gland and tumors between Brca1-WT and MT miece by DIA-MS(DIA-data)",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Orbitrap Eclipse",
+      "announce_date": "",
+      "keywords": "Brca1-deficiency, DIA-MS, breast cancer, mammary gland"
+    },
+    {
+      "accession": "PXD030355",
+      "title": "The protein profile of mammary gland and tumors between Brca1-WT and MT miece by DIA-MS(DDA data)",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Orbitrap Eclipse",
+      "announce_date": "",
+      "keywords": "Brca1-deficiency, DIA-MS, breast cancer, mammary gland"
+    },
+    {
+      "accession": "PXD030404",
+      "title": "Comprehensive Profiling of Mammalian Tribbles Interactomes Implicates TRIB3 in Gene Repression",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Eclipse, Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "Tribbles, breast cancer, interactome"
+    },
+    {
+      "accession": "PXD030424",
+      "title": "Phosphoproteomic analysis of breast cancer-derived extracellular vesicles reveals disease-specific phosphorylated enzymes",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "breast cancer, â€¯ small extracellular vesicles, â€¯phosphoproteomics"
+    },
+    {
+      "accession": "PXD030936",
+      "title": "Red blood cells protein profile is modified in breast cancer patients",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "TripleTOF 6600",
+      "announce_date": "",
+      "keywords": "Red Blood Cells (RBCs), breast cancer, metastasis"
+    },
+    {
+      "accession": "PXD030965",
+      "title": "Breast ECM stiffness - CA1a cells",
+      "repository": "jPOST",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "breast cancer, extracellular matrix, pressure, stiffness"
+    },
+    {
+      "accession": "PXD031219",
+      "title": "Identification of early biomarkers in saliva in genetically engineered mouse model C(3)1-TAg of breast cancer",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "biomarker, breast cancer, mammary tumor, proteins, saliva"
+    },
+    {
+      "accession": "PXD031304",
+      "title": "Dependency of NELF-E-KAT2B epigenetic axis in breast cancer carcinogenesis",
+      "repository": "jPOST",
+      "species": "Homo sapiens",
+      "instrument": "instrument",
+      "announce_date": "",
+      "keywords": "EMT, NELF, TMT, breast cancer, qPLEX-RIME"
+    },
+    {
+      "accession": "PXD031377",
+      "title": "Elacestrant demonstrates strong anti-estrogenic activity in PDX models of estrogen receptor positive endocrine-resistant and fulvestrant-resistant breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "RIME, TMT, breast cancer, elacestrant"
+    },
+    {
+      "accession": "PXD031440",
+      "title": "Establishment and characterization of a tumoroid biobank derived from dog patientsâ€™ mammary tumors for translational research",
+      "repository": "PRIDE",
+      "species": "Canis familiaris  (Canis lupus familiaris)",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "biobank, breast cancer, dog patients, drug screening, tumoroid"
+    },
+    {
+      "accession": "PXD031515",
+      "title": "GPR143 regulates ESCRT-dependent exosome biogenesis and promotes cancer metastasis",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "Exosomal protein sorting, GPR143, HRS, MVB, Melanoma, breast cancer"
+    },
+    {
+      "accession": "PXD031570",
+      "title": "GPR143 regulates ESCRT-dependent exosome biogenesis and promotes cancer metastasis (exosome proteomics)",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "Exosomal protein sorting, GPR143, HRS, MVB, Melanoma, breast cancer"
+    },
+    {
+      "accession": "PXD032002",
+      "title": "Characterization of the Chemotherapy-treated PyMT Matrisome",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "breast cancer, chemotherapy, extracellular matrix"
+    },
+    {
+      "accession": "PXD032266",
+      "title": "DIA analysis of paired primary and recurrent breast cancers",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "DIA, breast cancer, primary, recurrence"
+    },
+    {
+      "accession": "PXD032285",
+      "title": "Phosphoproteome characterization of ESR1 mutated breast cancer cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "ESR1 mutations, breast cancer, phosphoproteome"
+    },
+    {
+      "accession": "PXD032369",
+      "title": "Proteomic characterization of ESR1 mutant cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "ESR1 mutation, breast cancer"
+    },
+    {
+      "accession": "PXD032404",
+      "title": "Interactomic characterization of ESR1 mutant cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "ESR1 mutation, breast cancer"
+    },
+    {
+      "accession": "PXD033339",
+      "title": "Targeting kinome reprogramming in ESR1 fusion-driven metastatic breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "ESR1 fusion, breast cancer, kinase"
+    },
+    {
+      "accession": "PXD033361",
+      "title": "Investigating the Consistency of Extracellular Vesicle Production from Breast Cancer Subtypes Using CELLine Adherent Bioreactors",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "TripleTOF 6600",
+      "announce_date": "",
+      "keywords": "CELLine bioreactor, Extracellular vesicles, breast cancer, exosomes, microvesicles"
+    },
+    {
+      "accession": "PXD033833",
+      "title": "Catechol-O-methyl transferase suppresses cell invasion and interplays with MET signaling in estrogen dependent breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos, TripleTOF 5600",
+      "announce_date": "",
+      "keywords": "COMT, DIA, breast cancer, pulldown"
+    },
+    {
+      "accession": "PXD034000",
+      "title": "Mechanisms associated with systemic effects of cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Exploris 480, Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "LC-MSMS., biomarker, breast cancer, cancer cell line, miR-486, muscle stem cells, skeletal muscle"
+    },
+    {
+      "accession": "PXD034355",
+      "title": "Phosphoproteomic analysis of neoadjuvant breast cancer reveals a subset of patients with increased sensitivity to paclitaxel driven by CDK4 and Filamin A.",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "CDK4, Filamin A, Phosphoproteomics, breast cancer, paclitaxel"
+    },
+    {
+      "accession": "PXD034360",
+      "title": "Targeted proteomic analysis of small GTPases in radioresistant breast cancer cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "TSQ Altis",
+      "announce_date": "",
+      "keywords": "MRM, breast cancer, radiation therapy, radioresistance, small GTPase, targeted proteomics"
+    },
+    {
+      "accession": "PXD034450",
+      "title": "Cancer-associated fibroblasts produce matrix-bound vesicles that influence endothelial cell function (part 1: Proteins transferred from cancer-associated fibroblasts to endothelial cells : trans-SILAC)",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "Cancer-associated fibroblasts, breast cancer, endothelial cells, extracellular vesicles, intercellular protein transfer., matrix-bound vesicles, myCAFs"
+    },
+    {
+      "accession": "PXD034460",
+      "title": "Cancer-associated fibroblasts produce matrix-bound vesicles that influence endothelial cell function (part 2: THP-1 proteome )",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "Cancer-associated fibroblasts, breast cancer, endothelial cells, extracellular vesicles, intercellular protein transfer., matrix-bound vesicles, myCAFs"
+    },
+    {
+      "accession": "PXD034467",
+      "title": "Cancer-associated fibroblasts produce matrix-bound vesicles that influence endothelial cell function (part 3: Proteomic analysis of CM-EVs and MBVs secreted by pCAFs)",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "Cancer-associated fibroblasts, breast cancer, endothelial cells, extracellular vesicles, intercellular protein transfer., matrix-bound vesicles, myCAFs"
+    },
+    {
+      "accession": "PXD034519",
+      "title": "Cancer-associated fibroblasts produce matrix-bound vesicles that influence endothelial cell function (part 4: Proteomic analysis of pCAFs expressing high and low Î±-SMA protein levels)",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "Cancer-associated fibroblasts, breast cancer, endothelial cells, extracellular vesicles, intercellular protein transfer., matrix-bound vesicles, myCAFs"
+    },
+    {
+      "accession": "PXD034573",
+      "title": "Cancer-associated fibroblasts produce matrix-bound vesicles that influence endothelial cell function (part 5: pCAF1 proteome)",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "Cancer-associated fibroblasts, breast cancer, endothelial cells, extracellular vesicles, intercellular protein transfer., matrix-bound vesicles, myCAFs"
+    },
+    {
+      "accession": "PXD034643",
+      "title": "(Phospho)proteomics profiling of pre-treatment HER2+ BC biopsies",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos, Q Exactive",
+      "announce_date": "",
+      "keywords": "TMT, breast cancer, treatment resistance"
+    },
+    {
+      "accession": "PXD035007",
+      "title": "Endoxifen Downregulates AKT Phosphorylation Through Protein Kinase C Beta 1 in ER+/HER2- Breast Cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "AKT, Apoptosis, Endoxifen, PKC-beta-1, Phosphoproteome, breast cancer"
+    },
+    {
+      "accession": "PXD035203",
+      "title": "Detection and isolation of circulating tumor cells from breast cancer patients using CUB domain-containing protein 1 (CDCP1) Detection and isolation of circulating tumor cells from breast cancer patients using CUB domain-containing protein 1 (CDCP1) Detec",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "CDCP1, bone marrow, breast cancer, circulating tumour cells, dissemination"
+    },
+    {
+      "accession": "PXD035636",
+      "title": "Evaluation of quantification and normalization strategies for phosphoprotein phosphatase affinity proteomics: application to breast cancer signaling",
+      "repository": "MassIVE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos, Q Exactive Plus",
+      "announce_date": "",
+      "keywords": "ER+, HER2+, Hippo, PIB, PPP, TAZ, TNBC, YAP, beads, breast cancer, dephosphorylation, holoenzyme, inhibitor, phosphatase"
+    },
+    {
+      "accession": "PXD035953",
+      "title": "Proteomic Analysis of Arylamine N-Acetyltransferase 1 Knockout Breast Cancer Cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Elite",
+      "announce_date": "",
+      "keywords": "MDA, NAT1, TMT10plex, breast cancer"
+    },
+    {
+      "accession": "PXD036051",
+      "title": "A Sensitive and Reversible Labeling Strategy Enables Global Mapping of the Core-Fucosylated Glycoproteome on Cell Surfaces",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF-X",
+      "announce_date": "",
+      "keywords": "Core Fucosylation, breast cancer"
+    },
+    {
+      "accession": "PXD036696",
+      "title": "reprogramming enables the auxiliary diagnosis of breast cancer by automated breast volume scanner",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "automated breast volume scanner, biomarker, breast cancer, metabolites, metabolomics"
+    },
+    {
+      "accession": "PXD036736",
+      "title": "Characterization of Chemotherapy-treated PyMT Liver Matrisome",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "Liver metastasis, breast cancer"
+    },
+    {
+      "accession": "PXD037256",
+      "title": "Proteomic analysis of H460 and MCF7 cell lines grown in 2D and 3D culture conditions",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "breast cancer, glucose metabolism, lung cancer, metastasis, tumor spheroids"
+    },
+    {
+      "accession": "PXD037266",
+      "title": "Proteomic profile of extracellular vesicles released by breast cancer cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "breast cancer, exosomes"
+    },
+    {
+      "accession": "PXD037428",
+      "title": "DIA MS analysis of primary breast cancers with no recurrence",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "DIA, breast cancer"
+    },
+    {
+      "accession": "PXD037742",
+      "title": "Inhibition of fatty acid synthesis by Pristanic moieties elevates MHC II to potentiate immune detection and destruction of cancer",
+      "repository": "iProX",
+      "species": "Mus musculus",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "FASN, MHC II, Pristanic moieties, breast cancer, immune detection"
+    },
+    {
+      "accession": "PXD038203",
+      "title": "Deep Protein Arginine Asymmetric Di-Methylation Profiling of Breast Cancer Patient-derived Xenografts",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "ADMA, PDX, breast cancer"
+    },
+    {
+      "accession": "PXD039209",
+      "title": "Breast cancer identity is determined by glucocorticoid receptor activity status",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Exploris 480, Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "Glucocorticoid receptor GR, ZBTB16, breast cancer, estrogen receptor-alpha (ER)"
+    },
+    {
+      "accession": "PXD039529",
+      "title": "Proteome characterization of the neoadjuvant clinical trial PROMIX",
+      "repository": "jPOST",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "IPG-IEF, TMT, TNBC, breast cancer, luminal, neoadjuvant"
+    },
+    {
+      "accession": "PXD039586",
+      "title": "MYC enhancer invasion promotes prognostic cancer type-specific gene programs through an epigenetic switch",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "BRD4, GCN5, Glucocorticoid receptor, MYC, breast cancer, enhancer invasion, enhancer transcription, qplexRIME"
+    },
+    {
+      "accession": "PXD039837",
+      "title": "Site-specific glycan analysis of ErbB2 in breast cancer cell SKBR-3",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "ErbB2, HER2, breast cancer, glycosylation"
+    },
+    {
+      "accession": "PXD039838",
+      "title": "Site-specific glycan analysis of ErbB2 in breast cancer cell BT474",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "ErbB2, HER2, breast cancer"
+    },
+    {
+      "accession": "PXD039860",
+      "title": "A multi-omic analysis implicates the acquisition of CCDC88A/GIV through tumor-stroma tunnels in escape from tumor cell dormancy",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "ER+, TMT, breast cancer, mesenchymal stromal cells"
+    },
+    {
+      "accession": "PXD039920",
+      "title": "Proteomic profile of human breast cancer cells expressing normal levels or absent of the long non-coding RNA NORAD.",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "breast cancer, cultures"
+    },
+    {
+      "accession": "PXD040413",
+      "title": "Lysine acetolome of breast cancer-derived small extracellular vesicles reveals specific acetylation pattern for metabolic enzymes",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "breast cancer, protein acetylation, small extracellular vesicles"
+    },
+    {
+      "accession": "PXD040482",
+      "title": "The anti-proliferative activty and moldecular mechanisms of action of gut microbial metabolites against human breast adenocarcinoma cell lines",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Synapt MS",
+      "announce_date": "",
+      "keywords": "breast cancer, gut metabolites, gut microbiota"
+    },
+    {
+      "accession": "PXD040666",
+      "title": "The effect of cannabinoid receptor agonists on triple-negative breast cancer cell line (MDA-MB-231)",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "breast cancer, cannabinoid receptor agonists, endocannabinoid, triple-negative"
+    },
+    {
+      "accession": "PXD040749",
+      "title": "Breast cancer extracellular vesicles project",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF-X",
+      "announce_date": "",
+      "keywords": "QC, breast cancer, extracellular vesicles"
+    },
+    {
+      "accession": "PXD041009",
+      "title": "Computational ranking-assisted identification of Plexin-B2 in homotypic and heterotypic clustering of circulating tumor cells in breast cancer",
+      "repository": "jPOST",
+      "species": "Homo sapiens, cellular organisms",
+      "instrument": "LTQ Orbitrap",
+      "announce_date": "",
+      "keywords": "Plexin-B2, breast cancer, circulating tumor cells"
+    },
+    {
+      "accession": "PXD041029",
+      "title": "Desmocollin-1 is associated with pro-metastatic phenotype of luminal A breast cancer cells and is modulated by parthenolide",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "DIA, DSC1, breast cancer, metastasis, pulldown"
+    },
+    {
+      "accession": "PXD041087",
+      "title": "miR-1307-5p counteracts breast cancer angiogenesis and metastasis",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "DIA, MDA-MB-231, SP3, breast cancer, cell culture supernatant, miR-1307, secretome"
+    },
+    {
+      "accession": "PXD042380",
+      "title": "Proteomics of Triple Negative Breast Cancer Cells Treated with SU056",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Elite, Orbitrap Eclipse",
+      "announce_date": "",
+      "keywords": "breast cancer, cell lines, treatment, triple negative"
+    },
+    {
+      "accession": "PXD042941",
+      "title": "Antisense oligonucleotide-mediated inclusion of the TRA2Î² ultraconserved poison exon induces the expression of a lncRNA with anti-tumor effects",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Elite, Q Exactive HF",
+      "announce_date": "",
+      "keywords": "Antisense oligonucleotide, RNA pul, SR protein, TRA2-beta, alternative RNA splicing, breast cancer, organoid, patient-derived xenograft, poison exon, splicing factor, splicing factors, triple negative breast cancer. RNA-binding proteins"
+    },
+    {
+      "accession": "PXD042971",
+      "title": "Highly selective humanized DDR1 mAb  reverses immune exclusion by  disrupting collagen fiber alignment in  breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "DDR1, HDX-MS, PRTH-101, breast cancer, mAb"
+    },
+    {
+      "accession": "PXD043063",
+      "title": "Comparison of adhesion complex-associated proteins in MDA-MB-231 cells in a 2D vs 3D microenvironment",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap",
+      "announce_date": "",
+      "keywords": "ARHGEF7, ECM, Paxillin, Talin, adhesion, betaPIX, breast cancer, extracellular matrix, focal adhesion, integrin"
+    },
+    {
+      "accession": "PXD043133",
+      "title": "Inhibition of GPX4 enhances CDK4/6 inhibitor activity in breast cancer.",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "CDK4/6 inhibitor, GPX4, breast cancer"
+    },
+    {
+      "accession": "PXD043576",
+      "title": "The phosphorylation of the MFSD12",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "SUM159PT cells, breast cancer"
+    },
+    {
+      "accession": "PXD044553",
+      "title": "Breast cancer cell lines in co-culture with hESC-derived nerual progenitor cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Eclipse",
+      "announce_date": "",
+      "keywords": "breast cancer, cell culture, neural progentior cell"
+    },
+    {
+      "accession": "PXD045048",
+      "title": "The p53 Tumor Suppressor Regulates AKR1B1 Expression, a MetastasisPromoting Gene in Breast Cancer",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "AKR1B1, Mitochondria, aldo-keto reductases, breast cancer, electron transport chain, metastasis, p53"
+    },
+    {
+      "accession": "PXD045257",
+      "title": "Covalent Fragment Screening and Optimization Identifies  Chloroacetohydrazide Scaffold as Inhibitors for Ubiquitin C-  terminal Hydrolase L1",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Ascend",
+      "announce_date": "",
+      "keywords": "DUB, Deubiquitinating enzyme, UCHL1, Ubiquitin C-terminal Hydrolase L1, breast cancer, chloroacetamide, chloroacetohydrazide, covalent inhibitor, probe discovery"
+    },
+    {
+      "accession": "PXD045945",
+      "title": "PD-L1 Mediated Immune Evasion in Triple Negative Breast Cancer Is Linked to the Loss of ZNF652",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "Cancer immune evasion, PD-L1, ZNF652, breast cancer, transcription repression"
+    },
+    {
+      "accession": "PXD046005",
+      "title": "Effect of oxygen tension on MMTV-PyMT tumor cell kinome",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "ambient, breast cancer, kinase inhibitor beads, lapatinib, physioxia"
+    },
+    {
+      "accession": "PXD046326",
+      "title": "Deciphering the role of CDK4 in regulating metabolism and cell fate of triple-negative breast cancer cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion, timsTOF",
+      "announce_date": "",
+      "keywords": "Cyclin-dependent Kinase 4, Metabolism, Mitochondria, Mitochondria-ER-contacts, breast cancer"
+    },
+    {
+      "accession": "PXD046327",
+      "title": "Deciphering the role of CDK4 in regulating metabolism and cell fate of triple-negative breast cancer cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "Cyclin-dependent Kinase 4, Metabolism, Mitochondria, Mitochondria-ER-contacts, breast cancer"
+    },
+    {
+      "accession": "PXD046353",
+      "title": "Deciphering the role of CDK4 in regulating metabolism and cell fate of triple-negative breast cancer cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "Cyclin-dependent Kinase 4, Metabolism, Mitochondria, Mitochondria-ER-contacts, breast cancer"
+    },
+    {
+      "accession": "PXD046446",
+      "title": "Proteomic and phosphoproteomic analysis of ESR1 mutant cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "breast cancer"
+    },
+    {
+      "accession": "PXD046652",
+      "title": "FOXA1 proximity labeling reveals novel interactions with NR2C2 in ER+ breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "FOXA1, NR2C2, biotin ligase, breast cancer, proximity labeling"
+    },
+    {
+      "accession": "PXD046841",
+      "title": "Adrenergic Signaling and Proteomic Responses in Breast Cancer Spheroids: Implications for Tumor Microenvironment and Therapeutic Strategies",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Eclipse",
+      "announce_date": "",
+      "keywords": "adrenergic signaling, breast cancer, cancer, noradrenalin, propranolol"
+    },
+    {
+      "accession": "PXD046966",
+      "title": "DSBSO-based XL-MS Analysis of Breast Cancer PDX Tissues to Delineate Protein Interaction Network in Clinical Samples",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "PDX, breast cancer, cross-linking mass spectrometry"
+    },
+    {
+      "accession": "PXD046996",
+      "title": "Protein arginine methyltransferase 5 (PRMT5) is an actionable therapeutic target in CDK4/6 inhibitor-resistant ER+/RB-deficient breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos, Q Exactive",
+      "announce_date": "",
+      "keywords": "CDK4/6 inhibitor, PRMT5, RB, SDMA, breast cancer, estrogen receptor"
+    },
+    {
+      "accession": "PXD047000",
+      "title": "A novel bystander effect in tamoxifen treatment: PPIB derived from ER+ cells attenuates ER- cells via endoplasmic reticulum stress-induced apoptosis",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF-X",
+      "announce_date": "",
+      "keywords": "breast cancer, cell line, cell supernatant"
+    },
+    {
+      "accession": "PXD047189",
+      "title": "Retinoic acid-induced 2 protein contributes to proficient homologous recombination and maintains genomic stability in breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "breast cancer, genomic instability, homologous recombination, poly-(ADP-ribose), premature mitotic entry"
+    },
+    {
+      "accession": "PXD047444",
+      "title": "Function and relevance of sushi domain-containing protein 2 (SUSD2) in circulating tumor cells of metastatic estrogen receptor positive breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "SUSD2, breast cancer, circulating tumor cells, estrogen receptor positive, metastasis"
+    },
+    {
+      "accession": "PXD047448",
+      "title": "Mapping the anti-cancer activity of alpha-connexin carboxyl-terminal (aCT1) peptide in resistant HER2+ breast cancer",
+      "repository": "MassIVE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "Connexin 43, HER2, breast cancer, gap junction"
+    },
+    {
+      "accession": "PXD047557",
+      "title": "Identification of NBR1 Interacting Proteins",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "Autophagy, breast cancer, metastasis"
+    },
+    {
+      "accession": "PXD047997",
+      "title": "The¬¬¬ androgen receptor interacts with GATA3 to transcriptionally regulate a luminal epithelial cell phenotype in breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "GATA3, RIME, androgen receptor, breast cancer, luminal lineage"
+    },
+    {
+      "accession": "PXD048091",
+      "title": "Tumor cells express and maintain HMGB1 in the reduced isoform to enhance CXCR4-mediated migration",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "CXCL12, HMGB1, breast cancer, heterocomplex, prostate cancer, thioredoxin"
+    },
+    {
+      "accession": "PXD048125",
+      "title": "Chronic Stress Induced and Tumor Derived SP1+ exosomes Polarizing IL-1Î²+ Neutrophils to Increase Lung Metastasis of Breast Cancer",
+      "repository": "iProX",
+      "species": "Mus musculus",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "IL-1Î², breast cancer, chronic stress, exosomes, lung metastasis, neutrophils"
+    },
+    {
+      "accession": "PXD048700",
+      "title": "Mitochondrial respiration is a targetable vulnerability of endocrine persistence in ER+ breast cancer",
+      "repository": "MassIVE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "ER+, breast cancer, endocrine therapy, fulvestrant, glycolysis, mitochondrial respiration, oxidative phosphorylation"
+    },
+    {
+      "accession": "PXD049116",
+      "title": "Cancer-associated fibroblasts produce matrix-bound vesicles that influence endothelial cell function (part 6: Mammary Fibroblasts Proteome)",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Elite",
+      "announce_date": "",
+      "keywords": "Cancer-associated fibroblasts, breast cancer, endothelial cells, extracellular vesicles, intercellular protein transfer., matrix-bound vesicles, myCAFs"
+    },
+    {
+      "accession": "PXD049122",
+      "title": "KANK1 inhibits the tumor suppressor Scribble by competing for NOS1AP binding",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF, timsTOF Pro",
+      "announce_date": "",
+      "keywords": "KANK1, TAZ and Hippo pathway, breast cancer, cell-cell contacts"
+    },
+    {
+      "accession": "PXD049279",
+      "title": "A common human PCSK9 germline variant drives breast cancer metastasis via the LRP1 receptor",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "PCSK9, breast cancer"
+    },
+    {
+      "accession": "PXD049343",
+      "title": "Proteomic Analysis Reveals the Major Proteins and Pathways that Mediate the Effect of 17-Î²-Estradiol in Cell Division and Apoptosis in Breast Cancer MCF7 Cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap",
+      "announce_date": "",
+      "keywords": "Quantitative proteomics, SILAC, apoptosis., breast cancer, cell division, estrogen, proteome profiling"
+    },
+    {
+      "accession": "PXD050584",
+      "title": "Cancer-associated fibroblasts shape microenvironment dynamics in a 3D bioprinted breast cancer model",
+      "repository": "PRIDE",
+      "species": "Bos taurus, Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "ECM, breast cancer"
+    },
+    {
+      "accession": "PXD050921",
+      "title": "SWI/SNF is a gatekeeper of chromatin access at enhancer networks controlling triple-negative breast cancer progression",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "breast cancer, human cell lines"
+    },
+    {
+      "accession": "PXD051176",
+      "title": "Impact of high fat diet and platelet activation on pre-metastatic niche formation",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "High fat diet, breast cancer, iTRAQ, platelets, pre-metastatic niche"
+    },
+    {
+      "accession": "PXD051458",
+      "title": "Breast tissue and cancer proteomics",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "BMI, breast cancer, extracellular matirx, tumor"
+    },
+    {
+      "accession": "PXD051634",
+      "title": "Inhibition of FBP1 expression by KMT5A through TWIST1 methylation is one of the mechanisms leading to chemoresistance in breast cancer",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive Plus",
+      "announce_date": "",
+      "keywords": "FBP1, KMT5A, breast cancer, chemoresistance, glucose metabolism"
+    },
+    {
+      "accession": "PXD051985",
+      "title": "Peripheral Blood CD8+ T-Lymphocyte Immune Response in Benign and Subpopulations of Breast Cancer Patients",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "CD8+ T-lymphocytes, RNA degradation, breast cancer, granzymes"
+    },
+    {
+      "accession": "PXD052016",
+      "title": "A co-culture system of macrophages with breast cancer tumoroids to study cell interactions and therapeutic responses",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "timsTOF fleX",
+      "announce_date": "",
+      "keywords": "Tumoroids, breast cancer, drug response, macrophages, mass spectrometry imaging, microscopy"
+    },
+    {
+      "accession": "PXD052185",
+      "title": "B cell lymphocytes as a potential source of breast carcinoma marker candidates",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "CD19+ marker, breast cancer, lymphocyte B, peripheral blood, proteomic analysis"
+    },
+    {
+      "accession": "PXD052290",
+      "title": "NF1-depleted ER+ breast cancers are differentially sensitive to CDK4/6 inhibitors",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "CDK4, NF1, RAF, breast cancer, estrogen receptor, neurofibromin 1"
+    },
+    {
+      "accession": "PXD052819",
+      "title": "EPLINÎ± controls integrin recycling from Rab21 endosomes to drive breast cancer cell migration",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "BioID, breast cancer"
+    },
+    {
+      "accession": "PXD052949",
+      "title": "mTORC1-driven protein translation correlates with clinical benefit of capivasertib within a genetically preselected cohort of PIK3CA-altered tumours",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Elite",
+      "announce_date": "",
+      "keywords": "PI3K/AKT/mTOR signaling pathway in cancer, breast cancer, capivasertib (AZD5363), genetic mutations, global proteomics, gynecological cancer, precision medicine, targeted proteomics, translational control, tyrosine kinase inhibitors"
+    },
+    {
+      "accession": "PXD053158",
+      "title": "In vivo proteomic labeling reveals diverse proteomes for therapeutic targets",
+      "repository": "iProX",
+      "species": "Homo sapiens, Mus musculus",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "APEX, breast cancer, exosomes, in vivo proteomic labeling, targeted therapy"
+    },
+    {
+      "accession": "PXD053369",
+      "title": "Quantitative analysis of non histone lysine methylation sites and lysine demethylases in breast cancer cell lines",
+      "repository": "MassIVE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "Isobaric Trigger Channel, breast cancer, lysine demethylases, lysine methylation"
+    },
+    {
+      "accession": "PXD053436",
+      "title": "Breast cancer-derived extracellular vesicles modulate the cytoplasmic metabolism and cytoskeletal mechanics of blood-brain barrier endothelial cells",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Orbitrap Eclipse",
+      "announce_date": "",
+      "keywords": "Extracellular vesicles, blood-brain barrier, brain metastasis, breast cancer, exosomes, microvesicles, pre-metastatic niche"
+    },
+    {
+      "accession": "PXD053732",
+      "title": "LC-MS/MS analysis of conditioned medium from primary breast cancer cells (PBCs#2/#3/#5) and bone-metastatic breast cancer cells (BMBCs#2/#3/#5)",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "breast cancer"
+    },
+    {
+      "accession": "PXD053783",
+      "title": "Influence of nutritionally physiological medium and 3D culture on breast cancer pharmacoproteomics",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "3D culture, MCF-7, MDA-MB-231, breast cancer, physiological medium"
+    },
+    {
+      "accession": "PXD053787",
+      "title": "T Lymphocytes induce the expression of Coronin-1A in breast cancer cells enabling the transmigration through a blood-brain-barrier model",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "blood-brain barrier, brain metastasis, breast cancer, coronin-1A, liquid chromatography-mass spectrometry"
+    },
+    {
+      "accession": "PXD054085",
+      "title": "Complex I Inhibition combined with TLR Activation in the Breast Tumor Microenvironment Educates Cytotoxic Neutrophils",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "NF-kB signaling, TLR receptors, breast cancer, complex I inhibition, neutrophils, oxidative stress, secretory granules"
+    },
+    {
+      "accession": "PXD054102",
+      "title": "Disruption of basal cell identity by Rank signaling drives mammary tumorigenesis",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "Mammary gland, Rank, basal cell, breast cancer, identity infidelity"
+    },
+    {
+      "accession": "PXD054457",
+      "title": "Exploring Protein Post-Translational Modifications of Breast Cancer Cells Using a Novel Combinatorial Search Algorithm",
+      "repository": "MassIVE",
+      "species": "Homo sapiens",
+      "instrument": "instrument model",
+      "announce_date": "",
+      "keywords": "PTM, breast cancer, interferon gamma, methylation"
+    },
+    {
+      "accession": "PXD054834",
+      "title": "iTRAQ-based proteomic analysis of target proteins of epoxyoctadecenoic acid in breast cancer cells",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "TripleTOF 6600",
+      "announce_date": "",
+      "keywords": "breast cancer, iTRAQ-based proteomic"
+    },
+    {
+      "accession": "PXD055370",
+      "title": "Mass spectrometry results of LDHB knockout fibroblast cell lysates from breast cancer patients",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "LDHB knockout, breast cancer, fibroblasts"
+    },
+    {
+      "accession": "PXD055422",
+      "title": "Metabolomic data of LDHB knockout fibroblasts",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "TripleTOF 5600",
+      "announce_date": "",
+      "keywords": "LDHB, breast cancer, fibroblasts"
+    },
+    {
+      "accession": "PXD056499",
+      "title": "Quantitative proteomics reveals inflammatory signaling in golgin-97 knockout-mediated breast cancer progression",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "Golgi, breast cancer, golgin-97, inflammatory, metastasis"
+    },
+    {
+      "accession": "PXD057150",
+      "title": "Histone PTM profiling in breast cancer clinical samples",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF, Q Exactive Plus",
+      "announce_date": "",
+      "keywords": "breast cancer, epigenetics, histone post-translational modifications"
+    },
+    {
+      "accession": "PXD057759",
+      "title": "Proteomics and peptidomics of breast cancer subtypes",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "breast cancer, peptidomics"
+    },
+    {
+      "accession": "PXD057791",
+      "title": "CDK4/6 Inhibition Induces CD8+ T Cell Antitumor Immunity via MIF-Induced Functional Orchestration of Tumor-Associated Macrophages",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "CD8+T cell, CDK4/6 inhibitor, breast cancer, macrophage"
+    },
+    {
+      "accession": "PXD058365",
+      "title": "HER2 RIME experiment from SK-BR-3",
+      "repository": "jPOST",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "ERBB2, HER2, RIME, breast cancer"
+    },
+    {
+      "accession": "PXD058472",
+      "title": "MS Proteome profiling of breast cancer cell lines",
+      "repository": "jPOST",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "TMT, breast cancer, cell line"
+    },
+    {
+      "accession": "PXD058515",
+      "title": "Quantitative proteomics of isogenic MCF10A and MCF7 cell lines",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF-X",
+      "announce_date": "",
+      "keywords": "aneuploidy, breast cancer, isogenic, mitochondria, proteolytic buffering"
+    },
+    {
+      "accession": "PXD059147",
+      "title": "Molecular characterization of perineural invasion-competent cancer cells using a novel in vitro model",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "6520A Quadrupole Time-of-Flight LC/MS",
+      "announce_date": "",
+      "keywords": "Perineural invasion, breast cancer, cancer neuroscience, cancer recurrence, metastasis., prostate cancer"
+    },
+    {
+      "accession": "PXD059164",
+      "title": "Top-down murine MMTV-PyMT proteoform landscape",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "maXis",
+      "announce_date": "",
+      "keywords": "2D-SEC-RPC-MS, MMTV-PyMT tumors, ProteomeXchange project tag: Cancer (B/D-HPP), breast cancer, high molecular weight proetoforms, post-translational modifications, proteoform"
+    },
+    {
+      "accession": "PXD059789",
+      "title": "3T3-L1A-derived Extracellular Vesicles Impact the Proteomic Profile of Breast Cancer Cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "DIA, Extracellular vescicles, FASP, breast cancer, mitochondrial metabolism, orbitrap"
+    },
+    {
+      "accession": "PXD059882",
+      "title": "Whole cell iTRAQ proteome analysis of 4T1 cells (control and Munc13-4 KO)",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Q Exactive HF-X",
+      "announce_date": "",
+      "keywords": "4T1 cells, Munc13-4, breast cancer"
+    },
+    {
+      "accession": "PXD059920",
+      "title": "Breast cancer proteomics and phosphoproteomics",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF-X",
+      "announce_date": "",
+      "keywords": "breast cancer, multiomics, tissue"
+    },
+    {
+      "accession": "PXD060185",
+      "title": "4D label-free quantitative lactylproteomics analysis of breast cancer cells",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "timsTOF Pro",
+      "announce_date": "",
+      "keywords": "breast cancer, lactylproteomics"
+    },
+    {
+      "accession": "PXD060347",
+      "title": "Proteomic and phosphoproteomic analysis of ESR1 mutated cancers in the SCANB cohort",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "timsTOF HT",
+      "announce_date": "",
+      "keywords": "breast cancer, proteogenomics"
+    },
+    {
+      "accession": "PXD060444",
+      "title": "Effect of Ipomoeassin F on the Proteome Profile in Triple-Negative Breast Cancer Cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "Ipomoeassin F, breast cancer"
+    },
+    {
+      "accession": "PXD060651",
+      "title": "Identification of proteins bound with RPA194 at rRNA loci in primary versus metastatic breast cancer cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "ChIP, RPA194, breast cancer, metastasis"
+    },
+    {
+      "accession": "PXD060684",
+      "title": "Abemaciclib differentially reshapes the immunopeptidome of breast cancer subtypes",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ FT",
+      "announce_date": "",
+      "keywords": "Abemaciclib, breast cancer, cancer immunotherapy, immunopeptidomics, tumor antigens"
+    },
+    {
+      "accession": "PXD060687",
+      "title": "Differential analysis of nucleolar proteomics in metastatic breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "breast cancer, metastasis, nucleolus"
+    },
+    {
+      "accession": "PXD060831",
+      "title": "Lamin A/C-EZH2 interaction in breast cancer cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "TripleTOF 5600",
+      "announce_date": "",
+      "keywords": "EMT, EZH2, Lamin A/C, breast cancer"
+    },
+    {
+      "accession": "PXD061107",
+      "title": "Association between altered levels of urinary extracellular vesicles pre- and post-surgery and prognosis in patients with breast cancer: A pilot study",
+      "repository": "jPOST",
+      "species": "Homo sapiens",
+      "instrument": "instrument",
+      "announce_date": "",
+      "keywords": "Shotgun proteomics, breast cancer, extracellular vesicles"
+    },
+    {
+      "accession": "PXD061456",
+      "title": "HER2 RIME experiment from breast cancer specimen",
+      "repository": "jPOST",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "ERBB2, HER2, RIME, breast cancer"
+    },
+    {
+      "accession": "PXD061628",
+      "title": "CENPU promotes tumorigenesis and stem cell properties in triple-negative breast cancer by suppressing lysosomal furin degradation",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "timsTOF Pro",
+      "announce_date": "",
+      "keywords": "CENPU, breast cancer"
+    },
+    {
+      "accession": "PXD062004",
+      "title": "Integrative spatially-resolved multi-omics analysis reveals metabolic evolution of the transition to invasive breast cancer",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "timsTOF Pro",
+      "announce_date": "",
+      "keywords": "LMD, MSI, breast cancer"
+    },
+    {
+      "accession": "PXD062164",
+      "title": "Hypertrophic cardiomyocytes promote breast cancer progression through exosomal miRNA and proteins",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "timsTOF Pro",
+      "announce_date": "",
+      "keywords": "GW4869, S100A7, S100A8, breast cancer, cardiac hypertrophy, miR-362-5p"
+    },
+    {
+      "accession": "PXD062505",
+      "title": "Study of the role of Pierce1 in breast cancer drug resistance",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "timsTOF Pro",
+      "announce_date": "",
+      "keywords": "C9orf116, Pierce1, SUM-159-PT, breast cancer, chemoresistance, human cell line"
+    },
+    {
+      "accession": "PXD062508",
+      "title": "Contact percolation governs collective motility via mechano-chemical feedback in heterogeneous breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "breast cancer, collective motility, mechanobiology"
+    },
+    {
+      "accession": "PXD062859",
+      "title": "InstaNovo-P T47D cell phosphoproteomics",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF",
+      "announce_date": "",
+      "keywords": "breast cancer, growth factor, phosphoproteomics"
+    },
+    {
+      "accession": "PXD063420",
+      "title": "Spatial proteomics of breast tumors",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "timsTOF Pro",
+      "announce_date": "",
+      "keywords": "breast cancer, spatial proteomics"
+    },
+    {
+      "accession": "PXD063930",
+      "title": "Tumor cell adipocyte gap junctions activate lipolysis and contribute to breast tumorigenesis",
+      "repository": "MassIVE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "DatasetType:Proteomics, breast cancer"
+    },
+    {
+      "accession": "PXD064572",
+      "title": "Proteomic analysis of CDK4/6 inhibition in T47D cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "CDK4/6, Palbociclib, RB, breast cancer, cell cycle"
+    },
+    {
+      "accession": "PXD065123",
+      "title": "CM4AI: SEC-MS of MDA-MB468 following vorinostat or paclitaxel treatment",
+      "repository": "MassIVE",
+      "species": "Homo sapiens",
+      "instrument": "timsTOF Pro 2",
+      "announce_date": "",
+      "keywords": "B2AI, CM4AI, DatasetType:Proteomics, MDA-MB468, Paclitaxel, SEC-MS, Vorinostat, breast cancer"
+    },
+    {
+      "accession": "PXD065221",
+      "title": "The immune response against cancer is modulated by stromal cell fibronectin",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "timsTOF Pro",
+      "announce_date": "",
+      "keywords": "Ly6G, Osterix, bone marrow, bone marrow., breast cancer, extracellular matrix, fibronectin, melanoma, murine Additional keywords: immune response, myeloid, neutrophil, stromal cell, tdTomato, tumor microenvironment"
+    },
+    {
+      "accession": "PXD065898",
+      "title": "P53 orchestrates an epigenetic program that restricts stemness and maintains differentiated luminal identity in breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "ER+, Exploris 480, breast cancer, luminal breast cancer, p53, stemness"
+    },
+    {
+      "accession": "PXD065998",
+      "title": "Breaking new ground into RAD51â€“BRC repeats interplay in Homologous Recombination",
+      "repository": "PRIDE",
+      "species": "Escherichia coli",
+      "instrument": "Orbitrap Eclipse",
+      "announce_date": "",
+      "keywords": "BRCA2, RAD51, breast cancer, crosslinking"
+    },
+    {
+      "accession": "PXD066045",
+      "title": "Methyltransferase-like 3 (METTL3) regulates exocytosis",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion Lumos",
+      "announce_date": "",
+      "keywords": "EXOC7, Human Proteome Project, METTL3, N6-methyladenosine, ProteomeXchange project tag: Biology/Disease-Driven Human Proteome Project (B/D-HPP), RNA modification, breast cancer, exocyst, vesicle trafficking"
+    },
+    {
+      "accession": "PXD066103",
+      "title": "HER2 RIME experiment from breast cancer specimen 2",
+      "repository": "jPOST",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "ERBB2, HER2, RIME, breast cancer"
+    },
+    {
+      "accession": "PXD066377",
+      "title": "Auranofin improves chemotherapeutic response of breast tumor by targeting TOPBP1-nucleated protein complexes",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "Auranofin, TOPBP1, breast cancer"
+    },
+    {
+      "accession": "PXD066773",
+      "title": "Local immunosuppression of tumor-draining lymph nodes via fibroblast-monocyte axis contributes to metastasis in breast cancer",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "DIA, breast cancer, interstitial fluid, metastasis, secretomes"
+    },
+    {
+      "accession": "PXD067744",
+      "title": "Identification of complex core-fucosylated glycans on proteins associated with metastatic progression in breast cancer",
+      "repository": "MassIVE",
+      "species": "Mus musculus",
+      "instrument": "Orbitrap Eclipse",
+      "announce_date": "",
+      "keywords": "DatasetType:Proteomics, breast cancer, complex core-fucosylated N-glycans, core-fucosylation, glycopeptide LC-MS/MS, metastatic"
+    },
+    {
+      "accession": "PXD067936",
+      "title": "GYLATL1 promotes endocrine therapy resistance in luminal A-like breast cancer and is regulated by estrogen-independent ERÎ± signaling",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "DIA, GLYATL1, PRM, breast cancer, endocrine therapy resistance"
+    },
+    {
+      "accession": "PXD068299",
+      "title": "Inhibition of apoptosis in  breast cancer cells by si-FoxO3a through the protein digestion and absorption signaling pathway",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "LCQ Deca XP Plus",
+      "announce_date": "",
+      "keywords": "apoptosis, breast cancer, interference with FoxO3a"
+    },
+    {
+      "accession": "PXD068465",
+      "title": "GNL3 SUMOylation is essential for DNA double-strand break repair by homologous recombination",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "GNL3 SUMOylation, Homologous recombination, breast cancer, quantitative proteomics"
+    },
+    {
+      "accession": "PXD068744",
+      "title": "Differential proteomics of peripheral blood CD14+ monocytes in the luminal breast carcinoma subtypes: A primary study",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "B-cell lymphocytes, blood, breast cancer"
+    },
+    {
+      "accession": "PXD069792",
+      "title": "Clone-by-Clone Therapy Guidance in Luminal Breast Cancer via Spatial Proteomics and Patient-Derived Tumoroid",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "timsTOF fleX",
+      "announce_date": "",
+      "keywords": "breast cancer, drug discovery, mass spectrometry imaging, patient-derived tumouroids, precision therapy"
+    },
+    {
+      "accession": "PXD070795",
+      "title": "Integrated Data-Independent Acquisition and Thermal Proteome Profiling for Proteomic Characterization of Lamotrigine-Treated MCF-7 Cells",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Exploris 240, Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "breast cancer, data-independent acquisition (DIA), drug repurposing, lamotrigine, thermal proteome profiling (TPP)"
+    },
+    {
+      "accession": "PXD071947",
+      "title": "LCâ€“MS/MS Proteomic Profiling of PEAK3 S69 Phosphorylation in PEAK3 Mutants",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap",
+      "announce_date": "",
+      "keywords": "PEAK3, breast cancer"
+    },
+    {
+      "accession": "PXD073483",
+      "title": "E-cadherin/Aurora A kinase inhibitor synthetic lethality in breast cancer",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Ascend",
+      "announce_date": "",
+      "keywords": "E-cadherin/Aurora A kinase, breast cancer, synthetic lethality"
+    },
+    {
+      "accession": "PXD073739",
+      "title": "Targeting RANKL-Independent Osteoclastogenesis Overcomes Denosumab Resistance in ER+ Breast Cancer Bone Metastasis",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Fusion",
+      "announce_date": "",
+      "keywords": "bone metastasis, breast cancer, large oncosomes, osteoclastogenesis"
+    },
+    {
+      "accession": "PXD073763",
+      "title": "Assessing the temporal proteomic changes in cancer cells surviving cisplatin or docetaxel treatment",
+      "repository": "PRIDE",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "Prostate cancer, breast cancer, therapy resistance"
+    },
+    {
+      "accession": "PXD074021",
+      "title": "Proteomic identification of RNA-binding proteins interacting with tRF-1432 in breast cancer",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive HF-X",
+      "announce_date": "",
+      "keywords": "RNA pulldown, RNA-binding proteins, breast cancer, chemoresistance, tRF-1432"
+    },
+    {
+      "accession": "PXD074140",
+      "title": "Proteomic Adaptions in the Spinal Cord of a Breast Cancer Model of Paclitaxel-Induced Peripheral Neuropathy",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "breast cancer, chemotherapy-induced peripheral neuropathy, paclitaxel, paclitaxel-induced peripheral neuropathy, spinal cord"
+    },
+    {
+      "accession": "PXD074262",
+      "title": "Effect of cancer-associated fibroblast exosomes on murine T cells",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "Orbitrap Exploris 480",
+      "announce_date": "",
+      "keywords": "T cells, breast cancer, cancer-associated fibroblasts, exosomes"
+    },
+    {
+      "accession": "PXD074833",
+      "title": "Rabbit Lymphoid Proteomics Data",
+      "repository": "iProX",
+      "species": "Nesolagus netscheri",
+      "instrument": "Q Exactive",
+      "announce_date": "",
+      "keywords": "IgM protein, breast cancer, lymph node metastasis, sentinel lymph node"
+    },
+    {
+      "accession": "PXD075917",
+      "title": "Platycodin D induce crosstalk between apoptosis and necroptosis in MDA-MB-231 cells by binding to caspase 6",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "Orbitrap Exploris 240",
+      "announce_date": "",
+      "keywords": "Platycodin D, apoptosis, breast cancer, caspase 6, necroptosis"
+    },
+    {
+      "accession": "PXD078379",
+      "title": "Breast cancer cells with decreased fibronectin-integrin adhesion strength attenuate the malignancy of its microenvironment",
+      "repository": "PRIDE",
+      "species": "Mus musculus",
+      "instrument": "timsTOF Pro",
+      "announce_date": "",
+      "keywords": "Fibronectin, breast cancer, fibronectin synergy site, fibrosis., integrin, mechanotransduction"
+    },
+    {
+      "accession": "PXD079973",
+      "title": "Luminal A type breast cancer tissue and plasma EV protein group",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "timsTOF Pro",
+      "announce_date": "",
+      "keywords": "Luminal A, breast cancer"
+    },
+    {
+      "accession": "PXD085934",
+      "title": "Proteomic profiling of human breast cancer interstitial fluid",
+      "repository": "iProX",
+      "species": "Homo sapiens",
+      "instrument": "Q Exactive Plus",
+      "announce_date": "",
+      "keywords": "breast cancer, tumor interstitial fluid, tumor microenvironment"
+    },
+    {
+      "accession": "RPXD000665",
+      "title": "Reprocessed: In-depth membrane proteomic study of breast cancer tissues",
+      "repository": "PeptideAtlas",
+      "species": "Homo sapiens",
+      "instrument": "LTQ Orbitrap Velos",
+      "announce_date": "",
+      "keywords": "breast cancer, membrane protein"
+    }
+  ]
+}

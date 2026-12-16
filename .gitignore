@@ -9,3 +9,7 @@ data/*.db
 .venv/
 *.log
 .DS_Store
+
+# Validation workflow transient files
+comparison/validation_set/*.log
+comparison/validation_set/__pycache__/

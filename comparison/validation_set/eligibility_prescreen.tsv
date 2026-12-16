@@ -1,0 +1,213 @@
+accession	prescreen	prescreen_reason	matched_evidence
+PXD000066	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD000246	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD000281	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD000309	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD000599	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD001460	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD001533	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD001686	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD001739	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD001847	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD001848	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD002057	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD002281	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD003539	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD003544	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD003632	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD003915	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD004195	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD004648	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD004658	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD004701	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD004807	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD005032	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD005157	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD005514	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD005554	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD005611	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD005860	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD006430	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD006449	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD006535	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD006750	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD007051	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD007217	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD007543	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD007671	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD007968	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD008246	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD008443	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD008719	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD008778	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD008805	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD009182	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD009328	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD009488	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?468\b; \bbreast cancer\b
+PXD009553	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD010454	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD010574	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD010687	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD010960	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD011250	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD011632	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD012630	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD012689	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD012781	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD012977	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD013334	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD013397	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bTNBC\b; \bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD013431	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD013489	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD013757	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD013833	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bTNBC\b; \bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD013966	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?468\b; \bbreast cancer\b
+PXD014328	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD015014	source_api_gap	Current PRIDE v3 project endpoint did not return a usable record	
+PXD015773	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bTNBC\b; \bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD016276	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD016316	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD016655	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD016688	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD016748	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bSK[- ]?BR[- ]?3\b; \bbreast cancer\b
+PXD017209	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD017303	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD017336	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD017398	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\b4T1\b; \bbreast cancer\b
+PXD018343	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD018559	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD018577	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD018929	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bMDA[- ]?MB[- ]?468\b; \bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD019037	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD019438	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD019639	manual_review	Narrative contains potentially ambiguous breast/BRCA terminology	\bBRCA1\b; \bbreast cancer\b
+PXD019993	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD020254	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD020524	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD020585	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bTNBC\b; \bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD020743	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD021394	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD021413	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\b4T1\b; \bbreast cancer\b; \bmammary tumor\b
+PXD021491	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bTNBC\b; \bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD021509	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD021539	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD021544	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD021590	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD022008	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bT47D\b; \bbreast cancer\b
+PXD022506	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD022583	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD022596	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bTNBC\b; \bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD022811	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bTNBC\b; \bbreast cancer\b
+PXD023023	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b; \bmammary carcinoma\b
+PXD024139	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD024150	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\b4T1\b; \bTNBC\b; \bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD024276	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD024293	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast adenocarcinoma\b; \bbreast cancer\b
+PXD024300	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD024304	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD024337	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD024644	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD024672	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bTNBC\b; \bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD024799	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD025457	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD025600	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD025616	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD025633	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD025858	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD025929	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD025931	manual_review	Narrative contains potentially ambiguous breast/BRCA terminology	\bBRCA1\b; \bbreast cancer\b
+PXD026214	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b; \bmammary tumor\b
+PXD026609	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b; \bmammary tumor\b
+PXD026724	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bBRCA1\b; \bbreast cancer\b
+PXD026763	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD026864	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD027186	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD027746	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD027964	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD028061	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD028107	manual_review	Narrative contains potentially ambiguous breast/BRCA terminology	\bbreast cancer risk\b; \bbreast cancer\b
+PXD028114	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD028335	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD028537	manual_review	Narrative contains potentially ambiguous breast/BRCA terminology	\bbreast cancer risk\b; \bbreast cancer\b
+PXD028554	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b; \bmammary tumor\b
+PXD028953	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD029020	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD029350	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD030328	manual_review	Narrative contains potentially ambiguous breast/BRCA terminology	\bBRCA1\b; \bbreast cancer\b
+PXD030355	manual_review	Narrative contains potentially ambiguous breast/BRCA terminology	\bBRCA1\b; \bbreast cancer\b
+PXD030404	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD030424	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD030936	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD031219	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b; \bmammary tumor\b
+PXD031377	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD031440	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b; \bmammary tumor\b
+PXD031515	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD031570	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD032002	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD032266	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD032285	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD032369	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD032404	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD033339	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bT47D\b; \bbreast cancer\b
+PXD033833	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD034000	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD034355	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD034360	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD034450	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD034460	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD034467	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD034519	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD034573	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD034643	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD035007	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD035203	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bMDA[- ]?MB[- ]?468\b; \bTNBC\b; \bbreast cancer\b
+PXD035953	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD036736	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD037266	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD037428	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD038203	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD039209	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD039586	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD039837	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bSK[- ]?BR[- ]?3\b; \bbreast cancer\b
+PXD039838	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bBT[- ]?474\b; \bbreast cancer\b
+PXD039860	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD039920	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD040413	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD040666	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD041029	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD041087	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD042380	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bMDA[- ]?MB[- ]?468\b; \bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD043063	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD043133	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD044553	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD046005	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD046446	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD046966	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD046996	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD047444	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD047997	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD048091	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bMCF[- ]?7\b; \bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD049116	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD049122	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD049279	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD049343	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD050921	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bTNBC\b; \bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD051458	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD051985	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bTNBC\b; \bbreast cancer\b; \btriple[- ]negative breast cancer\b
+PXD052016	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD052185	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b; \bbreast carcinoma\b; \btriple[- ]negative breast cancer\b
+PXD052949	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD053783	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bMDA[- ]?MB[- ]?231\b; \bbreast cancer\b
+PXD057150	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD057791	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD058515	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bMCF[- ]?7\b; \bbreast cancer\b
+PXD059882	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\b4T1\b; \bbreast cancer\b
+PXD060347	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD060687	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD068465	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD068744	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b; \bbreast carcinoma\b
+PXD071947	manual_review	Breast-cancer terminology occurs in keywords but not clearly in title/description; keyword-only evidence is insufficient	\bbreast cancer\b
+PXD073483	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD074140	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD074262	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
+PXD078379	likely_include	PRIDE title/description explicitly identifies breast cancer as part of the measured biological context	\bbreast cancer\b
