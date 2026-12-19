@@ -4,33 +4,98 @@
   "title": "Serpentine project roadmap",
   "type": "object",
   "additionalProperties": false,
-  "required": ["title", "phases", "steps"],
+  "required": [
+    "title",
+    "phases",
+    "steps"
+  ],
   "properties": {
-    "title": {"type": "string", "minLength": 1, "maxLength": 120},
-    "subtitle": {"type": "string", "maxLength": 220},
-    "start_label": {"type": "string", "minLength": 1, "maxLength": 22, "default": "START"},
-    "end_label": {"type": "string", "minLength": 1, "maxLength": 22, "default": "FINISH"},
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "subtitle": {
+      "type": "string",
+      "maxLength": 220
+    },
+    "start_label": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 22,
+      "default": "START"
+    },
+    "end_label": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 22,
+      "default": "FINISH"
+    },
     "phases": {
-      "type": "array", "minItems": 1,
-      "items": {"type": "object", "additionalProperties": false,
-        "required": ["id", "label"],
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "label"
+        ],
         "properties": {
-          "id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"},
-          "label": {"type": "string", "minLength": 1, "maxLength": 80},
-          "color": {"type": "string", "pattern": "^#[0-9A-Fa-f]{6}$"}
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "color": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          }
         }
       }
     },
     "steps": {
-      "type": "array", "minItems": 1,
-      "items": {"type": "object", "additionalProperties": false,
-        "required": ["label", "phase"],
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "label",
+          "phase"
+        ],
         "properties": {
-          "label": {"type": "string", "minLength": 1, "maxLength": 120},
-          "phase": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"},
-          "milestone": {"type": "boolean", "default": false}
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "phase": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+          },
+          "milestone": {
+            "type": "boolean",
+            "default": false
+          }
         }
       }
+    },
+    "max_tilt_deg": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 90,
+      "default": 20
+    },
+    "spline_smoothing": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 0.08,
+      "default": 0.04
     }
   }
 }
