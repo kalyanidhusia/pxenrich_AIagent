@@ -78,16 +78,19 @@ def summarize(cfg):
     indicators=[('Curators in adjudication queue',q['current'],q['target']),('Example accessions selected',total,10),('External artifacts reported/available',a,2*total),('External validation outcomes (pass or fail)',v,2*total),('pxEnrich example runs complete',x,total),('Example accessions correctness-scored',scored,total)]
     return n_impl,n_ver,n_active,indicators
 
-def markdown(cfg, prefix):
+def markdown(cfg, prefix, include_comparison=True):
     n_impl,n_ver,n_active,indicators=summarize(cfg)
     steps=cfg['steps']; rows=cfg['datasets']
     lines=['## pxEnrich AIagent — Project tracker','',f"Evidence snapshot: **{cfg['as_of']}** · One product, one BioData Mining manuscript.", '',f'![Serpentine project roadmap: numbered milestones and status labels]({prefix}pxenrich_roadmap.svg)','',f'**{n_impl+n_ver}/{len(steps)}** milestones implemented or verified ({n_impl} code implemented, {n_ver} verified); **{n_active}** active. This is a milestone count, not an estimate of remaining effort.','', '| Progress indicator | Count | Progress |','|---|---:|---|']
     lines += [f'| {name} | {n}/{d} | {bar(n,d)} |' for name,n,d in indicators]
-    lines += ['', 'A failed SDRF validation is a completed evaluation outcome, not a passing result. Reported means local evidence has been supplied; unverified is not a failure. Student queue counts are not completed adjudications.', '', '### Fixed ten-PXD retrospective comparison','', '| Accession | BigBio artifact / validation | HAMLET artifact / validation | pxEnrich run | Correctness |','|---|---|---|---|---|']
-    for r in rows:
-        val=lambda k:LABEL[r[k]['status']]
-        lines.append(f"| {r['accession']} | {val('bigbio_artifact')} / {val('bigbio_validation')} | {val('hamlet_artifact')} / {val('hamlet_validation')} | {val('pxenrich')} | {val('scoring')} |")
-    lines += ['', 'BigBio and HAMLET are historical SDRF artifacts; sdrf-pipelines is the validator, not a metadata extraction arm. Native pxEnrich JSON is not scored for SDRF validity. Six biological fields; coverage is not correctness.', '',f'Full milestone acceptance criteria and evidence: [tracker details]({prefix}STATUS.md) · [milestone CSV]({prefix}milestones.csv) · [comparison CSV]({prefix}comparison_status.csv).','']
+    if include_comparison:
+        lines += ['', 'A failed SDRF validation is a completed evaluation outcome, not a passing result. Reported means local evidence has been supplied; unverified is not a failure. Student queue counts are not completed adjudications.', '', '### Fixed ten-PXD retrospective comparison','', '| Accession | BigBio artifact / validation | HAMLET artifact / validation | pxEnrich run | Correctness |','|---|---|---|---|---|']
+        for r in rows:
+            val=lambda k:LABEL[r[k]['status']]
+            lines.append(f"| {r['accession']} | {val('bigbio_artifact')} / {val('bigbio_validation')} | {val('hamlet_artifact')} / {val('hamlet_validation')} | {val('pxenrich')} | {val('scoring')} |")
+        lines += ['', 'BigBio and HAMLET are historical SDRF artifacts; sdrf-pipelines is the validator, not a metadata extraction arm. Native pxEnrich JSON is not scored for SDRF validity. Six biological fields; coverage is not correctness.', '', f'Full milestone acceptance criteria and evidence: [tracker details]({prefix}STATUS.md) · [milestone CSV]({prefix}milestones.csv) · [comparison CSV]({prefix}comparison_status.csv).', '']
+    else:
+        lines += ['', 'Student queue counts are not completed adjudications. Validation progress counts completed outcomes, not passing results.', '', f'[Detailed comparison and progress]({prefix}README.md) · [Milestone evidence]({prefix}STATUS.md).', '']
     return '\n'.join(lines)
 
 def details(cfg):
@@ -119,13 +122,22 @@ def write_csv(path, header, rows):
     stream=io.StringIO(newline=''); w=csv.writer(stream,lineterminator='\n'); w.writerow(header); w.writerows(rows)
     atomic_text(path,stream.getvalue())
 
+DISPLAY_LABELS = {
+    'Adjudicate student reference': 'Adjudicate\nstudent labels',
+    'Evidence escalation and verification': 'Escalate &\nverify evidence',
+}
+
+def step_display_label(step):
+    label = step.get('display_label', DISPLAY_LABELS.get(step['label'], step['label']))
+    return label + '\n— ' + STEP_STATUS[step['status']]
+
 def render(cfg, update_readme=False):
     from roadmap_figure import load_config, render as draw
     n_impl,n_ver,n_active,_=summarize(cfg)
-    config={'title':cfg['title'],'subtitle':f"{cfg['as_of']} | {n_impl+n_ver}/{len(cfg['steps'])} built or verified; {n_active} active | Status printed on each step",'start_label':cfg['start_label'],'end_label':cfg['end_label'],'phases':cfg['phases'],'steps':[{'label':s['label']+' — '+STEP_STATUS[s['status']],'phase':s['phase'],'milestone':s.get('milestone',False)} for s in cfg['steps']]}
+    config={'title':cfg['title'],'subtitle':f"{cfg['as_of']} | {n_impl+n_ver}/{len(cfg['steps'])} built or verified; {n_active} active | Status printed on each step",'start_label':cfg['start_label'],'end_label':cfg['end_label'],'phases':cfg['phases'],'max_tilt_deg':cfg.get('visual',{}).get('max_tilt_deg',20),'spline_smoothing':cfg.get('visual',{}).get('spline_smoothing',0.04),'steps':[{'label':step_display_label(s),'phase':s['phase'],'milestone':s.get('milestone',False)} for s in cfg['steps']]}
     # Verify README markers before rendering any outputs.
     readme=ROOT/'README.md'
-    updated=patch_readme(readme.read_text(encoding='utf-8'),markdown(cfg,'docs/project_tracker/')) if update_readme else None
+    updated=patch_readme(readme.read_text(encoding='utf-8'),markdown(cfg,'docs/project_tracker/',include_comparison=False)) if update_readme else None
     OUT.mkdir(parents=True,exist_ok=True)
     atomic_text(OUT/'roadmap_config.json',json.dumps(config,indent=2,ensure_ascii=False)+'\n')
     draw(load_config(OUT/'roadmap_config.json'), OUT/'pxenrich')
