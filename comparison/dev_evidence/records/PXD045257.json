@@ -1,0 +1,169 @@
+{
+ "accession": "PXD045257",
+ "record": {
+  "accession": "PXD045257",
+  "additionalAttributes": [],
+  "countries": [
+   "United Kingdom"
+  ],
+  "dataProcessingProtocol": "DIA-NN (1.8.1) was used to process LC-MS/MS data (settings left as default) with a Homo sapiens FASTA database (Uniprot: 20,416 entries, retrieved on February 15, 2023). Negative and positive activity-based probe samples were analysed to establish deubiquitinating enzymes with >5-fold increase in LFQ intensity to infer enrichment from probe-protein complex formation. HA-Ub-PA and HA-Ub-VME treated samples were searched separately.  The unique protein gene matrix output was used for analysis. USP22 was removed from analysis as it was not consistently detected across replicates for HA-Ub-PA or HA-Ub-VME. USP9Y was the lowest LFQ intensity of the DUBs identified in our HA-Ub-PA dataset. The quantitation of USP9Y was highly variable between replicates, which could be attributable to it being at the lower end of the LC-MS/MS dynamic range. It was therefore removed from the HA-Ub-PA dataset analysis. Identified DUBs in inhibitor treated samples were normalised to the positive control using Graphpad Prism (version 9.5.1). Statistical analysis to identify decreased DUB activity was assessed by two-way ANOVA including multiple comparison testing via the Dunnett method (GraphPad Prism software 9.5.1), NS, P = 0.1234, *P = 0.0332, **P = 0.0021, ***P = 0.0002, ****P < 0.0001).",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000429",
+    "cvLabel": "PRIDE",
+    "name": "Shotgun proteomics"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000433",
+    "cvLabel": "PRIDE",
+    "name": "Affinity purification coupled with mass spectrometry proteomics"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00397",
+    "cvLabel": "MOD",
+    "name": "iodoacetamide derivatized residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1003356",
+    "cvLabel": "MS",
+    "name": "Orbitrap Ascend"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Covalent inhibitor",
+   "Deubiquitinating enzyme",
+   "Chloroacetohydrazide",
+   "Uchl1",
+   "Chloroacetamide",
+   "Ubiquitin c-terminal hydrolase l1",
+   "Dub",
+   "Probe discovery"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "UBERON:0008367",
+    "cvLabel": "CL",
+    "name": "Breast epithelium"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "projectDescription": "Dysregulation of the ubiquitin-proteasome systems is a hallmark of various disease states including neurodegenerative diseases and cancer. Ubiquitin C-terminal Hydrolase L1 (UCHL1), a deubiquitinating enzyme, is expressed primarily in the central nervous system under normal physiological conditions, however, is considered an oncogene in various cancers, including melanoma, lung, breast, and lymphoma. Thus, UCHL1 inhibitors could serve as a viable treatment strategy against these aggressive cancers. Herein, we describe a covalent fragment screen that identified the chloroacetohydrazide scaffold as a covalent UCHL1 inhibitor. Subsequent optimization provided an improved fragment with single digit micromolar potency against UCHL1 and selectivity over the closely related UCHL3. The molecule demonstrated efficacy in cellular assays of metastasis. Additionally, we report a ligand-bound crystal structure of the most potent molecule in complex with UCHL1, providing insight into the binding mode and information for future optimization.",
+  "projectTags": [],
+  "publicationDate": "2026-10-09",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000312",
+    "cvLabel": "PRIDE",
+    "name": "Label free"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1021/ACS.JMEDCHEM.3C01661",
+    "pubmedID": 0
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture"
+     },
+     {
+      "accession": "UBERON:0008367",
+      "cvLabel": "CL",
+      "name": "breast epithelium"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Cell lysis: Cell lysis was as previously described. Briefly, BT549 cell pellets were resuspended in lysis buffer (50 mM Tris, 5 mM MgCl2, 0.5 mM EDTA, 250 mM Sucrose, pH 7.5, supplemented with fresh 1 mM Dithiothreitol (DTT)) and vortexed with glass beads (1:2 beads to lysate v/v) for 30 seconds x 10 with 1-minute ice incubations in between. The lysates were clarified at 600 x g for 10 minutes at 4 ˚C and the protein content of the supernatant was quantified using a bicinchoninic (BCA) assay.  Inhibitor and activity-based probe incubation: Each condition was performed in duplicate. For each condition 500 µg of BT459 protein lysate was used at a final concentration of 1.66 mg/ml. 46 or control DMSO was incubated at the indicated concentration for 1 hr at 37 ˚C.  HA-Ub-PA and HA-Ub-VME were synthesised as previous outlined, and either 1.3 µM of HA-Ub-PA or 3.8 µM of HA-Ub-VME was incubated with the 46 treated lysates for 45 minutes at 37 ˚C. The reaction was quenched with the addition of 5 % SDS to a final concentration of 0.4 %, and 10 % NP-40 (IGEPAL CA-630) to a final concentration of 0.5 %.  Activity-based probe immunoprecipitation:  Immunoprecipitation of probe-protein complexes and sample clean-up was performed as previously described. The quenched lysates were diluted to 0.5 mg/ml with the addition of immunoprecipitation buffer (50 mM Tris, 0.5% NP-40, 150 mM NaCl, and 20 mM MgCl2.6 H2O, pH 7.4). Anti-HA agarose slurry was washed 4 times with immunoprecipitation buffer, and 150 µL of slurry per sample was incubated overnight at 4 ˚C with end-over-end rotation. The slurry was then washed 4 times with immunoprecipitation buffer and immunoprecipitated probe-protein complexes were eluted with 2 x Laemmli buffer. A small portion of the immunoprecipitation sample input, supernatant and elution were Western blotted to check for efficient probe labelling and pull-down of deubiquitinating enzymes.  The eluates were reduced with 20 mM DTT at 90 ˚C for 10 minutes, and alkylated with 40 mM Iodacetamide at room temperature in the dark for 30 minutes. Eluates were then acidified with phosphoric acid (final concentration 1.2 %) and diluted 6-fold with 90 % Methanol/100 mM triethylammonium bicarbonate (pH 7.55). Proteins were then captured and digested on S-trap micros with 2 µg of trypsin according to the standard protocol. Eluted peptides were dried by a vacuum concentrator and resuspended in 20 µL of 0.1 % formic acid.  Samples were analysed by Liquid chromatography mass spectrometry (LC-MS) using a U3000 HPLC connected to an Orbitrap Ascend tribrid instrument (Thermo Scientific). Two point five percent of the tryptic peptides were loaded onto a PepMapC18 trap column (300µm x 5mm, 5µm particle size, Thermo Fischer) and separated on a 50cm EasySpray column (ES803, Thermo Fisher) using a 60 min linear gradient from 2 to 35% acetonitrile, 0.1% formic acid and at 250nl/min flow rate.  MS data were acquired in data-in-dependent mode (DIA) with some changes from method previously described. Briefly, full scans were acquired in the Orbitrap over the mass range of 350 – 1650m/z, with a 45k resolution, maximum injection time of 91ms, an AGC set to 125% and a RF lens at 30%. MS2 data were then collected using the tMSn scan function, with 40 DIA scan windows with variable widths, 30K orbitrap resolution, normalised AGC target of 1000%, maximum injection time set to auto and a 30 % collision energy.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1003253",
+    "cvLabel": "MS",
+    "name": "DIA-NN"
+   }
+  ],
+  "submissionDate": "2023-09-11",
+  "submissionType": "PARTIAL",
+  "title": "Covalent Fragment Screening and Optimization Identifies  Chloroacetohydrazide Scaffold as Inhibitors for Ubiquitin C-  terminal Hydrolase L1",
+  "totalFileDownloads": 0
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:13Z",
+ "source": "pride_v3"
+}

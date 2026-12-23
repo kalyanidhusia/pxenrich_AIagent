@@ -1,0 +1,185 @@
+{
+ "accession": "PXD063930",
+ "record": {
+  "datasetFiles": [],
+  "datasetHistory": [
+   {
+    "PXPartner": "MassIVE",
+    "announcementXML": null,
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD063930",
+    "dataset_id": 63930,
+    "identifierDate": "2025-05-14T11:07:02Z",
+    "instrument": null,
+    "isLatestRevision": "N",
+    "keywordList": null,
+    "primarySubmitter": null,
+    "publication": null,
+    "reanalysisNumber": null,
+    "revisionDate": null,
+    "revisionNumber": 0,
+    "species": null,
+    "status": "ID requested",
+    "submissionDate": null,
+    "title": null
+   },
+   {
+    "PXPartner": null,
+    "announcementXML": "Submission_2025-05-14_14:29:57.318.xml",
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD063930",
+    "dataset_id": 63930,
+    "identifierDate": null,
+    "instrument": "LTQ Orbitrap Velos",
+    "isLatestRevision": "Y",
+    "isReturnedVersion": "Y",
+    "keywordList": "submitter keyword: breast cancer, DatasetType:Proteomics; ",
+    "primarySubmitter": "Daniel C Liebler",
+    "publication": "no publication",
+    "reanalysisNumber": 0,
+    "revisionDate": null,
+    "revisionNumber": 1,
+    "species": "Homo sapiens",
+    "status": "announced",
+    "submissionDate": "2025-05-14T14:29:57Z",
+    "title": "Tumor cell adipocyte gap junctions activate lipolysis and contribute to breast tumorigenesis"
+   }
+  ],
+  "datasetOrigins": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002868",
+      "name": "Original data"
+     }
+    ]
+   }
+  ],
+  "datasetSummary": {
+   "announceDate": "2025-05-14",
+   "hostingRepository": "MassIVE",
+   "terms": [
+    {
+     "accession": "MS:1002855",
+     "name": "Non peer-reviewed dataset"
+    },
+    {
+     "accession": "MS:1002856",
+     "name": "Supported dataset by repository"
+    }
+   ]
+  },
+  "description": "Data dependent LC/MS/MS of laser capture microdissected breast tumor and adjacent normal tissue.",
+  "fullDatasetLinks": [
+   {
+    "accession": "MS:1002488",
+    "name": "MassIVE dataset URI",
+    "value": "http://massive.ucsd.edu/ProteoSAFe/dataset.jsp?task=b0ac92cd263e4e28b6116c25dbf12ac3"
+   },
+   {
+    "accession": "MS:1002852",
+    "name": "Dataset FTP location",
+    "value": "ftp://massive-ftp.ucsd.edu/v09/MSV000097890/"
+   }
+  ],
+  "identifiers": [
+   {
+    "accession": "MS:1002487",
+    "name": "MassIVE dataset identifier",
+    "value": "MSV000097890"
+   },
+   {
+    "accession": "MS:1001919",
+    "name": "ProteomeXchange accession number",
+    "value": "PXD063930"
+   },
+   {
+    "accession": "MS:1001921",
+    "name": "ProteomeXchange accession number version number",
+    "value": "1"
+   }
+  ],
+  "instruments": [
+   {
+    "accession": "MS:1001742",
+    "name": "LTQ Orbitrap Velos"
+   }
+  ],
+  "keywords": [
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "breast cancer"
+   },
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "DatasetType:Proteomics"
+   }
+  ],
+  "modifications": [
+   {
+    "accession": "UNIMOD:4",
+    "name": "Carbamidomethyl"
+   }
+  ],
+  "publications": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002853",
+      "name": "Dataset with no associated published manuscript"
+     }
+    ]
+   }
+  ],
+  "sdrf_metadata": {
+   "external_sdrf_data_url": null,
+   "external_sdrf_ui_url": null,
+   "sdrf_best_source": null,
+   "sdrf_data": null,
+   "sdrf_source": {
+    "agentic": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "curated": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "repository": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    }
+   }
+  },
+  "species": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1001469",
+      "name": "taxonomy: scientific name",
+      "value": "Homo sapiens"
+     },
+     {
+      "accession": "MS:1001468",
+      "name": "taxonomy: common name",
+      "value": "human"
+     },
+     {
+      "accession": "MS:1001467",
+      "name": "taxonomy: NCBI TaxID",
+      "value": "9606"
+     }
+    ]
+   }
+  ],
+  "title": "Tumor cell adipocyte gap junctions activate lipolysis and contribute to breast tumorigenesis"
+ },
+ "repository": "MassIVE",
+ "retrieved_utc": "2026-12-23T03:08:11Z",
+ "source": "proxi_v0.1"
+}

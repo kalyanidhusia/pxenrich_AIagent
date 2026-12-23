@@ -1,0 +1,120 @@
+{
+ "accession": "PXD065221",
+ "record": {
+  "accession": "PXD065221",
+  "additionalAttributes": [],
+  "countries": [
+   "Germany"
+  ],
+  "dataProcessingProtocol": "LC-MS/MS data acquisition Desalted peptides were loaded onto a 20 cm Aurora column (Ion Opticks) via the autosampler of the Thermo Easy-nLC 1200 (Thermo Fisher Scientific) at 60 °C. Using the nanoelectrospray interface, eluting peptides were directly sprayed onto the timsTOF Pro (Bruker Daltonics). Peptides were loaded in buffer A (0.1% formic acid) and separated at a flow rate of 300 nl/min. The percentage of buffer B (80% acetonitrile, 0.1% formic acid) was increased from 8% to 30% over 35 minutes, then to 35% over the next 10 minutes, to 58% over the following 5 minutes, finally to 95% over an additional 5 minutes, and maintained at 95% for the last 5 minutes.  Data acquisition on the timsTOF Pro was performed using timsControl software. The mass spectrometer was operated in data-dependent PASEF mode, with one survey TIMS-MS scan followed by ten PASEF MS/MS scans per acquisition cycle. The analysis covered a mass scan range from 100-1700 m/z and an ion mobility range from 1/K0 = 0.85 Vs cm-2 to 1.30 Vs cm-2. Equal ion accumulation and ramp time of 100 ms each were used in the dual TIMS analyzer, achieving a spectra rate of 9.43 Hz. Suitable precursor ions for MS/MS analysis were isolated within a window of 2 Th for m/z < 700 and 3 Th for m/z > 700 by rapidly switching the quadrupole position in sync with the elution of precursors from the TIMS device. The collision energy was adjusted stepwise based on increasing ion mobility: 52 eV for 0-19% of the TIMS ramp time, 47 eV for 19-38%, 42 eV for 38-57%, 37 eV for 57-76%, and 32 eV until the end. To exclude singly charged precursor ions, we used a polygon filter mask, and dynamic exclusion was employed to prevent re-sequencing of precursors that reached a target value of 20,000 a.u. The ion mobility dimension was calibrated linearly using three ions from the Agilent ESI LC/MS tuning mix (m/z, 1/K0: 622.0289, 0.9848 Vs cm-2; 922.0097, 1.1895 Vs cm-2; 1221.9906, 1.3820 Vs cm-2). Data Analysis Raw data were processed using the MaxQuant computational platform version 2.2.0.0 (RRID:SCR_014485). . Briefly, the peak list was searched against the Mouse SwissProt database with an allowed precursor mass deviation of 4.5 ppm and an allowed fragment mass deviation of 20 ppm. MaxQuant's default setting of enabling individual peptide mass tolerances was used in the search. Cysteine carbamidomethylation was set as a static modification, while methionine oxidation and N-terminal acetylation were set as variable modifications. The match-between-runs option was enabled, and proteins were quantified across samples using the label-free quantification algorithm in MaxQuant, generating label-free quantification (LFQ) intensities.",
+  "diseases": [],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000450",
+    "cvLabel": "PRIDE",
+    "name": "Data-independent acquisition"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000428",
+    "cvLabel": "PRIDE",
+    "name": "Bottom-up proteomics"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002864",
+    "cvLabel": "MS",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1003005",
+    "cvLabel": "MS",
+    "name": "timsTOF Pro"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Stromal cell",
+   "Tumor microenvironment",
+   "Tdtomato",
+   "Bone marrow",
+   "Neutrophil",
+   "Osterix",
+   "Ly6g",
+   "Fibronectin",
+   "Melanoma",
+   "Myeloid",
+   "Bone marrow.",
+   "Extracellular matrix",
+   "Murine additional keywords: immune response"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:10090",
+    "cvLabel": "NEWT",
+    "name": "Mus musculus (mouse)"
+   }
+  ],
+  "projectDescription": "The data set compares murine bone marrow stromal cells that express osterix-cre (and hence cells in which the osterix promoter is active) to the cells isolated from the same animals that did not express osterix-cre (and hence do not activate the osterix promoter).  To sort these cells, we used the reporter gene tdTomato. If the gene is present, the protein is not expressed because the gene is preceded by a STOP codon flanked by two floxed sites. If, on the other hand, cre is expressed (in this case osterix-cre) in the same cell that contains the tdTomato gene, activation of the promoter will lead to cre recombinase expression and removal of the gene part flanked by floxed sequences. This will remove the STOP codon and lead to expression of the tdTomato protein. Cells that are osterix-cre_tdTomatofloxed/+ therefore will express tdTomato and can be detected by flow cytometry allowing sorting. The cells were isolated from the bone marrow of adult mice. It should be noted, that in addition to the difference in osterix promoter activation, tdTomato is also expressed in the sorted osterix-cre cells. There are 4 samples that do not express osterix followed by 4 samples that do as follows: Control samples numbered 1-4 and Osterix samples numbered 5-8.  Analysis results are summarized as supplementary figure 3 and supplementary table 1 in Lubosch, Pitt et al. 2025, Neoplasia",
+  "projectTags": [],
+  "publicationDate": "2025-06-20",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002038",
+    "cvLabel": "PRIDE",
+    "name": "label free sample"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1016/j.neo.2025.101196",
+    "pubmedID": 40592236,
+    "referenceLine": "Lubosch A, Pitt L, Zoeller C, Wirth F, Exner T, Steigenberger B, Wabnitz G, Schroeder-Braunstein J, Nakchbandi IA. The immune response against cancer is modulated by stromal cell fibronectin. Neoplasia. 2025 67:101196"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:10090",
+      "cvLabel": "NEWT",
+      "name": "Mus musculus (Mouse)"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "The cell pellets were lysed in 50 μl of SDC buffer containing 1% sodium deoxycholate (SDC, Sigma-Aldrich), 40mM 2-chloroacetamide (CAA, Sigma-Aldrich), 10mM tris(2-carboxyethyl)phosphine (TCEP; Thermo Fisher Scientific) and 100 mM Tris, pH 8.0. After incubation for 5 minutes at 95 °C, the samples were ultrasonicated for 10 minutes using a Bioruptor (Diogenode). Incubation for 5 minutes at 95 °C and subsequent ultrasonication was repeated. Proteins were digested with 1µg Lys-C (Wako) for 2 hrs and then overnight at 37 °C with 2 µg trypsin (Promega). The solution of peptides was then acidified with trifluoroacetic acid (Merck) to a final concentration of 1%, followed by desalting via SCX stage tips. Eluted peptides were vacuum-dried and re-suspended in buffer A (0.1% formic acid).",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001583",
+    "cvLabel": "MS",
+    "name": "MaxQuant"
+   }
+  ],
+  "submissionDate": "2025-06-19",
+  "submissionType": "PARTIAL",
+  "title": "The immune response against cancer is modulated by stromal cell fibronectin",
+  "totalFileDownloads": 329
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:08:14Z",
+ "source": "pride_v3"
+}

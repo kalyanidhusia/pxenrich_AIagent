@@ -1,0 +1,201 @@
+{
+ "accession": "PXD058365",
+ "record": {
+  "datasetFiles": [],
+  "datasetHistory": [
+   {
+    "PXPartner": "jPOST",
+    "announcementXML": null,
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD058365",
+    "dataset_id": 58365,
+    "identifierDate": "2024-11-27T23:40:45Z",
+    "instrument": null,
+    "isLatestRevision": "N",
+    "keywordList": null,
+    "primarySubmitter": null,
+    "publication": null,
+    "reanalysisNumber": null,
+    "revisionDate": null,
+    "revisionNumber": 0,
+    "species": null,
+    "status": "ID requested",
+    "submissionDate": null,
+    "title": null
+   },
+   {
+    "PXPartner": null,
+    "announcementXML": "Submission_2025-09-08_19:00:02.296.xml",
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD058365",
+    "dataset_id": 58365,
+    "identifierDate": null,
+    "instrument": "Orbitrap Fusion",
+    "isLatestRevision": "N",
+    "keywordList": "submitter keyword: RIME, HER2, ERBB2, breast cancer; ",
+    "primarySubmitter": "Atsushi Yokoyama",
+    "publication": "Dataset with its publication pending",
+    "reanalysisNumber": 0,
+    "revisionDate": null,
+    "revisionNumber": 1,
+    "species": "Homo sapiens ",
+    "status": "announced",
+    "submissionDate": "2025-09-08T19:00:02Z",
+    "title": "HER2 RIME experiment from SK-BR-3"
+   },
+   {
+    "PXPartner": null,
+    "announcementXML": "Submission_2025-12-21_18:13:16.578.xml",
+    "changeLogEntry": "2025-12-22: Updated PubMed.",
+    "datasetIdentifier": "PXD058365",
+    "dataset_id": 58365,
+    "identifierDate": null,
+    "instrument": "Orbitrap Fusion",
+    "isLatestRevision": "Y",
+    "isReturnedVersion": "Y",
+    "keywordList": "submitter keyword: RIME, HER2, ERBB2, breast cancer; ",
+    "primarySubmitter": "Atsushi Yokoyama",
+    "publication": "<a href=\"https://www.ncbi.nlm.nih.gov/pubmed/40940979\" target=\"_blank\">Yokoyama et al. (2025)</a>",
+    "reanalysisNumber": 0,
+    "revisionDate": "2025-12-21T18:13:17Z",
+    "revisionNumber": 2,
+    "species": "Homo sapiens ",
+    "status": "announced",
+    "submissionDate": null,
+    "title": "HER2 RIME experiment from SK-BR-3"
+   }
+  ],
+  "datasetOrigins": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002868",
+      "name": "Original data"
+     }
+    ]
+   }
+  ],
+  "datasetSummary": {
+   "announceDate": "2025-09-09",
+   "hostingRepository": "jPOST",
+   "terms": [
+    {
+     "accession": "MS:1002854",
+     "name": "Peer-reviewed dataset"
+    },
+    {
+     "accession": "MS:1002857",
+     "name": "Unsupported dataset by repository"
+    }
+   ]
+  },
+  "description": "RIME targeting ERBB2 (HER2) proteins was performed to compare ERBB2 immunoprecipitation efficiency and the quality of the interactome.",
+  "fullDatasetLinks": [
+   {
+    "accession": "MS:1002633",
+    "name": "jPOST dataset URI",
+    "value": "https://repository.jpostdb.org/entry/JPST003490"
+   },
+   {
+    "accession": "MS:1002852",
+    "name": "Dataset FTP location",
+    "value": "ftp://ftp.jpostdb.org/JPST003490/"
+   }
+  ],
+  "identifiers": [
+   {
+    "accession": "MS:1001919",
+    "name": "ProteomeXchange accession number",
+    "value": "PXD058365"
+   },
+   {
+    "accession": "MS:1001921",
+    "name": "ProteomeXchange accession number version number",
+    "value": "2"
+   },
+   {
+    "accession": "MS:1002632",
+    "name": "jPOST dataset identifier",
+    "value": "JPST003490"
+   }
+  ],
+  "instruments": [
+   {
+    "accession": "MS:1002416",
+    "name": "Orbitrap Fusion"
+   }
+  ],
+  "keywords": [
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "RIME, HER2, ERBB2, breast cancer"
+   }
+  ],
+  "modifications": [
+   {
+    "accession": "MS:1001460",
+    "name": "unknown modification"
+   }
+  ],
+  "publications": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1000879",
+      "name": "PubMed identifier",
+      "value": "40940979"
+     },
+     {
+      "accession": "MS:1002866",
+      "name": "Reference",
+      "value": "Yokoyama A, Sawatsubashi S, Ebata A, Miki Y, Otsubo Y, Suzuki T HER2 Interactome Profiling Reveals MARCKS as a Candidate Marker Associated with Aggressive Breast Cancer. Cancers (Basel). 2025 Sep 2;17(17)"
+     }
+    ]
+   }
+  ],
+  "sdrf_metadata": {
+   "external_sdrf_data_url": null,
+   "external_sdrf_ui_url": null,
+   "sdrf_best_source": null,
+   "sdrf_data": null,
+   "sdrf_source": {
+    "agentic": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "curated": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "repository": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    }
+   }
+  },
+  "species": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1001469",
+      "name": "taxonomy: scientific name",
+      "value": "Homo sapiens (Human)"
+     },
+     {
+      "accession": "MS:1001467",
+      "name": "taxonomy: NCBI TaxID",
+      "value": "9606"
+     }
+    ]
+   }
+  ],
+  "title": "HER2 RIME experiment from SK-BR-3"
+ },
+ "repository": "jPOST",
+ "retrieved_utc": "2026-12-23T03:07:47Z",
+ "source": "proxi_v0.1"
+}

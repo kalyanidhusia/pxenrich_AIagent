@@ -1,0 +1,187 @@
+{
+ "accession": "PXD030965",
+ "record": {
+  "datasetFiles": [],
+  "datasetHistory": [
+   {
+    "PXPartner": "jPOST",
+    "announcementXML": null,
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD030965",
+    "dataset_id": 30965,
+    "identifierDate": "2022-01-14T07:02:38Z",
+    "instrument": null,
+    "isLatestRevision": "N",
+    "keywordList": null,
+    "primarySubmitter": null,
+    "publication": null,
+    "reanalysisNumber": null,
+    "revisionDate": null,
+    "revisionNumber": 0,
+    "species": null,
+    "status": "ID requested",
+    "submissionDate": null,
+    "title": null
+   },
+   {
+    "PXPartner": null,
+    "announcementXML": "Submission_2024-11-14_07:00:18.585.xml",
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD030965",
+    "dataset_id": 30965,
+    "identifierDate": null,
+    "instrument": "LTQ Orbitrap Velos",
+    "isLatestRevision": "Y",
+    "isReturnedVersion": "Y",
+    "keywordList": "submitter keyword: breast cancer, extracellular matrix, pressure, stiffness; ",
+    "primarySubmitter": "Henrik Johansson",
+    "publication": "Dataset with its publication pending",
+    "reanalysisNumber": 0,
+    "revisionDate": null,
+    "revisionNumber": 1,
+    "species": "Homo sapiens ",
+    "status": "announced",
+    "submissionDate": "2024-11-14T07:00:18Z",
+    "title": "Breast ECM stiffness - CA1a cells"
+   }
+  ],
+  "datasetOrigins": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002868",
+      "name": "Original data"
+     }
+    ]
+   }
+  ],
+  "datasetSummary": {
+   "announceDate": "2024-11-15",
+   "hostingRepository": "jPOST",
+   "terms": [
+    {
+     "accession": "MS:1002855",
+     "name": "Non peer-reviewed dataset"
+    },
+    {
+     "accession": "MS:1002857",
+     "name": "Unsupported dataset by repository"
+    }
+   ]
+  },
+  "description": "Comparision of CA1a cells grown in normal breast tissue pressure (NBP, 140 Pa) and breast tumor tissue pressure (BTP, 5000 Pa). Both conditions cultured in triplicates and quantified using TMT 6plex. \nTMT 126-128 - NBP\nTMT 129-131 - BTP",
+  "fullDatasetLinks": [
+   {
+    "accession": "MS:1002633",
+    "name": "jPOST dataset URI",
+    "value": "https://repository.jpostdb.org/entry/JPST001446"
+   },
+   {
+    "accession": "MS:1002852",
+    "name": "Dataset FTP location",
+    "value": "ftp://ftp.jpostdb.org/JPST001446/"
+   }
+  ],
+  "identifiers": [
+   {
+    "accession": "MS:1001919",
+    "name": "ProteomeXchange accession number",
+    "value": "PXD030965"
+   },
+   {
+    "accession": "MS:1001921",
+    "name": "ProteomeXchange accession number version number",
+    "value": "1"
+   },
+   {
+    "accession": "MS:1002632",
+    "name": "jPOST dataset identifier",
+    "value": "JPST001446"
+   }
+  ],
+  "instruments": [
+   {
+    "accession": "MS:1001742",
+    "name": "LTQ Orbitrap Velos"
+   }
+  ],
+  "keywords": [
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "breast cancer, extracellular matrix, pressure, stiffness"
+   }
+  ],
+  "modifications": [
+   {
+    "accession": "MOD:01060",
+    "name": "S-carboxamidomethyl-L-cysteine"
+   },
+   {
+    "accession": "MOD:00719",
+    "name": "L-methionine sulfoxide"
+   },
+   {
+    "accession": "MOD:01717",
+    "name": "TMT6plex reporter+balance reagent N-acylated residue"
+   },
+   {
+    "accession": "MOD:01718",
+    "name": "TMT6plex reporter+balance reagent acylated N-terminal"
+   }
+  ],
+  "publications": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002858",
+      "name": "Dataset with its publication pending"
+     }
+    ]
+   }
+  ],
+  "sdrf_metadata": {
+   "external_sdrf_data_url": null,
+   "external_sdrf_ui_url": null,
+   "sdrf_best_source": null,
+   "sdrf_data": null,
+   "sdrf_source": {
+    "agentic": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "curated": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "repository": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    }
+   }
+  },
+  "species": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1001469",
+      "name": "taxonomy: scientific name",
+      "value": "Homo sapiens (Human)"
+     },
+     {
+      "accession": "MS:1001467",
+      "name": "taxonomy: NCBI TaxID",
+      "value": "9606"
+     }
+    ]
+   }
+  ],
+  "title": "Breast ECM stiffness - CA1a cells"
+ },
+ "repository": "jPOST",
+ "retrieved_utc": "2026-12-23T03:07:01Z",
+ "source": "proxi_v0.1"
+}

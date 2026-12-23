@@ -1,0 +1,154 @@
+{
+ "accession": "PXD062164",
+ "record": {
+  "accession": "PXD062164",
+  "additionalAttributes": [],
+  "countries": [
+   "China"
+  ],
+  "dataProcessingProtocol": "Import the raw data from the mass spectrometer into the search software and set the corresponding analysis parameters according to the experimental plan. The DIA data for this experiment was retrieved using the DIA-NN (v 1.8) search engine with default software parameters. The database is Homousapiens_9606_SP_20231220.fasta (20429 sequences), the enzyme digestion method is set to Trypsin/P, and the maximum number of missed cuts is set to 1. The fixed modifications are set as N-term M exclusion and C carbammetry. A theoretical spectral library was constructed using deep learning algorithms, and an anti library was added to calculate the false positive rate (FDR) caused by random matching; The FDR for Precursor identification is set to 1%.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1287",
+    "cvLabel": "DOID",
+    "name": "Cardiovascular system disease"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000428",
+    "cvLabel": "PRIDE",
+    "name": "Bottom-up proteomics"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002864",
+    "cvLabel": "MS",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1003005",
+    "cvLabel": "MS",
+    "name": "timsTOF Pro"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Gw4869",
+   "S100a7",
+   "S100a8",
+   "Cardiac hypertrophy",
+   "Mir-362-5p"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "otherOmicsLinks": [
+   "geo:GSE266430",
+   "geo:GSE266431"
+  ],
+  "projectDescription": "Evidence from epidemiological and mechanistic studies suggests that a variety of cardiovascular diseases are associated with tumour development. However, which cell types in the diseased heart are involved in the promotion of tumour progression remains poorly understood. In this study, the role of exosomes from hypertrophic cardiomyocytes in tumour progression was investigated. A model of cardiac hypertrophy was generated in mice using transverse aortic constriction (TAC). Breast cancer cells were then implanted in model animals. Exosomes derived from AC16 cardiomyocytes treated with Ang II to induce hypertrophic growth were subsequently injected into nude mice in which breast cancer cells had previously been implanted. The results showed that exosomes from hypertrophic cardiomyocytes promoted breast cancer progression. Furthermore, transcriptome sequencing and mass spectrometric analysis demonstrated that miR-362-5p, S100A7, and S100A8 were upregulated in exosomes derived from Ang II-treated AC16 cells, which promoted the proliferation, invasion, and migration of breast cancer cells. A retrospective clinical study showed that the expression of miR-362-5p, S100A7, and S100A8 was increased in plasma exosomes obtained from patients with cardiac hypertrophy. Notably, the levels of the three factors were observed to be associated with the extent of inflammation in patients with myocardial hypertrophy. Hypertrophic cardiomyocytes promote breast cancer progression through exosomes, and this effect is mediated by S100A7, S100A8, and miRNA-362-5p contained in the exosomes released from these cells.",
+  "projectTags": [],
+  "publicationDate": "2026-03-24",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000652",
+    "cvLabel": "PRIDE",
+    "name": "Relative quantification"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1038/s42003-026-10104-3",
+    "pubmedID": 42092157,
+    "referenceLine": "Chen W, Yao Y, Xin B, An P, Dai Y, Gao H, Yang J, Wang X, Shi Y, Zhu Z, Zhang N, Wan Y, He Y, Hu X. Extracellular vesicles from hypertrophic cardiomyocytes promote breast cancer progression. Commun Biol. 2026 9(1):1018"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1287",
+      "cvLabel": "DOID",
+      "name": "cardiovascular system disease"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "The service of proteomics analysis was provided by PTM Biolabs, Inc. The samples were taken out at -80 ℃ and added with 4 times the volume of lysis buffer (1 * PBS, 1% protease inhibitor) for sonication lysis. Centrifuge at 12000 g for 10 minutes at 4 ℃ to remove debris, transfer the supernatant to a new centrifuge tube, and measure protein concentration using BCA assay kit. For digestion, trypsin was added at 1:50 trypsin-to-protein mass ratio for the first digestion overnight and 1:100 trypsin-to-protein mass ratio for a second 4 h-digestion. This project did not undergo HPLC grading. The peptide segments were dissolved in liquid chromatography mobile phase A and separated using the NanoElute ultra-high performance liquid chromatography system. Mobile phase A is an aqueous solution containing 0.1% formic acid and 2% acetonitrile; Mobile phase B is an acetonitrile water solution containing 0.1% formic acid. Liquid phase gradient setting: 0-14 min, 6% -24% B; 14-16 min，24%-35%B； 16-18 min，35%-80%B； 18-20 min, 80% B, maintain flow rate at 500 nl/min. The peptide segments were separated by an ultra-high performance liquid chromatography system and injected into a Capillary ion source for ionization before being subjected to timsTOF Pro mass spectrometry for data collection. The ion source voltage was set to 1.75 kV, and TOF was used for detection and analysis of peptide parent ions and their secondary fragments. The data collection mode uses the data independent parallel accumulation serial fragmentation (dia PASEF) mode, with the primary mass spectrometry scanning range set to 300-1500m/z. After one primary mass spectrometry acquisition, 20 PASEF mode acquisitions are performed. The secondary mass spectrometry scanning is in the range of 400-850, with every 7 m/z window.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1003253",
+    "cvLabel": "MS",
+    "name": "DIA-NN"
+   }
+  ],
+  "submissionDate": "2025-03-24",
+  "submissionType": "PARTIAL",
+  "title": "Hypertrophic cardiomyocytes promote breast cancer progression through exosomal miRNA and proteins",
+  "totalFileDownloads": 1
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:08:06Z",
+ "source": "pride_v3"
+}

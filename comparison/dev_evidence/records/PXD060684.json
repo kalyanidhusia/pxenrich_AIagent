@@ -1,0 +1,123 @@
+{
+ "accession": "PXD060684",
+ "record": {
+  "accession": "PXD060684",
+  "additionalAttributes": [],
+  "botCount": 0,
+  "countries": [
+   "Canada"
+  ],
+  "dataProcessingProtocol": "Database searches were conducted using the PeaksX+ software, version 10.6 (Bioinformatics Solutions Inc)81. Error tolerances for precursor mass and fragment ions were set to 10.0 ppm and 0.01 Da, respectively. An unspecific digest mode was used. Variable modifications included Oxidation (M) and Deamidation (NQ) with a maximum of 3 variable PTM per peptide. Peaks searches were then loaded into MAPDP82, which was used to apply the following filters: selecting peptides of 8 to 11 amino acids in length, with rank eluted ligand threshold ≤2% based on NetMHCpan-4.1 b predictions, using a 5% false discovery rate (FDR). FDR was calculated using the decoy hits imported from Peaks, which employ the decoy-fusion strategy.",
+  "diseases": [],
+  "doi": "10.6019/PXD060684",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000428",
+    "cvLabel": "PRIDE",
+    "name": "Bottom-up proteomics"
+   }
+  ],
+  "hubCount": 59,
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00425",
+    "cvLabel": "MOD",
+    "name": "monohydroxylated residue"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00400",
+    "cvLabel": "MOD",
+    "name": "deamidated residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1000448",
+    "cvLabel": "MS",
+    "name": "LTQ FT"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Abemaciclib",
+   "Tumor antigens",
+   "Mass spectrometry",
+   "Cancer immunotherapy",
+   "Immunopeptidomics"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organicCount": 0,
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "projectDescription": "The cyclin-dependent kinase 4/6 inhibitor (CDK4/6i) Abemaciclib has demonstrated transformative potential in the treatment of hormone receptor-positive (HR+) breast cancer. Beyond its established role in cell cycle arrest, we reveal its capacity to enhance tumor immunogenicity by remodeling the immunopeptidome. Using a proteogenomic approach, we analyzed the antigenic repertoire of HR+ and triple-negative breast cancer (TNBC) models following Abemaciclib treatment. Our findings highlight a substantial increase in MHC-I presentation and antigen diversity, particularly in HR+ cells. This effect is mediated through Rb-dependent transcriptional and epigenetic reprogramming involving bromodomain and extraterminal (BET) proteins. Furthermore, we identified novel abemaciclib-induced neoantigens derived from allegedly non-coding genomic regions with therapeutic potential for CDK4/6i-combinational immunotherapies. Our data provide a molecular rationale for the superior efficacy of Abemaciclib in HR+ breast cancers. They also suggest that treatment with Abemaciclib could synergize with immunotherapies targeting CDK4/6i-induced tumor antigens.",
+  "projectTags": [],
+  "publicationDate": "2026-02-25",
+  "quantificationMethods": [],
+  "references": [
+   {
+    "doi": "10.1016/j.celrep.2025.116676",
+    "pubmedID": 41391145,
+    "referenceLine": "Minati R, Cahuzac M, Perrault J, Lullier V, Apavaloaei A, Bonneil E, Courcelles M, Lanoix J, Kina E, Perreault C, Thibault P. CDK4/6 inhibition reprograms the breast cancer immunopeptidome via Rb-dependent chromatin and transcriptomic remodeling. Cell Rep. 2025 44(12):116676"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Samples were dried and solubilized in 5% ACN-4% formic acid (FA). The samples were loaded on a Pepmap Neo C18 pre-column (Thermo Fisher Scientific). Peptides were separated on a 25 cm Aurora Column (IonOpticks (75-μm i.d. by 250 mm) with a 106-min gradient from 10 to 30% ACN-0.2% FA and a 300-nL/min flow rate on a Neo Vanquish UHPLC connected to a Orbitrap Ascend Tribrid Mass Spectrometer (Thermo Fisher Scientific). Each full MS spectrum was acquired at a resolution of 120,000, a 50 ms injection time, followed by tandem-MS (MS-MS) spectra acquisition on the most abundant multiply charged precursor ions for 3s. Tandem-MS experiments were performed using higher energy collision dissociation (HCD) at a collision energy of 27% with an AGC of 50%, a resolution of 45000, and an injection time of 91ms.",
+  "softwares": [],
+  "submissionDate": "2025-02-11",
+  "submissionType": "COMPLETE",
+  "title": "Abemaciclib differentially reshapes the immunopeptidome of breast cancer subtypes",
+  "totalFileDownloads": 59
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:59Z",
+ "source": "pride_v3"
+}

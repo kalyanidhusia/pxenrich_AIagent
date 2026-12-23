@@ -1,0 +1,201 @@
+{
+ "accession": "PXD061628",
+ "record": {
+  "datasetFiles": [
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011300000/IPX0011300001/2_MWY-22-2280-b_DIA_human_665a_Slot2-42_1_779.d.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011300000/IPX0011300001/2_MWY-22-2280-b_DIA_human_666a_Slot2-43_1_780.d.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011300000/IPX0011300001/2_MWY-22-2280-b_DIA_human_667a_Slot2-44_1_781.d.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011300000/IPX0011300001/2_MWY-22-2280-b_DIA_human_668a_Slot2-45_1_782.d.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011300000/IPX0011300001/2_MWY-22-2280-b_DIA_human_669a_Slot2-46_1_783.d.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011300000/IPX0011300001/2_MWY-22-2280-b_DIA_human_670a_Slot2-47_1_784.d.zip"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0011300000/IPX0011300001/Expressed_annotation.xlsx"
+   }
+  ],
+  "datasetHistory": [
+   {
+    "PXPartner": "iProX",
+    "announcementXML": null,
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD061628",
+    "dataset_id": 61628,
+    "identifierDate": "2025-03-09T20:20:19Z",
+    "instrument": null,
+    "isLatestRevision": "N",
+    "keywordList": null,
+    "primarySubmitter": null,
+    "publication": null,
+    "reanalysisNumber": null,
+    "revisionDate": null,
+    "revisionNumber": 0,
+    "species": null,
+    "status": "ID requested",
+    "submissionDate": null,
+    "title": null
+   },
+   {
+    "PXPartner": null,
+    "announcementXML": "Submission_2025-03-12_01:41:08.869.xml",
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD061628",
+    "dataset_id": 61628,
+    "identifierDate": null,
+    "instrument": "timsTOF Pro",
+    "isLatestRevision": "Y",
+    "isReturnedVersion": "Y",
+    "keywordList": "submitter keyword: CENPU, breast cancer; ",
+    "primarySubmitter": "Shujuan Sun",
+    "publication": "Dataset with its publication pending",
+    "reanalysisNumber": 0,
+    "revisionDate": null,
+    "revisionNumber": 1,
+    "species": "Homo sapiens",
+    "status": "announced",
+    "submissionDate": "2025-03-12T01:41:09Z",
+    "title": "CENPU promotes tumorigenesis and stem cell properties in triple-negative breast cancer by suppressing lysosomal furin degradation"
+   }
+  ],
+  "datasetOrigins": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002868",
+      "name": "Original data"
+     }
+    ]
+   }
+  ],
+  "datasetSummary": {
+   "announceDate": "2025-03-08",
+   "hostingRepository": "iProX",
+   "terms": [
+    {
+     "accession": "MS:1002854",
+     "name": "Peer-reviewed dataset"
+    },
+    {
+     "accession": "MS:1002857",
+     "name": "Unsupported dataset by repository"
+    }
+   ]
+  },
+  "description": "Centromere protein U (CENPU), which is a critical component of the centromere complex, is involved in the cell filament. However, limited research has been conducted on the relationship between CENPU expression and tumors. Immunohistochemical assessment of clinical samples and analysis of TCGA data revealed a positive correlation between CENPU expression and the degree of invasiveness in breast cancer cells. CENPU promoted stem-cell-like behavior and tumorigenicity and induced malignancy in breast cancer cells. Mechanistically, CENPU promoted furin activity by inhibiting its lysosomal degradation. Furin, which is a precursor-processing enzyme of nerve growth factor (NGF), promoted the conversion of proNGF to NGF which could promote breast cancer stem cells in triple-negative breast cancers. . A tumorigenesis assay conducted in a mouse model showed that CENPU promoted tumorigenesis, and treatment with a furin inhibitor suppressed this effect. Our findings revealed that CENPU plays a critical role in furin-mediated signaling responsible for tumorigenesis. Therefore, CENPU may be a novel molecular target in triple-negative breast cancer.",
+  "fullDatasetLinks": [
+   {
+    "accession": "MS:1002837",
+    "name": "iProX dataset URI",
+    "value": "http://www.iprox.org/page/project.html?id=IPX0011300000"
+   }
+  ],
+  "identifiers": [
+   {
+    "accession": "MS:1001919",
+    "name": "ProteomeXchange accession number",
+    "value": "PXD061628"
+   },
+   {
+    "accession": "MS:1002836",
+    "name": "iProX dataset identifier",
+    "value": "IPX0011300000"
+   }
+  ],
+  "instruments": [
+   {
+    "accession": "MS:1003005",
+    "name": "timsTOF Pro"
+   }
+  ],
+  "keywords": [
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "CENPU, breast cancer"
+   }
+  ],
+  "modifications": [
+   {
+    "accession": "MS:1002864",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "publications": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002858",
+      "name": "Dataset with its publication pending"
+     }
+    ]
+   }
+  ],
+  "sdrf_metadata": {
+   "external_sdrf_data_url": null,
+   "external_sdrf_ui_url": null,
+   "sdrf_best_source": null,
+   "sdrf_data": null,
+   "sdrf_source": {
+    "agentic": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "curated": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "repository": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    }
+   }
+  },
+  "species": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1001469",
+      "name": "taxonomy: scientific name",
+      "value": "Homo sapiens"
+     },
+     {
+      "accession": "MS:1001467",
+      "name": "taxonomy: NCBI TaxID",
+      "value": "9606"
+     }
+    ]
+   }
+  ],
+  "title": "CENPU promotes tumorigenesis and stem cell properties in triple-negative breast cancer by suppressing lysosomal furin degradation"
+ },
+ "repository": "iProX",
+ "retrieved_utc": "2026-12-23T03:08:02Z",
+ "source": "proxi_v0.1"
+}

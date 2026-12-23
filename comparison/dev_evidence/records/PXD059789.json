@@ -1,0 +1,164 @@
+{
+ "accession": "PXD059789",
+ "record": {
+  "accession": "PXD059789",
+  "additionalAttributes": [],
+  "botCount": 3,
+  "countries": [
+   "Italy"
+  ],
+  "dataProcessingProtocol": "Raw data were analyzed by using Spectronaut (version 13.0, Biognosys AG, Switzerland) and Perseus (version 2.0.6.0) software.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000450",
+    "cvLabel": "PRIDE",
+    "name": "Data-independent acquisition"
+   }
+  ],
+  "hubCount": 65,
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00397",
+    "cvLabel": "MOD",
+    "name": "iodoacetamide derivatized residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1003028",
+    "cvLabel": "MS",
+    "name": "Orbitrap Exploris 480"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Dia",
+   "Mitochondrial metabolism",
+   "Orbitrap",
+   "Fasp",
+   "Extracellular vescicles"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organicCount": 1,
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "CL:0000066",
+    "cvLabel": "CL",
+    "name": "Epithelial cell"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "projectDescription": "In this study, we employed proteomic analysis to gain deeper insights into the role of EVs in breast adiponcosis, providing novel evidence on the role of adipocyte-derived EVs in sustaining mitochondrial metabolism in breast cancer cells.",
+  "projectTags": [],
+  "publicationDate": "2025-10-27",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "EFO:0030054",
+    "cvLabel": "PRIDE",
+    "name": "label-free quantification"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.3892/ijo.2025.5806",
+    "pubmedID": 41070614,
+    "referenceLine": "Gelsomino L, Del Console P, Murfuni MS, Gaspari M, Giordano F, Naimo GD, Fiorillo M, Arpino G, Giuliano M, Panza S, Bonofiglio D, Andò S, Barone I, Giordano C, Catalano S. Adipocyte‑derived extracellular vesicles sustain mitochondrial metabolism in breast cancer cells: New insights into the cross‑talk between cancer cells and the tumor microenvironment. Int J Oncol. 2025 67(6):100"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture"
+     },
+     {
+      "accession": "CL:0000066",
+      "cvLabel": "CL",
+      "name": "epithelial cell"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Extracellular vesicles (EVs) from the conditioned media derived from 3T3-L1A cells were isolated. Estrogen receptor alpha (ERα)-positive MCF-7 breast cancer cells were treated for 48 h with 2 μg/ml EVs and then cells were subjected to analysis by label-free liquid chromatography-tandem mass spectrometry analysis (LC-MS/MS), by using Filtered Aided Sample Preparation (FASP) protocol and Data Independent Acquisition (DIA).",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001327",
+    "cvLabel": "MS",
+    "name": "Spectronaut"
+   }
+  ],
+  "submissionDate": "2025-01-14",
+  "submissionType": "PARTIAL",
+  "title": "3T3-L1A-derived Extracellular Vesicles Impact the Proteomic Profile of Breast Cancer Cells",
+  "totalFileDownloads": 69
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:52Z",
+ "source": "pride_v3"
+}

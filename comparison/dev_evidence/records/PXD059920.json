@@ -1,0 +1,158 @@
+{
+ "accession": "PXD059920",
+ "record": {
+  "accession": "PXD059920",
+  "additionalAttributes": [],
+  "botCount": 28,
+  "countries": [
+   "Sweden"
+  ],
+  "dataProcessingProtocol": "DIA raw data files were converted to mzML using msconvert of ProteoWizard with demultiplexing of staggered windows. DIA-NN version 1.8.1 was used in library-free mode for quantification of peptides with max one missed cleavage. For phosphoproteome data 2 variable Phospho(STY) modifications were allowed. The search was performed using two UniProt databases with canonical sequences in one and additional isoforms and variants in the other, downloaded June 2023, and common contaminants from https://doi.org/10.1021/acs.jproteome.2c00145.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000450",
+    "cvLabel": "PRIDE",
+    "name": "Data-independent acquisition"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000428",
+    "cvLabel": "PRIDE",
+    "name": "Bottom-up proteomics"
+   }
+  ],
+  "hubCount": 374,
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00397",
+    "cvLabel": "MOD",
+    "name": "iodoacetamide derivatized residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002877",
+    "cvLabel": "MS",
+    "name": "Q Exactive HF-X"
+   }
+  ],
+  "keywords": [
+   "Tissue",
+   "Multiomics",
+   "Breast cancer"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organicCount": 0,
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000149",
+    "cvLabel": "BTO",
+    "name": "Breast"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "otherOmicsLinks": [
+   "doi:10.17632/yzxtxn4nmd.1"
+  ],
+  "projectDescription": "Breast cancer tissue pieces from the SCAN-B project were subjected to multiomics analysis. The flow-throughs from RNA seq were here analyzed using protoemics and phosphoproteomics",
+  "projectTags": [],
+  "publicationDate": "2026-01-15",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000323",
+    "cvLabel": "PRIDE",
+    "name": "TIC"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1186/S13058-025-02173-9",
+    "pubmedID": 0
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000149",
+      "cvLabel": "BTO",
+      "name": "breast"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Approximately 100 µg protein per sample flow-throughs from AllPrep (Qiagen) were transfered to 96-well plates and prepared for proteomics and phosphoproteomics on a KingFisher Flex robot after reduction and alkylation for one hour using TCAP-HCl and 2-CAA. Protein Aggregation Capture with MagReSyn Hydroxyl beads and digestion using LysC (1:500) and Trypsin (1:1000) overnight. TFA was added to a final concentration of 1% and peptides were dried and stored at -80 degrees C until desalting using SepPak 40 mg tC18 96-well plates (proteomics) or Oasis Prime HLB 10 mg 96-well plates (phosphoprotoemics). Approximately 600 ng peptides (based n NanoDrop) were loaded on EvoTips for protoemics. For phosphoproteomics MagReSyn Zr-IMAC HP beads were used for enrichment in the KingFisher robot and the entire eluate was loaded on Evotips before LC-MS. An Evosep One with a 15 cm in-house packed fused silica capillary with emitter tip and frit (75 µM ID, ReproSil-Pur 1.9 µm C18 material) was used for peptide sepration with 20 SPD Whisper for full proteome and 40 SPD Whisper for phosphoproteome analysis.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1003253",
+    "cvLabel": "MS",
+    "name": "DIA-NN"
+   }
+  ],
+  "submissionDate": "2025-01-17",
+  "submissionType": "PARTIAL",
+  "title": "Breast cancer proteomics and phosphoproteomics",
+  "totalFileDownloads": 402
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:54Z",
+ "source": "pride_v3"
+}

@@ -1,0 +1,156 @@
+{
+ "accession": "PXD060651",
+ "record": {
+  "accession": "PXD060651",
+  "additionalAttributes": [],
+  "countries": [
+   "United States"
+  ],
+  "dataProcessingProtocol": "Data was analyzed using Scaffold 5 with the following parameters: for more stringent analysis, protein threshold was set to 99%, minimum peptides 2, and peptide threshold 80%. To reveal more hits, less stringent analysis was done with 80% protein threshold and peptide minimum set to 1. Quantitative Value (Normalized Total Spectra) was used to determine fold change >2 in protein abundance at the rDNA with RPA194. Normalized total spectra were used to calculate fold change between MC10AT and MCF10CA1alc.1 or MCF7 and MCF75625.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   }
+  ],
+  "doi": "10.6019/PXD060651",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000428",
+    "cvLabel": "PRIDE",
+    "name": "Bottom-up proteomics"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002864",
+    "cvLabel": "MS",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001911",
+    "cvLabel": "MS",
+    "name": "Q Exactive"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Rpa194",
+   "Chip",
+   "Metastasis"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "CL:0000066",
+    "cvLabel": "CL",
+    "name": "Epithelial cell"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "otherOmicsLinks": [
+   "pride.project:PXD060687",
+   "px:PXD060687"
+  ],
+  "projectDescription": "The nucleolus, the site of ribosome biogenesis, serves as a central hub for sensing and responding to cellular stress and plays a crucial role in this process; furthermore, emerging evidence highlights the potential role of ribosome biogenesis in driving metastasis. A combined approach of chromatin immunoprecipitation (ChIP) with mass spectrometry identified unique binding partners of RPA194 (the major subunit of RNA polI) in metastatic versus non-metastatic breast cancer cells.",
+  "projectTags": [],
+  "publicationDate": "2025-07-27",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000436",
+    "cvLabel": "PRIDE",
+    "name": "Spectrum counting"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1038/s41419-025-07963-9",
+    "pubmedID": 40846689,
+    "referenceLine": "Metge BJ, Elbahoty MH, Elhamamsy AR, Popple AE, Papineni B, Samant RS, Shevde LA. Nucleolar proteomics identifies S100A16 as a key nucleolar protein driving breast cancer metastasis. Cell Death Dis. 2025 16(1):638"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture"
+     },
+     {
+      "accession": "CL:0000066",
+      "cvLabel": "CL",
+      "name": "epithelial cell"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Isogenic pairs of breast cancer cell lines MCF10AT, MCF10CA1acl.1, MCF7 and MCF-75624 were processed for ChIP. Briefly, at time of collection, cells were crosslinked using 1% formaldehyde for 10 minutes. Crosslinked cells were washed twice and processed for nuclei isolation and chromatin digestion with micrococcal nuclease followed by sonication. 100µl of protein G beads were washed in 1ml of 1X PBS+ 5mg/ml BSA for a total of 4 washes. 3µg of anti-RPA194 (Santa Cruz) or 3µg of isotype was added to beads. The mixture was mixed by rotating the tube overnight at 4°C. Antibody coupled beads were washed 4 times in 1X PBS containing 5mg/ml BSA, and incubated with 10μg of crosslinked chromatin overnight at 4°C. Following incubation with chromatin, beads were washed and processed for analysis via LCMS upon processing the beads as follows: Samples were eluted in 1X final LDS sample buffer at 96° C for 10min. The eluate was collected on a magnetic stand, reduced, and denatured further at 70°C for 10min. The sample was resolved using 10% Bis-tris gel and stained overnight with Colloidal Coomassie. Each sample lane was digested with trypsin overnight in 6 fractions prior to LCMS analysis.",
+  "softwares": [],
+  "submissionDate": "2025-02-10",
+  "submissionType": "COMPLETE",
+  "title": "Identification of proteins bound with RPA194 at rRNA loci in primary versus metastatic breast cancer cells",
+  "totalFileDownloads": 403
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:57Z",
+ "source": "pride_v3"
+}

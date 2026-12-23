@@ -1,0 +1,182 @@
+{
+ "accession": "PXD066045",
+ "record": {
+  "accession": "PXD066045",
+  "additionalAttributes": [],
+  "countries": [
+   "Germany"
+  ],
+  "dataProcessingProtocol": "The raw data were collected with an Orbitrap Fusion Lumos mass spectrometer running in DDA modus. Data were searched with the MaxQuant software against human entries of uniprot database and proteins were stated identified by an FDR< 0.01 on protein and peptide level. Bioinformatiques were done using Perseus software and intensities were given as logarithm to the basis of 2. If necessary missing intensity values were imputed (downshift 1.8, width 0.3).",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000428",
+    "cvLabel": "PRIDE",
+    "name": "Bottom-up proteomics"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000627",
+    "cvLabel": "PRIDE",
+    "name": "Data-dependent acquisition"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00425",
+    "cvLabel": "MOD",
+    "name": "monohydroxylated residue"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00394",
+    "cvLabel": "MOD",
+    "name": "acetylated residue"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00417",
+    "cvLabel": "MOD",
+    "name": "S-carboxamidoethyl-L-cysteine"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00400",
+    "cvLabel": "MOD",
+    "name": "deamidated residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002732",
+    "cvLabel": "MS",
+    "name": "Orbitrap Fusion Lumos"
+   }
+  ],
+  "keywords": [
+   "Exoc7",
+   "Breast cancer",
+   "Rna modification",
+   "Vesicle trafficking",
+   "Exocyst",
+   "N6-methyladenosine",
+   "Mettl3"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "CL:0000066",
+    "cvLabel": "CL",
+    "name": "Epithelial cell"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "otherOmicsLinks": [
+   "pride.project:PXD062959",
+   "px:PXD062959"
+  ],
+  "projectDescription": "RNA modification pathways are often mis-regulated in various typers of cancer, with N6-methyladenosine (m6A) playing a pivotal role in cancer progression and metastasis. Methyltransferase-like 3 (METTL3), a core component of the m6A methyltransferase complex, functions not only as an m6A writer but also promotes tumorigenesis through m6A-independent mechanisms. Here, we show that METTL3 is mislocalized to the cytoplasm in breast cancer tumors from patients, contributing to the oncogenic phenotype. Cytoplasmic METTL3 interacts with EXOC7, a key exocytosis regulator. Additionally, METTL3 regulates m6A-dependent alternative splicing (AS) of EXOC7, promoting the expression of a more aggressive isoform. Silencing METTL3 impairs vesicle trafficking and alters the breast cancer secretome. These effects  arenot dependent on its enzymatic activity but instead associated with METTL3-mediated stabilization of EXOC7. Furthermore, knockdown of METTL3 , but not inhibition of its catalytic function, impairs invadopodia formation, collagen matrix invasion, and the generation of focal adhesions , all of which are critical for extracellular matrix degradation and cell invasion. Our findings uncover non-catalytic roles of METTL3 in regulating exocytosis and the cancer secretome, with broader implications for other cancer types.",
+  "projectTags": [
+   "Biology/disease-driven human proteome project (b/d-hpp)",
+   "Human proteome project"
+  ],
+  "publicationDate": "2026-05-04",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000652",
+    "cvLabel": "PRIDE",
+    "name": "Relative quantification"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1126/sciadv.adz2434",
+    "pubmedID": 42361186,
+    "referenceLine": "Esteva-Socias M, Bhattarai DP, Achour C, Baidya P, Kumari K, Fontanari G, Seier K, Pace H, Malla S, Zhu S, Lundin E, Vågbø CB, Bally M, Swaminathan V, Mateus A, Rodriguez-Barrueco R, Pich A, Aguilo F. METTL3 regulates exocytosis independently of m&lt;sup&gt;6&lt;/sup&gt;A. Sci Adv. 2026 12(26):eadz2434"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "CL:0000066",
+      "cvLabel": "CL",
+      "name": "epithelial cell"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "RNA modification pathways are often mis-regulated in various typers of cancer, with N6-methyladenosine (m6A) playing a pivotal role in cancer progression and metastasis. Methyltransferase-like 3 (METTL3), a core component of the m6A methyltransferase complex, functions not only as an m6A writer but also promotes tumorigenesis through m6A-independent mechanisms. Here, we show that METTL3 is mislocalized to the cytoplasm in breast cancer tumors from patients, contributing to the oncogenic phenotype. Cytoplasmic METTL3 interacts with EXOC7, a key exocytosis regulator. Additionally, METTL3 regulates m6A-dependent alternative splicing (AS) of EXOC7, promoting the expression of a more aggressive isoform. Silencing METTL3 impairs vesicle trafficking and alters the breast cancer secretome. These effects  arenot dependent on its enzymatic activity but instead associated with METTL3-mediated stabilization of EXOC7. Furthermore, knockdown of METTL3 , but not inhibition of its catalytic function, impairs invadopodia formation, collagen matrix invasion, and the generation of focal adhesions , all of which are critical for extracellular matrix degradation and cell invasion. Our findings uncover non-catalytic roles of METTL3 in regulating exocytosis and the cancer secretome, with broader implications for other cancer types",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001583",
+    "cvLabel": "MS",
+    "name": "MaxQuant"
+   }
+  ],
+  "submissionDate": "2025-07-11",
+  "submissionType": "PARTIAL",
+  "title": "Methyltransferase-like 3 (METTL3) regulates exocytosis",
+  "totalFileDownloads": 0
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:08:17Z",
+ "source": "pride_v3"
+}

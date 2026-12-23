@@ -1,0 +1,218 @@
+{
+ "accession": "PXD048700",
+ "record": {
+  "datasetFiles": [],
+  "datasetHistory": [
+   {
+    "PXPartner": "MassIVE",
+    "announcementXML": null,
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD048700",
+    "dataset_id": 48700,
+    "identifierDate": "2024-01-18T14:08:04Z",
+    "instrument": null,
+    "isLatestRevision": "N",
+    "keywordList": null,
+    "primarySubmitter": null,
+    "publication": null,
+    "reanalysisNumber": null,
+    "revisionDate": null,
+    "revisionNumber": 0,
+    "species": null,
+    "status": "ID requested",
+    "submissionDate": null,
+    "title": null
+   },
+   {
+    "PXPartner": null,
+    "announcementXML": "Submission_2024-12-23_11:18:53.200.xml",
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD048700",
+    "dataset_id": 48700,
+    "identifierDate": null,
+    "instrument": "Orbitrap Fusion Lumos",
+    "isLatestRevision": "Y",
+    "isReturnedVersion": "Y",
+    "keywordList": "submitter keyword: ER+, breast cancer, mitochondrial respiration, glycolysis, oxidative phosphorylation, fulvestrant, endocrine therapy; ",
+    "primarySubmitter": "Mark Adamo",
+    "publication": "no publication",
+    "reanalysisNumber": 0,
+    "revisionDate": null,
+    "revisionNumber": 1,
+    "species": "Homo sapiens",
+    "status": "announced",
+    "submissionDate": "2024-12-23T11:18:53Z",
+    "title": "Mitochondrial respiration is a targetable vulnerability of endocrine persistence in ER+ breast cancer"
+   }
+  ],
+  "datasetOrigins": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002868",
+      "name": "Original data"
+     }
+    ]
+   }
+  ],
+  "datasetSummary": {
+   "announceDate": "2024-12-23",
+   "hostingRepository": "MassIVE",
+   "terms": [
+    {
+     "accession": "MS:1002855",
+     "name": "Non peer-reviewed dataset"
+    },
+    {
+     "accession": "MS:1002856",
+     "name": "Supported dataset by repository"
+    }
+   ]
+  },
+  "description": "Despite adjuvant treatment with endocrine therapies, estrogen receptor-positive (ER+) breast cancers recur in a significant proportion of patients. Recurrences are attributable to clinically undetectable endocrine-tolerant persister cancer cells that retain tumor-forming potential. We observed that persistence occurred stochastically without genetic predisposition. Genome-wide screening in persisters revealed a survival mechanism involving metabolic reprogramming with reliance upon mitochondrial respiration. Proteomic profiling showed reduced levels of glycolytic proteins in persisters. Metabolic tracing of glucose revealed an energy-depleted state in persisters where oxidative phosphorylation was required to generate ATP. Persisters exhibiting residual proliferation in human breast tumors following neoadjuvant endocrine therapy showed increased mitochondrial content. Pharmacological inhibition of oxidative phosphorylation suppressed the tumor-forming potential of persisters and synergized with the anti-estrogen fulvestrant to induce regression of patient-derived xenografts, supporting therapeutic targeting of mitochondrial metabolism to help eradicate residual disease.",
+  "fullDatasetLinks": [
+   {
+    "accession": "MS:1002488",
+    "name": "MassIVE dataset URI",
+    "value": "http://massive.ucsd.edu/ProteoSAFe/dataset.jsp?task=5db808c4e1b44d09a4889c4df913dc83"
+   },
+   {
+    "accession": "MS:1002852",
+    "name": "Dataset FTP location",
+    "value": "ftp://massive.ucsd.edu/v06/MSV000093890/"
+   }
+  ],
+  "identifiers": [
+   {
+    "accession": "MS:1002487",
+    "name": "MassIVE dataset identifier",
+    "value": "MSV000093890"
+   },
+   {
+    "accession": "MS:1001919",
+    "name": "ProteomeXchange accession number",
+    "value": "PXD048700"
+   },
+   {
+    "accession": "MS:1001921",
+    "name": "ProteomeXchange accession number version number",
+    "value": "1"
+   }
+  ],
+  "instruments": [
+   {
+    "accession": "MS:1002732",
+    "name": "Orbitrap Fusion Lumos"
+   }
+  ],
+  "keywords": [
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "ER+"
+   },
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "breast cancer"
+   },
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "mitochondrial respiration"
+   },
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "glycolysis"
+   },
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "oxidative phosphorylation"
+   },
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "fulvestrant"
+   },
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "endocrine therapy"
+   }
+  ],
+  "modifications": [
+   {
+    "accession": "UNIMOD:4",
+    "name": "Carbamidomethyl"
+   },
+   {
+    "accession": "UNIMOD:35",
+    "name": "Oxidation"
+   },
+   {
+    "accession": "UNIMOD:737",
+    "name": "TMT6plex"
+   }
+  ],
+  "publications": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002853",
+      "name": "Dataset with no associated published manuscript"
+     }
+    ]
+   }
+  ],
+  "sdrf_metadata": {
+   "external_sdrf_data_url": null,
+   "external_sdrf_ui_url": null,
+   "sdrf_best_source": null,
+   "sdrf_data": null,
+   "sdrf_source": {
+    "agentic": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "curated": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "repository": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    }
+   }
+  },
+  "species": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1001469",
+      "name": "taxonomy: scientific name",
+      "value": "Homo sapiens"
+     },
+     {
+      "accession": "MS:1001468",
+      "name": "taxonomy: common name",
+      "value": "human"
+     },
+     {
+      "accession": "MS:1001467",
+      "name": "taxonomy: NCBI TaxID",
+      "value": "9606"
+     }
+    ]
+   }
+  ],
+  "title": "Mitochondrial respiration is a targetable vulnerability of endocrine persistence in ER+ breast cancer"
+ },
+ "repository": "MassIVE",
+ "retrieved_utc": "2026-12-23T03:07:27Z",
+ "source": "proxi_v0.1"
+}

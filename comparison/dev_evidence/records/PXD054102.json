@@ -1,0 +1,167 @@
+{
+ "accession": "PXD054102",
+ "record": {
+  "accession": "PXD054102",
+  "additionalAttributes": [],
+  "countries": [
+   "Spain"
+  ],
+  "dataProcessingProtocol": "Raw files were processed with MaxQuant (v 2.2.0.0) using the standard settings against a OPSPG Uniprot Reference mouse proteome (UniProtKB UP000000589, 21,709 sequences downloaded on February 2024) supplemented with contaminants. Carbamidomethylation of cysteines was set as a fixed modification whereas oxidation of methionines, protein N-term acetylation and NQ deamidation as variable modifications. Minimal peptide length was set to 7 amino acids and a maximum of two tryptic missed-cleavages were allowed. Results were filtered at 0.01 FDR (peptide and protein level). The “proteinGroup.txt” file was loaded in Prostar package (v1.34.5) (Wieczorek et al. 2017) for further statistical analysis. Reporter intensities were Log2-transformed and normalized using Loess function from Prostar package. Only proteins with a log2 ratio <-0.3 or >0.3 and p-value<0.05 (Limma) were defined as regulated. The output was uploaded in Perseus (v1.6.7.0) for further analysis.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000428",
+    "cvLabel": "PRIDE",
+    "name": "Bottom-up proteomics"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002864",
+    "cvLabel": "MS",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1003028",
+    "cvLabel": "MS",
+    "name": "Orbitrap Exploris 480"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Basal cell",
+   "Identity infidelity",
+   "Rank",
+   "Mouse",
+   "Mammary gland"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000817",
+    "cvLabel": "BTO",
+    "name": "Mammary gland"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "CL:0000646",
+    "cvLabel": "CL",
+    "name": "Basal cell"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:10090",
+    "cvLabel": "NEWT",
+    "name": "Mus musculus (mouse)"
+   }
+  ],
+  "otherOmicsLinks": [
+   "px:PXD058134",
+   "geo:GSE272902",
+   "geo:GSE272968",
+   "pride.project:PXD058134"
+  ],
+  "projectDescription": "Rank signaling regulates mammary gland development and epithelial cell differentiation. Rank receptor is expressed by mammary basal and luminal populations, but, unlike luminal Rank, the contribution of basal Rank signaling to MG homeostasis remains poorly studied. We have combined timely regulated basal specific Rank expression with lineage tracing models and unveiled that basal Rank signaling controls basal cell identity in postnatal mammary glands. Ectopic basal Rank disrupts basal but also luminal cell identity, resulting in aberrant luminal-like differentiation of basal cells and impaired lactogenesis. Mechanistically, overactivation of basal Rank signaling leads to basal cell lineage infidelity, illustrated by the appearance of premalignant lesions composed by a basal-derived hybrid population with alveolar features which ultimately generates basal and luminal breast adenocarcinomas. Proteomic, transcriptomic and chromatin analyses support that the loss of tumor suppressive epigenetic regulators driven by basal Rank contributes to epithelial cell dedifferentiation and tumorigenesis. The basal Rank signature generated associates to poor prognosis particularly in human adenocarcinomas of the luminal subtype stressing the clinical relevance of our findings. Interestingly, our results reinforce the idea that luminal breast tumors might originate from basal cells that have suffered a luminal-like aberrant dedifferentiation triggered by Rank signaling.",
+  "projectTags": [],
+  "publicationDate": "2026-02-02",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000314",
+    "cvLabel": "PRIDE",
+    "name": "TMT"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1038/s41467-026-70020-2",
+    "pubmedID": 41760656,
+    "referenceLine": "Redondo-Pedraza J, Santamaría PG, Sanchez-Juan A, Jimenez M, Rocha AS, Soria-Alcaide G, Terrón-Bautista J, Álvarez R, López V, Graña-Castro O, Caleiras E, Ximénez-Embún P, Bergholtz H, Dalal H, Gray GK, Isasa M, Sørlie T, Khaled WT, Cortés-Ledesma F, Mueller CG, González-Suárez E. Rank signaling drives basal cell-lineage infidelity leading to mammary tumorigenesis. Nat Commun. 2026 17(1):4163"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "CL:0000646",
+      "cvLabel": "CL",
+      "name": "basal cell"
+     },
+     {
+      "accession": "BTO:0000817",
+      "cvLabel": "BTO",
+      "name": "mammary gland"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:10090",
+      "cvLabel": "NEWT",
+      "name": "Mus musculus (Mouse)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Sample preparation for proteomic analysis  Cells were lysed in 5% SDS in 100 mM Tris-HCl at 95ºC for 10 min. Protein concentration was determined using the BCA Protein Assay (ThermoScientifc) following manufacturer’s instructions. Proteins were reduced (15 mM tris(2-carboxyethyl)phosphine, TCEP) and alkylated (30 mM 2-chloroacetamide, CAA) for 30 min in the dark at room temperature. Samples were then digested in an automated Apex King Fisher instrument (ThermoScientific). Briefly, 200 ug of protein samples were incubated with 20 uL of hydroxyl terminated magnetic particles (MagReSyn® Hydroxyl, 20 ug/uL) (protein/beads ratio 1:2) in 70% acetonitrile (ACN) for protein binding during 15 min. After binding, particles were washed 3 times with 95% ACN and twice with 80% ethanol. Afterwards, proteins were digested with a mixture of LysC/Trypsin in 50 mM HEPES (protein:enzyme ratio 1:50, 12 h at 37 °C).  Resulting peptides were speed-vac dried and resuspended in 200 mM HEPES pH 8.5. Subsequently peptides were labeled using TMT® reagent 18-plex following manufacturer’s instructions. Samples were pooled equally based on total peptide amount, which was determined by comparing overall signal intensities on a regular LC-MS/MS run. The final mixture was finally desalted using a Sep-Pak C18 cartridge (Waters).  High pH reverse phase chromatography For total proteome analysis, labeled peptides were fractionated by means of high pH reverse phase chromatography using an Ultimate 3000 HPLC system equipped with a sample collector. Briefly, peptides were dissolved in 100 µL of phase A (10 mM NH4OH) and loaded onto a XBridge BEH130 C18 column (3.5 µm, 250 mm length and 2.1 mm ID) (Waters). Phase B was 10 mM NH4OH in 90% CH3CN. The following gradient (flow rate of 100 µL/min) was used: 0-50 min 25% B, 50-54 min 60% B, 54-61 min 70% B. 45 fractions were collected from minute 15, 60 sec/each. Of them, 30 fractions were individually injected, and the rest were concatenated.  Mass spectrometry LC-MS/MS analysis was performed by coupling an Ultimate 3000 RSLCnano System (Dionex) to an Orbitrap Exploris 480 mass spectrometer (ThermoScientific). Peptides were loaded into a trap column (Acclaim PepMapTM 100, 100 µm x 2 cm, ThermoScientific) for 3 min at a flow rate of 10 µl/min in 0.1% FA. Then peptides were transferred to an analytical column (PepMapTM RSLC C18, 2 µm, 75 µm x 50 cm, ThermoScientific) and separated using a 60 min effective linear gradient (buffer A: 0.1% FA; buffer B: 100% ACN, 0.1% FA) at a flow rate of 250 nL/min. The gradient used was: 0-3 min 2% B, 3-5 min 6% B 5-60 min 25% B, 60-63 min 33% B, 63-65 min 45% B, 65-70 min 98% B, 70-80 min 2% B. The peptides were electrosprayed (1.5 kV) into the mass spectrometer through a heated capillary at 300 °C and a Funnel RF level of 40%. The mass spectrometer was operated in a data-dependent mode, with an automatic switch between MS and MS/MS scans using a top 15 method (minimum AGC target 3E4) and a dynamic exclusion of 30 sec. MS (350-1500 m/z) and MS/MS spectra were acquired with a resolution of 60,000 and 45,000 FWHM (200 m/z), respectively. Peptides were isolated using a 0.7 Th window and fragmented using higher-energy collisional dissociation (HCD) at 36% normalized collision energy. The ion target values were 3E6 for MS (25 ms maximum injection time) and 1E5 for MS/MS (86 ms maximum injection time).",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001583",
+    "cvLabel": "MS",
+    "name": "MaxQuant"
+   }
+  ],
+  "submissionDate": "2024-07-22",
+  "submissionType": "PARTIAL",
+  "title": "Disruption of basal cell identity by Rank signaling drives mammary tumorigenesis",
+  "totalFileDownloads": 159
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:43Z",
+ "source": "pride_v3"
+}

@@ -1,0 +1,145 @@
+{
+ "accession": "PXD067936",
+ "record": {
+  "accession": "PXD067936",
+  "additionalAttributes": [],
+  "countries": [
+   "Germany"
+  ],
+  "dataProcessingProtocol": "Using Spectronaut (version 15.6; Biognosys, Schlieren, Switzerland) proteins were identified by searching the DIA raw data against the proteome-wide human fasta file (79,052 entries, downloaded from Uniprot 15.03.2022). Up to two missed cleavage sites by trypsin were allowed, carbamidomethylation (C) was set as a fixed modification, oxidation (M) and acetylation (N-termin) as variable modifications. Peptides were quantified on the MS2 level by summing up the signal area under the curve of the 3-6 highest abundant fragment ions.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000428",
+    "cvLabel": "PRIDE",
+    "name": "Bottom-up proteomics"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00397",
+    "cvLabel": "MOD",
+    "name": "iodoacetamide derivatized residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1003028",
+    "cvLabel": "MS",
+    "name": "Orbitrap Exploris 480"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Prm",
+   "Glyatl1",
+   "Endocrine therapy resistance",
+   "Dia"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "otherOmicsLinks": [
+   "arrayexpress:E-MTAB-15519"
+  ],
+  "projectDescription": "Luminal A breast cancer is characterized by the expression and activity of estrogen receptor-α (ERα), a biomarker and therapeutic target. While endocrine therapies targeting ER signaling have shown efficacy, long-term success is limited by the development of resistance. Almost 40% of ER-positive breast cancer patients presenting with late-stage disease either fail to respond to endocrine therapies or relapse due to acquired resistance, leading to poor prognosis. Here, we focused on aromatase inhibition, which is administered to patients in menopause, and found strong upregulation of GLYATL1 (glutamine-N-acyltransferase) in two endocrine therapy-resistant in vitro models. Increased expression of GLYATL1 was found also in patients during treatment and its expression was significantly correlated with poor survival in luminal A breast cancer patients after administration of aromatase inhibitors. Interference with GLYATL1 reversed the resistance phenotype in both in vitro models. GLYATL1 expression was associated with overall decreased TCA cycle activity, however, accumulation of succinate, and with altered histone modifications. Unexpectedly, GLYATL1 expression was found to be positively regulated by estrogen-receptor, yet only in estrogen-deprived conditions suggesting that GLYATL1 is a novel factor in endocrine therapy-resistance of luminal breast cancer, impinging on metabolism and epigenetic gene regulation.",
+  "projectTags": [],
+  "publicationDate": "2026-01-30",
+  "quantificationMethods": [],
+  "references": [
+   {
+    "doi": "10.1186/s13148-026-02133-w",
+    "pubmedID": 42050691,
+    "referenceLine": "Müller J, Sofyali E, Schwarzmüller L, Aylon Y, Weizman E, Schlicker L, Kelly K, Borgoni S, Oz S, Stocker C, Burmester S, Wörner A, Karolus S, Michels BE, Heiss D, Will R, de Melo Costa VR, Lutsik P, Weichenhan D, Hofmann I, Nataraj NB, Yarden Y, Magnani L, Plass C, Schulze A, Körner C, Oren M, Wiemann S. GLYATL1 is associated with metabolic and epigenetic changes and with endocrine resistance in luminal breast cancer. Clin Epigenetics. 2026 18(1):76"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Single-pot solid-phase sample preparation (SP3) was performed using 20 µg of protein in a total volume of 60 µL of RIPA buffer, supplemented with 100 mM triethylammonium bicarbonate (TEAB). To facilitate protein reduction and alkylation, chloracetamide (CAA) and tris(2-carboxyethyl)phosphine (TCEP) were added to final concentrations of 40 mM and 10 mM, respectively, and the mixture was incubated at 95°C for 5 minutes. Subsequently, 1 µL of each type of paramagnetic bead (#45152105050250 and #65152105050250; Sigma-Aldrich, St. Louis, MO, USA) was mixed in a 1:1 ratio. Ethanol was added to achieve a final concentration of 50%, and the mixture was incubated for 15 minutes at 650 rpm. To enhance bead-protein binding, the sample was shaken at room temperature for an additional 15 minutes at the same speed. The bound proteins were washed twice with 80% ethanol, followed by a single wash with 100% acetonitrile. After aspirating any residual acetonitrile, the beads were resuspended in 100 mM TEAB containing trypsin at a protease-to-protein ratio of 1:25. Digestion was facilitated by sonication in a water bath for 30 seconds, followed by incubation at 37°C while shaking at 800 rpm for 16 hours. The next day, the supernatant containing the digested peptides was collected and vacuum-dried in a speed-vac at 30°C and 1300 rpm. The resulting peptides were stored at -20°C until further analysis. Peptides were solubilized in mass spectrometry (MS)-grade water supplemented with 0.1% trifluoroacetic acid (TFA) and 2.5% hexafluoroisopropanol (HFIP) prior to analysis. Using the UltiMate 3000 liquid chromatography (LC) system, 1 µg of peptides was separated on a 25 cm column (Cat. 186008795, Waters nanoEase™ BEH C18, 130 Å, 1.7 µm, 75 µm x 250 mm, Waters, Milford, MA, USA). A linear gradient of acetonitrile from 4% to 30% over 100 minutes at a flow rate of 300 nL/min was employed, culminating in a total method duration of 120 minutes for peptide separation.  Mass spectrometric analysis was performed with the Orbitrap Exploris 480 (Thermo Fisher). For DIA measurement, MS1 spectra were acquired at a resolution of 120K and a maximum of 3e6 ions were collected for each spectrum. MS2 spectra were acquired in 47 isolation windows of variable width covering 400 m/z to 1000 m/z. The peptides were fragmented with a collision energy of 28%, the MS2 resolution was 60K and up to 1e6 ions were collected for each spectrum. For PRM, Mass spectrometric analysis was performed using the Orbitrap Exploris 480 (Thermo Fisher Scientific, Waltham, MA, USA), with MS1 scans acquired at a resolution of 120,000 and an automatic gain control (AGC) target set to 3e6 ions. This approach ensured high sensitivity and resolution during the analysis of the peptide samples. The MS2 spectra were collected for pre-selected peptides of GLYATL1 at a resolution of 120,000. The GLYATL1 protein FASTA files were sourced from UniProt (Q969I3) and subjected to in silico digestion with trypsin, permitting one missed cleavage site. The identification of Y and b fragment ions facilitated the selection of filtered peptides corresponding to three pre-measured GLYATL1 peptides. The retention time of the peptide R.ALLLVTEDILK.L was determined using spectra from an MCF7 cell line stably overexpressing GLYATL1. This retention time was subsequently applied across all samples. Peak areas were computed using Skyline software by defining peak boundaries and summing the areas of the three most abundant fragment ions.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001327",
+    "cvLabel": "MS",
+    "name": "Spectronaut"
+   }
+  ],
+  "submissionDate": "2025-09-01",
+  "submissionType": "PARTIAL",
+  "title": "GYLATL1 promotes endocrine therapy resistance in luminal A-like breast cancer and is regulated by estrogen-independent ERα signaling",
+  "totalFileDownloads": 4
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:08:24Z",
+ "source": "pride_v3"
+}

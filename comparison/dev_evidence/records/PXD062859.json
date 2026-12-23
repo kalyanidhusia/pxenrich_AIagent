@@ -1,0 +1,173 @@
+{
+ "accession": "PXD062859",
+ "record": {
+  "accession": "PXD062859",
+  "additionalAttributes": [],
+  "countries": [
+   "Denmark"
+  ],
+  "dataProcessingProtocol": "Purified peptides were analyzed by LC-MS/MS using an UltiMate® 3000 Rapid Separation LC system (RSLC, Dionex Corporation, Sunnyvale, CA) coupled to a Q Exactive HF mass spectrometer (Thermo Fisher Scientific, Waltham, MA).287 Mobile phase A consisted of 0.1% formic acid (FA) in water, and mobile phase B contained 0.1% FA in acetonitrile (ACN). Chromatographic separation was performed using a 75 mm × 250 μm inner diameter, 1.7 mM CSH C18 analytical column (Waters). Peptides were separated using a linear gradient as follows: 7–18% B over 64 minutes, 18–27% B over 8 minutes, and 27–60% B in 1 minute. The column was subsequently washed at 60% B for 3 minutes and re-equilibrated for 6.5 minutes. At 85 minutes, the flow rate was increased back to 300 nL/min until the end of the run at 90 minutes. Mass spectrometry data were acquired over 90 minutes in positive ion mode using data-dependent acquisition. Peptides were automatically selected for fragmentation using a Top8 method (phosphoproteome) or Top12 method (proteome), based on precursors with charge states of 2, 3, or 4 and an m/z range of 300–1750 Th. Dynamic exclusion was set to 15 s. MS1 resolution was 120,000, with an AGC target of 3×106 and a maximum fill time of 20 ms. For MS2, resolution was set to 60,000 with an AGC target of 2×105 and a maximum fill time of 110 ms (Top12), or 30,000 with the same AGC target and a 45 ms fill time (Top8). The isolation window was set to 1.3 Th, and normalized collision energy was 28. Raw data were analyzed using the MaxQuant software suite (https://www.maxquant.org; version 1.6.2.6) with the integrated299 Andromeda search engine. Proteins were identified by searching the HCD-MS/MS peak lists against a target/decoy version of the human UniProt Knowledgebase database, including complete proteome sets and isoforms (version 2019; https://uniprot.org/proteomes/UP000005640_9606), supplemented with commonly observed contaminants such as porcine trypsin and bovine serum proteins. Tandem mass spectra were matched with a mass tolerance of 7 ppm for precursor303 ions and 0.02 Da (or 20 ppm) for fragment ions. Carbamidomethylation of cysteine was set as a fixed modification. Variable modifications included protein N-terminal acetylation, N-pyro-glutamine formation, oxidized methionine, and phosphorylation of serine, threonine, and tyrosine for phosphoproteome analyses. For proteome datasets, variable modifications included N-terminal acetylation, oxidized methionine, and deamidation of asparagine and glutamine. Site localization probabilities were computed by MaxQuant using the PTM scoring algorithm. Data were filtered by posterior error probability to ensure an FDR below 1% at the levels of peptides, proteins, and modification sites. Only peptides with an Andromeda score greater than 40 were included in the final analysis.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000428",
+    "cvLabel": "PRIDE",
+    "name": "Bottom-up proteomics"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00696",
+    "cvLabel": "MOD",
+    "name": "phosphorylated residue"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00394",
+    "cvLabel": "MOD",
+    "name": "acetylated residue"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00397",
+    "cvLabel": "MOD",
+    "name": "iodoacetamide derivatized residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002523",
+    "cvLabel": "MS",
+    "name": "Q Exactive HF"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Growth factor",
+   "Phosphoproteomics"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "CL:0000066",
+    "cvLabel": "CL",
+    "name": "Epithelial cell"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "otherOmicsLinks": [
+   "px:PXD004732"
+  ],
+  "projectDescription": "Phosphorylation, a vital post-translational modification (PTM), plays a central role in cellular signaling and disease mechanisms. Mass spectrometry-based phosphoproteomics is widely used for system-wide characterization of phosphorylation events. However, traditional methods struggle with accurate phosphosite localization, complex search spaces, and detecting sequences outside the reference database. Advances in de novo peptide sequencing offer opportunities to address these limitations, but have yet to be integrated and adapted for phosphoproteomics experiments. Here, we present InstaNovo-P, a phospho-specific version of our transformer-based InstaNovo model, fine-tuned on extensive phosphoproteomics datasets. InstaNovo-P significantly surpasses existing methods in phosphopeptide detection and phosphosite localization accuracy across multiple datasets, including complex experimental scenarios. Our model robustly identifies peptides with single and multiple phosphorylation sites, effectively localizing phosphorylation events on serine, threonine, and tyrosine residues. Experimental validation with FGFR2 signaling data further demonstrated that InstaNovo-P uncovers numerous phosphosites previously missed by traditional database searches, which align with critical biological processes, confirming the model’s capacity to yield valuable biological insights. InstaNovo-P adds value to phosphoproteomics experiments by effectively identifying biologically relevant phosphorylation events without prior information, providing a powerful analytical tool for the dissection of signaling pathways.",
+  "projectTags": [],
+  "publicationDate": "2026-03-17",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000652",
+    "cvLabel": "PRIDE",
+    "name": "Relative quantification"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1038/s41467-026-75138-x",
+    "pubmedID": 42431899,
+    "referenceLine": "Lauridsen J, Canbay V, Catzel R, Ramasamy P, Mabona A, Eloff K, Fullwood P, Ferguson J, Kirketerp-Møller A, Goldschmidt IS, Claeys T, van Puyenbroeck S, Carranza NL, Schoof EM, Martens L, Van Goey J, Francavilla C, Jenkins TP, Kalogeropoulos K. InstaNovo-P: a de novo peptide sequencing model for phosphoproteomics. Nat Commun. 2026 17(1):9277"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture"
+     },
+     {
+      "accession": "CL:0000066",
+      "cvLabel": "CL",
+      "name": "epithelial cell"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "T47D samples for proteomics and phosphoproteomics were prepared as follows: Cells were washed with PBS and lysed in ice-cold 1% Triton lysis buffer supplemented with Pierce protease inhibitor tablets (Life Technologies) and phosphatase inhibitors (5 nM Na3VO4, 5 mM NaF, and 5 mM β -glycerophosphate). Proteins were precipitated overnight at −20 ◦C in a four-fold excess of ice-cold acetone. Acetone-precipitated proteins were then solubilized in a denaturation buffer consisting of 6 M urea and 2 M thiourea in 10 mM HEPES (pH 8). Cysteines were reduced with 1 mM dithiothreitol (DTT) and alkylated with 5.5 mM chloroacetamide (CAA). Proteins were subsequently digested using endoproteinase Lys-C (Wako, Osaka, Japan) followed by sequencing-grade modified trypsin (Sigma), and the digestion reaction was quenched using 1% trifluoroacetic acid (TFA). Peptides were purified using reversed-phase Sep-Pak C18 cartridges (Waters, Milford, MA) and eluted with 50% ACN. A small fraction (1%) of the eluted peptides was reserved for proteome analysis. These peptides were evaporated using a speed vacuum, resuspended in 40 μL of 0.1% TFA, 5% ACN, and loaded onto C18 STAGE-tips. For phosphoproteomic analysis, 6 mL of 12% TFA in ACN was added to the remaining peptides, which were then enriched using TiO2 beads (5 μm, GL Sciences Inc., Tokyo, Japan). The beads were suspended in 20 mg/mL 2,5-dihydroxybenzoic acid (DHB), 80% ACN, and 6% TFA, and the samples were incubated in a 1:2 (w/w) sample-to-bead ratio for 15 min with rotation. After centrifugation for 5 min, the supernatant was collected and subjected to a second incubation with a two-fold dilution of the previous bead suspension. Elution of phosphorylated peptides was done with 20 μL of 5% NH3, followed by 20 μL of 10% NH3 in 25% ACN, which were evaporated to a final volume of 5 μL in a speed vacuum. The concentrated phosphorylated peptides were acidified by adding 20 μL of 0.1% TFA and 5% ACN, and loaded onto C18 STAGE-tips. Peptides were eluted from STAGE-tips in 20 μL of 40% ACN, followed by 10 μL each of 60% ACN and 100% ACN, then reduced to 5 μL by SpeedVac. Finally,280 5 μL of 0.1% FA and 5% ACN was added. A 1 μL aliquot of the sample (for proteome analysis) or a 3 μL aliquot (for phosphoproteome analysis) was transferred to a 5 μL sample loop and loaded onto the column at a flow rate of 300 nL/min with 5% B for 5 and 13 minutes, respectively. After sample loading, the loop was removed from the flow path, and the flow rate was decreased from 300 nL/min to 200 nL/min within 1 minute, with the mobile phase adjusted to 7% B.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001583",
+    "cvLabel": "MS",
+    "name": "MaxQuant"
+   }
+  ],
+  "submissionDate": "2025-04-11",
+  "submissionType": "PARTIAL",
+  "title": "InstaNovo-P T47D cell phosphoproteomics",
+  "totalFileDownloads": 3
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:08:09Z",
+ "source": "pride_v3"
+}

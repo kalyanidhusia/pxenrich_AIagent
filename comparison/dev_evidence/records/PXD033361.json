@@ -1,0 +1,156 @@
+{
+ "accession": "PXD033361",
+ "record": {
+  "accession": "PXD033361",
+  "additionalAttributes": [],
+  "countries": [
+   "New Zealand"
+  ],
+  "dataProcessingProtocol": "For Ion Library generation, a pooled digest was applied to an SCX MicroSpin column according to manufacturer’s instructions and fractionated using 50 mM, 70 mM, 85 mM, 100 mM, 150 mM, 175 mM, 200 mM, 300 mM, 400 mM and 1000 mM NaCl. The collected fractions were desalted on SPE cartridges and vacuum concentrated to 20 µL. LC-MS/MS analysis of these fractions was performed on an Eksigent 425 nanoLC chromatography system connected to a TripleTOF 6600 mass spectrometer.  SWATH analysis was conducted using an acquisition method comprising 75 variable width isolation windows (with 1 Da overlap) covering a precursor mass range of 400–1100 m/z. The accumulation time was 150 ms for the initial TOF-MS scan and 20 ms for each SWATH MS/MS scan, giving a total cycle time of ~1.7 s, using the same LC conditions. The resulting peptide fragment ion peak areas were calculated using Skyline software.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer",
+    "value": ""
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000447",
+    "cvLabel": "PRIDE",
+    "name": "SWATH MS"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00397",
+    "cvLabel": "MOD",
+    "name": "iodoacetamide derivatized residue",
+    "value": ""
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002533",
+    "cvLabel": "MS",
+    "name": "TripleTOF 6600",
+    "value": ""
+   }
+  ],
+  "keywords": [
+   "Celline bioreactor",
+   "Breast cancer",
+   "Exosomes",
+   "Proteomics",
+   "Microvesicles",
+   "Extracellular vesicles"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000356",
+    "cvLabel": "BTO",
+    "name": "Breast cancer cell line",
+    "value": ""
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)",
+    "value": ""
+   }
+  ],
+  "otherOmicsLinks": [
+   "pride.project:PXD031118",
+   "pride.project:PXD043956",
+   "pride.project:PXD044893"
+  ],
+  "projectDescription": "Extracellular vesicle (EV) research has grown rapidly in recent years, largely due to the potential use of EVs as liquid biopsy biomarkers or therapeutics. However, in-depth characterisation and validation of EVs produced using conventional in vitro cultures can be challenging due to the large area of cell monolayers and volumes of culture media required. To overcome this obstacle, multiple bioreactor designs have been tested for EV production with varying success, but the consistency of EVs produced over time has not been reported previously. In this study, we demonstrate that several breast cancer cell lines of different subtypes can be cultured simultaneously in space, resource, and time efficient manner using CELLine AD 1000 systems, allowing the consistent production of vast amounts of EVs for downstream experimentation. We report an improved workflow used for inoculating, maintaining, and monitoring the bioreactors, their EV production, and the characterisation of the EVs produced. Lastly, our proteomic analyses of the EVs produced throughout the lifetime of the bioreactors show that core EV-associated proteins are relatively consistent, with few minor variations over time, and that tracking the production of EVs may be a convenient method for indirectly monitoring the bioreactors’ health. These findings will aid future studies requiring the simultaneous production of large amounts of EVs from several cell lines of different subtypes of a disease and other EV biomanufacturing applications.",
+  "projectTags": [],
+  "publicationDate": "2025-08-03",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000447",
+    "cvLabel": "PRIDE",
+    "name": "SWATH MS"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1002/jex2.70070",
+    "pubmedID": 40718630,
+    "referenceLine": "null Correction to &lt;i&gt;Journal of Extracellular Biology&lt;/i&gt; Articles. J Extracell Biol. 2025 4(7):e70070"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000356",
+      "cvLabel": "BTO",
+      "name": "breast cancer cell line",
+      "value": ""
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)",
+      "value": ""
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer",
+      "value": ""
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Media A: DMEM with 10% fetal bovine serum and 1% Penicillin/Streptomycin. Media B: Advanced DMEM/F-12, 2% CDM-HD, 2% FBS, 1% Glutamax, and 1% PS. Media C: Advanced DMEM/F-12, 2% CDM-HD, 1% Glutamax, and 1% PS. Several breast cancer cell lines across the spectrum of the disease, were seeded at a minimum of 1.5 x 106 cells/mL in 15 mL Media A into the lower cell chamber of a CELLine AD 1000 bioreactor flask and with 500 mL of the same media in the upper media chamber. Cells were gradually adapted to CDM-HD serum replacement and Advanced DMEM/F12 by substituting Media C for Media A. The cell chamber was refreshed every 3-4 days, and the media chamber was refreshed every week. After one week, media was changed to 75% Media A and 25% Media B. The following week it was changed to 50% Media A and 50% Media B, then the following week to 25% Media A and 75% Media B. Finally, in week 4, the cell chamber was carefully washed to remove any residual FBS EVs and filled with 15 mL Media C, while the media chamber was maintained with 500 mL Media B. 15 mL of conditioned media from the cell chamber was harvested for EV isolation and refreshed every 3-4 days, while the media chamber was changed every 7 days. The cell chamber media volume (mL) was noted at each replacement. 10 µL of the complete conditioned media was used for quantitation of suspension cells by combining it with 1:1 Trypan blue and counting on a Countess automated cell counter (Invitrogen).  BT-474 and MDA-MB-231 cells were cultured serum-starved in 2D flasks to compare the EV yields to bioreactor cultures. After 48h, the conditioned media was collected and centrifuged, followed by concentration using a Vivaspin 50, 100 kDa concentrator to reduce the media volume from 450 mL down to 40 mL. EVs from this concentrated conditioned media were ultracentrifuged and purified using size exclusion chromatography. Nanoparticle Tracking Analysis was done with with a NS300 Nanosight and mean and mode particle diameters, concentration, and size distribution were calculated. EV-rich fractions were pooled and used for tracking EV production, TEM, and mass spectrometry. Glutaraldehyde fixed cells on the growth surface were dehydrated and embedded in paraffin wax end on and in flat orientation. 5 µm sections were floated onto histobond slides, air dried and then stained for hemotoxylin and eosin (H&E) after standard de-paraffinisation. Pooled small EVs were concentrated by ultracentrifugation, and protein levels were measured by BCA. Equal protein quantities (4µg/lane) of SEC-purified small EVs and cell lysates were separated by SDS-polyacrylamide gel electrophoresis and transferred to PVDF membranes. To prevent nonspecific binding, membranes were incubated with blocking solution - 5% non-fat milk powder in PBS-T (0.05% vol/vol Tween20 in PBS) for 1 hour. Membranes were immunoblotted with CD9, CD63, CD81, GRP94, GAPDH, EpCAM, ER antibodies, followed by either biotinylated anti-mouse or rabbit secondary IgG antibodies, and finally HRP-conjugated.  Label-Free Proteomic Analysis (SWATH-MS) EVs were concentrated to a volume of 150 µL in a vacuum concentrator. After the addition of 150 µL of denaturation buffer, the samples were sonicated in a sonic bath for 15 min. Disulphide bonds were reduced, cysteines were alkylated followed by the addition of cysteine to quench residual IAM.  For the SWATH analysis, equal amount of protein from each sample was taken then diluted 10-fold with 50 mM ammonium bicarbonate for digestion with trypsin. The samples were incubated at 45°C for 1 hour in a chilled microwave digester. An additional trypsin was then added to each sample, followed by incubation overnight at 37°C. After digestion, samples were acidified and desalted SPE cartridges as per the manufacturer’s instructions. Purified peptides were eluted and then concentrated to a final volume of 25 µL in a vacuum concentrator.",
+  "softwares": [],
+  "submissionDate": "2022-04-21",
+  "submissionType": "PARTIAL",
+  "title": "Investigating the Consistency of Extracellular Vesicle Production from Breast Cancer Subtypes Using CELLine Adherent Bioreactors",
+  "totalFileDownloads": 1046
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:03Z",
+ "source": "pride_v3"
+}

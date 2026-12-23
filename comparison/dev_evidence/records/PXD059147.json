@@ -1,0 +1,146 @@
+{
+ "accession": "PXD059147",
+ "record": {
+  "accession": "PXD059147",
+  "additionalAttributes": [],
+  "botCount": 62,
+  "countries": [
+   "Canada"
+  ],
+  "dataProcessingProtocol": "Protein Identification  Samples’ spectral data were searched against the SwissProt Homo sapiens database (March 2024 UniProt release), using SpectrumMill (Agilent Technologies Canada Ltd., Canada) as the database search engine.  Search parameters included a fragment mass error of 50 ppm, a parent mass error of 20 ppm, trypsin cleavage specificity, and carbamidomethyl as a fixed modification of cysteine.  In addition, four stages of database search in variable modification mode were carried out with different sets of variable modifications. In first stage, carbamylated lysine, oxidized methionine, pyroglutamic acid, deamidated asparagine and phosphorylated serine, threonine, and tyrosine were set as variable modifications.  In the second stage, validated hits from the first stage were searched using the following variable modifications: acetyl lysine, oxidized methionine, pyroglutamic acid, deamidated asparagine, and phosphorylated serine, threonine, and tyrosine. The validated hits from the second stage were searched using semi-trypsin non-specific C-terminus, yielding the third stage validated hits, which were subsequently searched using semi-trypsin non-specific N-terminus (fourth stage), with no other variable modifications specified. After each stage, SpectrumMill validation was performed at peptide and protein levels (1% false discovery rate, FDR). Protein lists of treated and control groups were exported to the Mass Profiler Professional (MPP, version 15.0, Agilent Technologies) software for statistical data analysis. Data analysis was carried out based on the total spectra intensity of the proteins which were considered as entities in MPP. The baseline of the spectra was adjusted to the median across all samples. The entities were then filtered based on their frequency of occurrence across at least all replicates of one treatment. Unpaired T-test was performed, with a p-value of <0.05 considered significant. Benjamini-Hochberg corrected p-values were calculated to overcome the problem of multiple test analysis (false discovery). Proteins that show ≥ 2.0-fold change in expression in PNI cells compared to control (non PNI cells isolated from areas away from the DRG-nerve preparations in the in vitro PNI model) were considered differentially regulated proteins and these proteins were considered for functional enrichment analysis.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000627",
+    "cvLabel": "PRIDE",
+    "name": "Data-dependent acquisition"
+   }
+  ],
+  "hubCount": 10,
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000398",
+    "cvLabel": "PRIDE",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1000677",
+    "cvLabel": "MS",
+    "name": "6520A Quadrupole Time-of-Flight LC/MS"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Cancer recurrence",
+   "Metastasis.",
+   "Perineural invasion",
+   "Prostate cancer",
+   "Cancer neuroscience"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organicCount": 2,
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "CL:0000002",
+    "cvLabel": "CL",
+    "name": "Permanent cell line cell"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "projectDescription": "Invasion of cancer cells into peripheral nerves, known as perineural invasion (PNI), is an established risk factor for cancer recurrence and metastasis. However, there are no approaches available to specifically target PNI-competent cancer cells for diagnostic and therapeutic purposes. The lack of ideal preclinical models simulating natural PNI challenges the true characterization of PNI cells and understanding of the cellular events underlying PNI. In this work, we developed an in vitro model recapitulating the biological events associated with natural PNI. The novel in vitro model included intact nerve preparations in 3D culture format to facilitate natural PNI. Using the novel model, we found that autonomic neurosignaling promotes PNI demonstrating the utility of this model in exploring the fundamental biology of PNI. Using this model, we also demonstrated that PNI cells have survival advantages against cancer chemotherapy further demonstrating the utility of this model in screening potential anti-PNI therapies. We also characterized the molecular profile of PNI-competent breast cancer cells purified from the in vitro model. Follow-up analysis showed that CPLANE1 and hemopexin are potential markers of PNI cells for future theranostics purposes. Overall, this work presents a new in vitro model of PNI, which can be used to study the fundamentals of PNI and screen potential anti-PNI therapies.",
+  "projectTags": [],
+  "publicationDate": "2025-07-13",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000437",
+    "cvLabel": "PRIDE",
+    "name": "Protein Abundance Index - PAI"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1038/s41420-025-02616-4",
+    "pubmedID": 40628700,
+    "referenceLine": "Joseph N, Shrestha S, Sassmannshausen I, Mitzkus S, Chumala P, Sivakumar B, Baiju V, Ahmed S, Rees H, Katselis GS, Krishnan A. Defining the cellular and molecular features of nerve-invaded cancer cells using a newly characterized experimental model. Cell Death Discov. 2025 11(1):314"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "CL:0000002",
+      "cvLabel": "CL",
+      "name": "permanent cell line cell"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Proteins In-Solution Tryptic Digestion Each protein sample was prepared in a 1.5 mL Eppendorf tube. The sample was carefully diluted with 5 µL of 100 mM ammonium bicarbonate (ABC) buffer (Fisher Scientific, USA) and 50 µL trifluroethanol (TFE, Fisher Scientific, USA). The samples were then treated with 1 µL of 1 M dithiothreitol (DTT, MP Biomedicals, USA) while shaking at 300 RPM (Eppendorf Thermomixer, Eppendorf, Canada) at 60 °C for 60 min. Following that, samples were alkylated with 100 µL of 110 mM iodoacetamide (IAA, Fisher Scientific, USA) at 37 °C for 30 min on a shaker, covered with aluminum foil. The samples were dried in a speed-vac (Labconco, USA). Proteins in the samples were treated with 1 mL cold acetone followed by refrigeration at -80 °C for 60 min. The samples were centrifuged at 18000 g for 30 min and acetone was carefully removed. This procedure was repeated once more. Samples devoid of interferences were dried in a speed-vac and a buffer-containing trypsin (Promega Corporation, USA) solution (50 ng/µL trypsin in 1 mM HCl / 100 mM ABC) was added to the samples in a 40:1 protein:trypsin ratio. The samples were incubated in a shaker at 300 RPM overnight at 37 °C. Trypsin buffer at the same ratio was added again in the morning to ensure complete digestion of proteins into peptides. After 2 h of further incubation at 37 °C, digested peptides were dried in speed-vac and stored at -80 °C until further analysis.  Mass Spectrometry Workflow Protein digested samples were reconstituted in 20 µL of MS grade water:ACN:FA (97:3:0.1 v/v) followed by vortexing for 1 to 2 min to achieve peptide solubility.  The resulting solutions were centrifuged at 18000 g for 10 min at 4 ºC.  A 15 µL aliquot of each sample was transferred to a mass spectrometry vial (Agilent Technologies Canada Ltd., Canada) for liquid chromatography-tandem mass spectrometry (LC-MS/MS) analysis. All mass spectral analyses were performed on an advanced Agilent 6550 iFunnel quadrupole time-of-flight (QTOF) mass spectrometer equipped with an Agilent 1260 series liquid chromatography instrument and an Agilent Chip Cube LC-MS interface (Agilent Technologies Canada Ltd., Canada).  Chromatographic peptide separation was accomplished using a high-capacity Agilent HPLC-Chip II: G4240-62030 Polaris-HR-Chip 3C18 consisting of a 360 nL enrichment column and a 75 µm × 150 mm analytical column, which both are packed with Polaris C18-A, 180Å, 3 µm stationary phase. Samples were loaded onto the enrichment column with solvent A (50% 0.1% formic acid in water) and solvent B (50% 0.1% formic acid in acetonitrile) at a flow rate of 2.0 µL/min. Samples loaded to enrichment column were transferred onto analytical column, and peptides were separated with linear gradient solvent system. The linear gradient program was employed for peptide separation with solvent A (0.1% formic acid in water) and solvent B (0.1% formic acid in acetonitrile) on analytical column. The linear gradient is 3–25% solvent B for 105 min, 25-40% solvent B for 15 min, and then 40–90% solvent B for 5 min at a flow rate of 0.3 µL/min. Positive-ion electrospray mass spectral data was acquired using a capillary voltage set at 1900 V, the ion fragmentor set at 360 V, and the drying gas (nitrogen) set at 225 ºC with a flow rate of 12.0 L/min.  Spectral results were collected over a mass range of 250–1700 (mass/charge; m/z) at a scan rate of 8 spectra/s.  MS/MS data was collected over a range of 100–1700 m/z and a set isolation width of 1.3 atomic mass units.  The top 20 most intense precursor ions for each MS scan were selected for tandem MS with active exclusion for 0.25 min.",
+  "softwares": [],
+  "submissionDate": "2024-12-23",
+  "submissionType": "PARTIAL",
+  "title": "Molecular characterization of perineural invasion-competent cancer cells using a novel in vitro model",
+  "totalFileDownloads": 74
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:49Z",
+ "source": "pride_v3"
+}

@@ -1,0 +1,169 @@
+{
+ "accession": "PXD056499",
+ "record": {
+  "accession": "PXD056499",
+  "additionalAttributes": [],
+  "botCount": 413,
+  "countries": [
+   "Taiwan"
+  ],
+  "dataProcessingProtocol": "The resulting MS/MS spectra were searched against the Swiss-Prot human sequence database via the Mascot search engine (Matrix Science, London, UK, version 2.2.04). To quantify the identified proteins, the raw spectrometry data, including the reporter ion quantifier nodes for TMT, were analyzed via Proteome Discoverer software (version 2.2; Thermo Fisher Scientific, San Jose, CA). The mass tolerance values for parent and fragment ions were set to 10 ppm and 0.03 Da, respectively. Tryptic peptides with a maximum of two missing cleavage sites were included for analysis. Certain modifications were accounted for when identifying proteins. These included the oxidation of methionine, protein N-terminal acetylation, and pyroglutamination of N-terminal glutamine as variable modifications. The methylthiolation of cysteine was considered a fixed modification. In addition, the experiment included the addition of TMT to lysine residues and the N-termini of the peptides.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000627",
+    "cvLabel": "PRIDE",
+    "name": "Data-dependent acquisition"
+   }
+  ],
+  "hubCount": 1947,
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:01720",
+    "cvLabel": "MOD",
+    "name": "TMT6plex-126 reporter+balance reagent acylated residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002732",
+    "cvLabel": "MS",
+    "name": "Orbitrap Fusion Lumos"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Golgin-97",
+   "Inflammatory",
+   "Golgi",
+   "Metastasis"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organicCount": 25,
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "CL:0000066",
+    "cvLabel": "CL",
+    "name": "Epithelial cell"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "projectDescription": "The Golgi apparatus serves as a central hub for trafficking, regulating the anterograde transport and modification of proteins and lipids, or recycling extracellular proteins via retrograde transport through endosomes. Several Golgi-localized proteins have been reported to be involved in regulating cancer cell migration and invasion. Our previous study showed that the Golgi tethering factor golgin-97 is downregulated in breast cancer and is correlated with patient prognosis. Here, we demonstrated that the knockout of golgin-97 promotes tumor malignancy in breast cancer in vivo. We identified differentially expressed proteins between golgin-97 knockout cells and their parental breast cells using a quantitative proteomic approach based on 6-plex tandem mass tags (TMT) technology. Bioinformatics analysis further revealed that golgin-97 knockout was significantly related to inflammation-related factors and MAPK signaling pathways. We also integrated proteomic and genomic datasets to explore the biological impacts of golgin-97 in regulating breast cancer progression.",
+  "projectTags": [],
+  "publicationDate": "2025-03-07",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000314",
+    "cvLabel": "PRIDE",
+    "name": "TMT"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1186/s12964-024-02010-0",
+    "pubmedID": 39800687,
+    "referenceLine": "Liu YC, Lin TJ, Chong KY, Chen GY, Kuo CY, Lin YY, Chang CW, Hsiao TF, Wang CL, Shih YC, Yu CJ. Targeting the ERK1/2 and p38 MAPK pathways attenuates Golgi tethering factor golgin-97 depletion-induced cancer progression in breast cancer. Cell Commun Signal. 2025 23(1):22"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture"
+     },
+     {
+      "accession": "CL:0000066",
+      "cvLabel": "CL",
+      "name": "epithelial cell"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Protein extracts prepared from MDA-MB-231 and golgin-97 KO cells were reduced by adding 5 mM tris(2-carboxyethyl) phosphine hydrochloride and incubating for 60 min at 60°C. Alkylation was performed by adding 10 mM methyl methanethiosulfonate and incubating at 25°C for 30 min in the dark. Trypsin (Promega, Madison, WI, USA) was employed at a protein-to-trypsin ratio of 100 μg: 1 μg and incubated at 37 ℃ for overnight. The resulting peptides were labeled with a 6-plex tandem mass tag (TMT) kit according to the manufacturer’s instructions (Thermo Scientific) and then subjected to via an Orbitrap Fusion Lumos Tribrid mass spectrometer. Separate and analyze peptide mixtures by two-dimensional liquid chromatography-tandem mass spectrometry (2D LC-MS/MS) using a strong cation exchange and reversed-phase C18 liquid chromatography system. This was achieved via the use of a Dionex UltiMate 3000 nano-LC system, which was coupled to an Orbitrap Fusion™ Lumos™ Tribrid™ mass spectrometer (Thermo Scientific).",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001207",
+    "cvLabel": "MS",
+    "name": "Mascot"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MS:1000650",
+    "cvLabel": "MS",
+    "name": "Proteome Discoverer"
+   }
+  ],
+  "submissionDate": "2024-10-04",
+  "submissionType": "PARTIAL",
+  "title": "Quantitative proteomics reveals inflammatory signaling in golgin-97 knockout-mediated breast cancer progression",
+  "totalFileDownloads": 2385
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:46Z",
+ "source": "pride_v3"
+}

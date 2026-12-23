@@ -1,0 +1,193 @@
+{
+ "accession": "PXD052819",
+ "record": {
+  "accession": "PXD052819",
+  "additionalAttributes": [],
+  "botCount": 80,
+  "countries": [
+   "Finland"
+  ],
+  "dataProcessingProtocol": "Raw MS data were analysed using MaxQuant (v2.0.3.0, available from Max Planck Institute of Biochemistry) using default parameters, with biotinylation of lysines as a variable modification and selecting match between runs, LFQ quantification, and unique peptides only for quantification. Experiments were searched against the human proteome (UniProtKB/Swiss-Prot, accessed April 2023).",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer",
+    "value": ""
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000433",
+    "cvLabel": "PRIDE",
+    "name": "Affinity purification coupled with mass spectrometry proteomics"
+   }
+  ],
+  "hubCount": 63,
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00425",
+    "cvLabel": "MOD",
+    "name": "monohydroxylated residue",
+    "value": ""
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00394",
+    "cvLabel": "MOD",
+    "name": "acetylated residue",
+    "value": ""
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:01885",
+    "cvLabel": "MOD",
+    "name": "biotinylated residue",
+    "value": ""
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00397",
+    "cvLabel": "MOD",
+    "name": "iodoacetamide derivatized residue",
+    "value": ""
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002523",
+    "cvLabel": "MS",
+    "name": "Q Exactive HF",
+    "value": ""
+   }
+  ],
+  "keywords": [
+   "Bioid",
+   "Breast cancer",
+   "Lc-msms",
+   "Human"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organicCount": 6,
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture",
+    "value": ""
+   },
+   {
+    "@type": "CvParam",
+    "accession": "CL:0002327",
+    "cvLabel": "CL",
+    "name": "Mammary gland epithelial cell",
+    "value": ""
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)",
+    "value": ""
+   }
+  ],
+  "projectDescription": "EPLIN, an actin-binding protein, has been described as both a tumor promoter and tumor suppressor in different cancers. The roles of EPLIN isoforms (α/β) remain largely unknown and could explain these opposing views. We observed distinct EPLIN isoform localization in breast cancer cells; EPLINα is recruited to actin in plasma membrane ruffles and endosomes, while EPLINβ resides on stress fibers. EPLINα localizes to early endosomes in an actin-dependent manner where it interacts with Rab21, an established regulator of β1-integrin endosomal traffic. This supports β1-integrin recycling and cell migration. Using proximity biotinylation (BioID), we identified coronin 1C as an EPLIN proximal protein, which also localizes at Rab21-containing endosomes and controls integrin recycling downstream of EPLINα. EPLINα expression was linked to increased breast cancer cell motility, and high EPLINα-to-EPLINβ ratio correlated with a mesenchymal phenotype in patient samples. Our work identifies previously unknown EPLIN isoform-specific functions relevant to breast cancer and beyond.",
+  "projectTags": [],
+  "publicationDate": "2025-08-26",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000574",
+    "cvLabel": "PRIDE",
+    "name": "MaxQuant"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1016/j.devcel.2025.06.025",
+    "pubmedID": 40669465,
+    "referenceLine": "Jäntti NZ, Moreno-Layseca P, Chastney MR, Dibus M, Conway JRW, Leppänen VM, Hamidi H, Eylmann K, Oliveira-Ferrer L, Veltel S, Ivaska J. EPLINα controls integrin recycling from Rab21 endosomes to drive breast cancer cell migration. Dev Cell. 2025:S1534-5807(25)00403-4"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture",
+      "value": ""
+     },
+     {
+      "accession": "CL:0002327",
+      "cvLabel": "CL",
+      "name": "mammary gland epithelial cell",
+      "value": ""
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)",
+      "value": ""
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer",
+      "value": ""
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "For biotinylation of proximal proteins, 231 and HCC1957 cells stably exrpressin stably-expressing pPB-BioID constructs (BirA*, BirA*-EPLINα and BirA*-EPLINβ) were seeded onto 10 cm dishes (two per condition) one day before the addition of biotin (from 20X solution in media, final concentration of 50 µM) to induce biotinylation. After 24h incubation with biotin, cells were lysed and biotinylated proteins affinity-purified following a previously described BioID protocol (Chastney et al, 2020) adapted from Roux et al. (2012, 2013). At RT, cells were washed 3 x with 10 ml PBS before 400 µl cell lysis buffer added (250 mM NaCl, 50 mM Tris HCl (pH 7.4), 0.1 % SDS (w/v), 0.5 mM DTT and 1X protease inhibitors (cOmplete Mini, EDTA-free, Roche). Cells were scraped, and lysates (~800 µl per condition) added to 80 µl 20% (v/v) Triton X-100. From herein, lysates were kept at 4°C. Lysates were passed four times through a 19G needle before 720 µl 50 mM Tris HCl (pH 7.4) added. Lysates were then passed through a 27G needed a further 4 times, before centrifugation for 10 m at full speed at 4°C. The supernatant was incubated with 30 µl MagReSyn magnetic streptavidin beads (ReSyn Biosciences; washed twice with lysis buffer) overnight at 4°C, with rotation. The following day, the beads were washed with multiple stringent buffers (500 µl each, 5 min) to remove non-specific proteins: twice with wash buffer 1 (10% SDS (w/v)), followed by one wash each of wash buffer 2 (500 mM NaCl, 50 mM HEPES, 1 mM EDTA, 1% Triton X-100 (w/v), 0.1% deoxycholic acid (w/v)) and wash buffer 3 (10 mM Tris HCl (pH 7.4), 1 mM EDTA, 0.5 % NP-40 (w/v), 0.5% deoxycholic acid (w/v)). To elute proteins, beads were incubated with 90 µl 2X reducing sample buffer with 10 µM biotin at 70°C for ten minutes.  Samples were prepared for label free quantitative mass spectrometry using in-gel trypsin digestion. Samples were subjected to SDS-PAGE for 4 minutes (or until all the sample had entered the gel) at 200V (two wells per sample; 4-20% Mini-PROTEAN TGX precast protein gel, BIO-RAD), then stained with Coomassie blue for ten minutes before being washed 4 X with ddH2O (10 minutes each, with a final wash overnight at 4°C). Protein bands were excised and gel pieces were washed twice with 0.04 M NH4HCO3/50% acetonitrile (ACN) for 15 mins, before incubation with 100% ACN for 10 mins. Proteins were reduced with 20 mM DL-Dithiothreitol (DTT; BioUltra, for molecular biology, Sigma) at 56°C for 30 minutes, followed by addition of 100% ACN for 10 mins, and proteins alkylated with 55 mM iodoacetamide (Sigma) in 100 mM NH4HCO3 for 20 mins at RT (protected from light). Gel pieces were washed twice with 100 mM NH4HCO3 and dehydrated with 100% ACN followed by centrifugation in a vacuum centrifuge. Proteins were digested using 0.005 µg/µl trypsin (sequencing grade modified trypsin; Promega) in 40 mM NH4HCO3/10% ACN at 4°C for 20 minutes followed by 16 h at 37°C. Peptides were extracted by incubating with 100% ACN followed by 50% ACN/5% formic acid (Thermo Fisher) for 15 mins each at 37°C. The supernatant was collected after each step of peptide extraction, and dried in a vacuum centrifuge. Peptides were dissolved in 10 µl 2% formic acid immediately prior to MS analysis. Samples were analysed by liquid chromatography-electrospray ionisation-tandem mass spectrometry (LC-ESI-MS/MS) using a nanoflow HPLC system (Easy-nLC1200, Thermo Fisher Scientific) coupled to a Q Exactive HF mass spectrometer (Thermo Fisher Scientific, Bremen, Germany) equipped with a nano-electrospray ionization source. Peptides were first loaded on a trapping column and subsequently separated inline on a 15 cm C18 column (75 μm x 15 cm, ReproSilPur 3 μm 120 Å C18-AQ, Dr. Maisch HPLC GmbH, Ammerbuch-Entringen, Germany). The mobile phase consisted of water with 0.1% formic acid (solvent A) and ACN/water (80:20; v/v) with 0.1% formic acid (solvent B). To elute peptides, a 30 min linear gradient from 6% to 39% of solvent B was used, followed by a wash stage with 100% eluent B. MS data were automatically acquired using Thermo Xcalibur 4.1 software (Thermo Fisher Scientific). Data dependent acquisition was used, consisting of repeated cycles of a single MS1 scan covering a range of m/z 350 – 1750 plus a series of HCD fragment ion scans (MS2 scans) for up to 10 of the highest intensity peptide ions from the MS1 scan.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001583",
+    "cvLabel": "MS",
+    "name": "MaxQuant"
+   }
+  ],
+  "submissionDate": "2024-06-04",
+  "submissionType": "PARTIAL",
+  "title": "EPLINα controls integrin recycling from Rab21 endosomes to drive breast cancer cell migration",
+  "totalFileDownloads": 149
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:32Z",
+ "source": "pride_v3"
+}

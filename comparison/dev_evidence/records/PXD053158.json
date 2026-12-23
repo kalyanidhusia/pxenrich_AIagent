@@ -1,0 +1,1040 @@
+{
+ "accession": "PXD053158",
+ "record": {
+  "datasetFiles": [
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_BP_1_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/20250160_Treg2X_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_2_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/20250160_Treg2X_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_BP_2_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_1_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Intestine_control_1_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_control_1_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Intestine_control_2_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_con_2_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_H2O2_2_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_H2O2_1_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/20250361_1_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Intestine_2_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_1_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Intestine_1_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_BP_1_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_H2O2_1_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_BP_2_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_H2O2_2_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Intestine_2_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_control_1_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_BP_1_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Intestine_1_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_con_2_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Intestine_2_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_1_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_2_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Intestine_1_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_H2O2_2_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_BP_2_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_con_2_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Intestine_control_1_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Intestine_control_2_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_H2O2_1_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_BP_1_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_2_5.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_control_1_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_con_2_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_BP_2_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_H2O2_1_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_BP_2_5.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Intestine_control_2_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_con_2_5.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Intestine_control_1_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_control_1_5.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_H2O2_1_5.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_H2O2_2_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_2_6.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_control_1_6.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_BP_1_5.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_1_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_H2O2_2_5.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_1_5.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_con_2_6.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_BP_2_6.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_BP_1_6.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_H2O2_1_6.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_1_6.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_3_6.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_H2O2_2_6.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_1_6.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_2_6.raw"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_1.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_2.xlsx"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_3_5.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_1_5.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_2_5.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_3_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_3_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_3_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_1_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_2_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_2_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_2_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_3_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_1_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_1_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_2_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_1_1.raw"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_control_1.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_control_2.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_3.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_1.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_2.xlsx"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Treg_2_3.raw"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_2.xlsx"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Treg_1_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Treg_control_2_1.raw"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_1.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_3.xlsx"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Treg_2_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Treg_control_1_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Treg_1_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/20250401_4_1.raw"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_1.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_3.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/TNBC_2.xlsx"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/20250401_4_2.raw"
+   },
+   {
+    "accession": "MS:1002851",
+    "name": "Other type file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/sorted Treg.xlsx"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/20250388_EXO2_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/20250388_EXO2_2.raw"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_con_1-Mus musculus search result.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_BP_2-Mus musculus search result.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_H2O2_1-Mus musculus search result.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_con_2-Mus musculus search result.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_H2O2_2-Mus musculus search result.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Intestine_control_1.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Intestine_control_2.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Treg_control_2.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_BP_1-Mus musculus search result.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Treg_control_1.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Treg_1.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Treg_2.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Intestine_2.xlsx"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Intestine_1.xlsx"
+   },
+   {
+    "accession": "MS:1002851",
+    "name": "Other type file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/in vitro exosomes.xlsx"
+   },
+   {
+    "accession": "MS:1002851",
+    "name": "Other type file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Brain.xlsx"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Treg_2_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Treg_1_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Treg_control_2_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Treg_control_1_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Treg_control_2_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/Treg_control_1_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_1_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_2_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_3_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_control_1_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_3_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_2_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_1_5.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_3_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_control_1_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_1_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_2_5.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_control_2_4.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_2_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_2_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_3_5.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_2_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_control_2_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_1_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_3_5.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_2_5.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_1_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_3_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_1_5.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_2_6.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_1_6.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_3_6.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_control_1_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_control_1_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_3_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_2_6.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_3_6.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_2_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_2_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_1_6.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_control_2_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/MG_control_2_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_1_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/breast_control_1_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_3_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_2_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/20250361_1_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_1_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_3_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_2_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/LABC_1_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_3_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_2_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009025000/IPX0009025001/NT_1_1.raw"
+   }
+  ],
+  "datasetHistory": [
+   {
+    "PXPartner": "iProX",
+    "announcementXML": null,
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD053158",
+    "dataset_id": 53158,
+    "identifierDate": "2024-06-16T23:04:04Z",
+    "instrument": null,
+    "isLatestRevision": "N",
+    "keywordList": null,
+    "primarySubmitter": null,
+    "publication": null,
+    "reanalysisNumber": null,
+    "revisionDate": null,
+    "revisionNumber": 0,
+    "species": null,
+    "status": "ID requested",
+    "submissionDate": null,
+    "title": null
+   },
+   {
+    "PXPartner": null,
+    "announcementXML": "Submission_2025-11-30_17:48:25.682.xml",
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD053158",
+    "dataset_id": 53158,
+    "identifierDate": null,
+    "instrument": "Orbitrap Fusion Lumos",
+    "isLatestRevision": "Y",
+    "isReturnedVersion": "Y",
+    "keywordList": "submitter keyword: in vivo proteomic labeling, APEX, exosomes, breast cancer, targeted therapy; ",
+    "primarySubmitter": "Yuening Jiang",
+    "publication": "Dataset with its publication pending",
+    "reanalysisNumber": 0,
+    "revisionDate": null,
+    "revisionNumber": 1,
+    "species": "Mus musculus, Homo sapiens",
+    "status": "announced",
+    "submissionDate": "2025-11-30T17:48:26Z",
+    "title": "In vivo proteomic labeling reveals diverse proteomes for therapeutic targets"
+   }
+  ],
+  "datasetOrigins": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002868",
+      "name": "Original data"
+     }
+    ]
+   }
+  ],
+  "datasetSummary": {
+   "announceDate": "2024-06-16",
+   "hostingRepository": "iProX",
+   "terms": [
+    {
+     "accession": "MS:1002854",
+     "name": "Peer-reviewed dataset"
+    },
+    {
+     "accession": "MS:1002857",
+     "name": "Unsupported dataset by repository"
+    }
+   ]
+  },
+  "description": "Proteomics has played a revolutionary role in life and medical sciences. However, the barrier between isolated samples and in vivo intact microenvironment has posed a huge challenge that hinders the next-generation development of proteomics. Here, we successfully generated an in vivo visible protein labeling (IVPL) model based on a new labeling substrate set and homemade APEX2-EGFPf/f mice. The Btn-Ph-3F substrate exhibits good stability in organs possessing complex microenvironments and diverse degrading enzymes, while APEX2-EGFPf/f mice can be mated with any commercial Cre mice, enabling specific proteomic labeling for customized cell groups in distant organs in vivo. Moving beyond profiling in situ proteome for intestinal epithelium, mammary glands, and Treg cells within tumors, we further achieved labeling of trace amounts of exogenous proteomics of exosomes derived from cancer patients in live mice. Our work not only establishes an advanced model for in vivo proteomic labeling, but also profiles ultimately exosomal actors in recipient organs for targeted therapy.",
+  "fullDatasetLinks": [
+   {
+    "accession": "MS:1002837",
+    "name": "iProX dataset URI",
+    "value": "http://www.iprox.org/page/project.html?id=IPX0009025000"
+   }
+  ],
+  "identifiers": [
+   {
+    "accession": "MS:1001919",
+    "name": "ProteomeXchange accession number",
+    "value": "PXD053158"
+   },
+   {
+    "accession": "MS:1002836",
+    "name": "iProX dataset identifier",
+    "value": "IPX0009025000"
+   }
+  ],
+  "instruments": [
+   {
+    "accession": "MS:1002732",
+    "name": "Orbitrap Fusion Lumos"
+   }
+  ],
+  "keywords": [
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "in vivo proteomic labeling, APEX, exosomes, breast cancer, targeted therapy"
+   }
+  ],
+  "modifications": [
+   {
+    "accession": "MS:1002864",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "publications": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002858",
+      "name": "Dataset with its publication pending"
+     }
+    ]
+   }
+  ],
+  "sdrf_metadata": {
+   "external_sdrf_data_url": null,
+   "external_sdrf_ui_url": null,
+   "sdrf_best_source": null,
+   "sdrf_data": null,
+   "sdrf_source": {
+    "agentic": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "curated": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "repository": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    }
+   }
+  },
+  "species": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1001469",
+      "name": "taxonomy: scientific name",
+      "value": "Mus musculus"
+     },
+     {
+      "accession": "MS:1001467",
+      "name": "taxonomy: NCBI TaxID",
+      "value": "10090"
+     }
+    ]
+   },
+   {
+    "terms": [
+     {
+      "accession": "MS:1001469",
+      "name": "taxonomy: scientific name",
+      "value": "Homo sapiens"
+     },
+     {
+      "accession": "MS:1001467",
+      "name": "taxonomy: NCBI TaxID",
+      "value": "9606"
+     }
+    ]
+   }
+  ],
+  "title": "In vivo proteomic labeling reveals diverse proteomes for therapeutic targets"
+ },
+ "repository": "iProX",
+ "retrieved_utc": "2026-12-23T03:07:34Z",
+ "source": "proxi_v0.1"
+}

@@ -1,0 +1,144 @@
+{
+ "accession": "PXD023666",
+ "record": {
+  "accession": "PXD023666",
+  "additionalAttributes": [],
+  "countries": [
+   "United Kingdom"
+  ],
+  "dataProcessingProtocol": "Raw mass spectrometry data files were analysed with Proteome Discoverer 2.3 (Thermo). Database searches were carried out using Mascot (version 2.4) against the Uniprot human reference database (January 2018, 21123 sequences) appended with the cRAP database (ftp://ftp.thegpm.org/fasta/cRAP), with the following parameters: Trypsin was set as digestion mode with a maximum of two missed cleavages allowed. Precursor mass tolerance was set to 20 ppm, and fragment mass tolerance set to 0.5 Da. Acetylation at the protein N terminus, oxidation of methionine and deamidation of asparagine and glutamine were set as variable modifications. Peptide identifications were determined at 1% FDR using Mascot Percolator.",
+  "diseases": [],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000433",
+    "cvLabel": "PRIDE",
+    "name": "Affinity purification coupled with mass spectrometry proteomics"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00425",
+    "cvLabel": "MOD",
+    "name": "monohydroxylated residue"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00394",
+    "cvLabel": "MOD",
+    "name": "acetylated residue"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00400",
+    "cvLabel": "MOD",
+    "name": "deamidated residue"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00397",
+    "cvLabel": "MOD",
+    "name": "iodoacetamide derivatized residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002732",
+    "cvLabel": "MS",
+    "name": "Orbitrap Fusion Lumos"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Mitosis",
+   "Spindle assembly checkpoint",
+   "Hormad1",
+   "Aurora b"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "projectDescription": "HORMAD1 is aberrantly expressed in 60% of triple-negative breast cancers and associates with signatures of genomic instability. Aberrant expression of HORMAD1 in mitotic cells leads to defects in spindle assembly checkpoint. HORMAD1 affinity purification-mass spectrometry interactome mapping in mitotic cells indicates that this effect is mediated by Aurora kinase B",
+  "projectTags": [],
+  "publicationDate": "2025-11-11",
+  "quantificationMethods": [],
+  "references": [
+   {
+    "doi": "10.1038/s41467-026-69561-3",
+    "pubmedID": 41813673,
+    "referenceLine": "Walker C, Kollarovic G, Weekes D, Trendell J, Hoffmann RM, Martin A, Ferro R, Navarro-Llinas B, Hitchen L, Pardo Calvo M, Balan N, Kemp H, Carroll A, Davidson K, Nath S, D'Uonno N, Lu R, Starling C, Otten M, Iakobachvili N, Marcozzi C, Rahman I, Quist J, Yu L, Krastev DB, Amodeo V, Roxanis I, Grigoriadis A, Bayliss R, Choudhary J, Haider S, Pines J, Pettitt SJ, Lord CJ, Tutt ANJ. Tumour specific HORMAD1 expression perturbs mitotic arrest and drives sensitivity to mitotic kinase inhibitors. Nat Commun. 2026 17(1):2157"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Sample preparation HORMAD1-FLAG was immunoprecipitated from whole cell extracts of mitotically arrested cells. Immunoprecipitated proteins were digested on beads and peptides were processed as previously described (Hillier et al., Sci Reports 2019). LC-MS/MS Analysis The LC-MS/MS analysis was done on an Orbitrap Fusion Lumos mass spectrometer coupled with U3000 RSLCnano UHPLC system.  All instrument and columns used were from Thermo Fisher.  The peptides were first loaded to a PepMap C18 trap (100 µm i.d. x 20 mm, 100 Å, 5 µm) at 10 µl/min with 0.1% FA/H2O, and then separated on a PepMap C18 column (75 µm i.d. x 500 mm, 100 Å, 2 µm) at 300 nl/min and a linear gradient of 4-32% ACN/0.1% FA in 90 min with the cycle at 120 min.  Briefly, the Orbitrap full MS survey scan was m/z 375 – 1500 with the resolution 120,000 at m/z 200, with AGC (Automatic Gain Control) set at 40,000 and maximum injection time at 50 msec.  Multiply charged ions (z = 2 – 5) with intensity above 8,000 counts were fragmented in HCD (higher collision dissociation) cell at 30% collision energy, and the isolation window at 1.6 Th.  The fragment ions were detected in ion trap with AGC at 10,000 and 35 ms or 50 ms maximum injection time. The dynamic exclusion time was set at 30 s with ±10 ppm.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001207",
+    "cvLabel": "MS",
+    "name": "Mascot"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MS:1000650",
+    "cvLabel": "MS",
+    "name": "Proteome Discoverer"
+   }
+  ],
+  "submissionDate": "2021-01-19",
+  "submissionType": "PARTIAL",
+  "title": "HORMAD1 interactome by affinity purification-mass spectrometry",
+  "totalFileDownloads": 154
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:06:58Z",
+ "source": "pride_v3"
+}

@@ -1,0 +1,202 @@
+{
+ "accession": "PXD053436",
+ "record": {
+  "accession": "PXD053436",
+  "additionalAttributes": [],
+  "botCount": 981,
+  "countries": [
+   "United States"
+  ],
+  "dataProcessingProtocol": "The LC-MS/MS data acquisition process was conducted utilizing a Vanquish Neo nanoLC system equipped with an Orbitrap Eclipse mass spectrometer, a FAIMS Pro Interface and an Easy Spray ESI source, all supplied by Thermo Fisher Scientific (Waltham, MA, USA).  For the nanoLC separation, an Acclaim PepMap trap column (75μm x 2 cm) in conjunction with an EasySpray ES802 column (75 µm x 25 mm, 100 Ȧ) from Thermo Fisher Scientific were employed. A 3 µL peptide extract was introduced into the system. The separation of peptides was achieved using a mobile phase consisting of 0.1% (v/v) formic acid in water (solvent A) and 0.1% (v/v) formic acid in 80% (v/v) acetonitrile (solvent B), with a flow rate of 300 nL/min and a column temperature maintained at 40 °C. The column was initially conditioned for two minutes with 3% solvent B, followed by a gradual linear gradient up to 40% solvent B over a 60-minute period. Any remaining peptides bound to the C18 resin were subsequently eluted with 95% solvent B for 11 minutes.  In the positive ion mode, the ion source temperature was set to 305 °C and 2000 V and ionized peptides were routed through the FAIMS Pro unit at -50 V. Mass spectra were acquired with a resolution of 120,000 in MS1 mode over the mass range of m/z 350-2000, with standard automatic gain control (AGC) settings and automatic injection time. For MS/MS fragmentation, a data-independent acquisition (DIA) mode was employed within the mass range of 375-1200 at a resolution of 30,000. The collision energy was set at 30% and an AGC target of 1000% was applied, utilizing m/z 25 isolation windows with 0.5 m/z overlaps for the collection of MS2 spectra. The proteome data analysis was carried out with the DIA-NN 1.8.1 software package (Demichev et al, 2020). The data from the LC-MS data containers was processed and analyzed using the following settings: FASTA-database: Mus musculus (UP000000589); FASTA digest for library-free search/library generation; Protease: Trypsin/P; missed cleavages: 1, N-term M excision; C carbamidomethylation; Peptide length range: 7-30; Precursor charge range: 1-4; precursor m/z range: 300-1800; fragment ion m/z range: 200-1800; Precursor FDR (%): 1.0; Use isotopologues; heuristic protein interference; no shared spectra; Protein interference: Genes; Neural network classifier: Single-pass mode; Quantitation strategy: Robust LC (high precision); Cross-run normalization: RT-dependents; Library generation: Smart profiling; Speed and RAM usage: optimal results. The raw protein peak areas were used for statistical analysis following the descriptions by Schulte et al. (2019). All proteins with an adjusted p-values ≤ 0.05 and log2 mean ratios ≤/ ≥ 1 were considered to be regulated. All of the tested samples showed a comparable content of blood-derived proteins, suggesting similar and overall negligible blood contamination (Supplementary Fig. S17). Comparative analysis was conducted on proteins showing a Log2 fold-change absolute value greater than 0.3 and an adjusted p-value equal or less than 0.05",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1319",
+    "cvLabel": "DOID",
+    "name": "Brain cancer"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000450",
+    "cvLabel": "PRIDE",
+    "name": "Data-independent acquisition"
+   }
+  ],
+  "hubCount": 1072,
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00397",
+    "cvLabel": "MOD",
+    "name": "iodoacetamide derivatized residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1003029",
+    "cvLabel": "MS",
+    "name": "Orbitrap Eclipse"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Exosomes",
+   "Microvesicles",
+   "Extracellular vesicles",
+   "Pre-metastatic niche",
+   "Brain metastasis",
+   "Blood-brain barrier"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organicCount": 46,
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0006244",
+    "cvLabel": "BTO",
+    "name": "Blood-brain barrier"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "CL:0002627",
+    "cvLabel": "CL",
+    "name": "Mature astrocyte"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "CL:1001602",
+    "cvLabel": "CL",
+    "name": "Cerebral cortex endothelial cell"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "CL:0002629",
+    "cvLabel": "CL",
+    "name": "Mature microglial cell"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000233",
+    "cvLabel": "BTO",
+    "name": "Cerebral cortex"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:10090",
+    "cvLabel": "NEWT",
+    "name": "Mus musculus (mouse)"
+   }
+  ],
+  "projectDescription": "Normal cerebral vasculature is characterized by high selectivity, low permeability and low transcytosis rates, ensuring proper brain physiology. Our group has demonstrated that extracellular vesicles isolated from brainseeking MDA-MB-231 cells (Br-EVs) breach the intact BBB in vivo and significantly increase the incidence of breast-to-brain metastasis, suggesting a dysfunction of the cerebral microvasculature. To elucidate the mechanisms by which Br-EVs modify the BBB and promote breast-to-brain metastasis, we utilized a quantitative global proteomic approach to assess changes in protein expression within murine cerebral microvessels post-Br-EV treatment. We employed label-free mass spectrometry-based quantitative proteomics to analyze the protein content of cerebral microvessels from the brains of mice treated with PBS, P-EVs or Br-EVs.",
+  "projectTags": [],
+  "publicationDate": "2025-05-07",
+  "quantificationMethods": [],
+  "references": [
+   {
+    "doi": "10.1002/jev2.70038",
+    "pubmedID": 39868462,
+    "referenceLine": "Busatto S, Song TH, Kim HJ, Hallinan C, Lombardo MN, Stemmer-Rachamimov AO, Lee K, Moses MA. Breast Cancer-Derived Extracellular Vesicles Modulate the Cytoplasmic and Cytoskeletal Dynamics of Blood-Brain Barrier Endothelial Cells. J Extracell Vesicles. 2025 14(1):e70038"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "CL:0002627",
+      "cvLabel": "CL",
+      "name": "mature astrocyte"
+     },
+     {
+      "accession": "BTO:0000233",
+      "cvLabel": "BTO",
+      "name": "cerebral cortex"
+     },
+     {
+      "accession": "BTO:0006244",
+      "cvLabel": "BTO",
+      "name": "blood-brain barrier"
+     },
+     {
+      "accession": "CL:0002629",
+      "cvLabel": "CL",
+      "name": "mature microglial cell"
+     },
+     {
+      "accession": "CL:1001602",
+      "cvLabel": "CL",
+      "name": "cerebral cortex endothelial cell"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:10090",
+      "cvLabel": "NEWT",
+      "name": "Mus musculus (Mouse)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     },
+     {
+      "accession": "DOID:1319",
+      "cvLabel": "DOID",
+      "name": "brain cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Isolated microvessels from the blood-brain barrier were suspended in 100 µL of protein solubilization buffer (1% w/v SDC, 10 mM TCEP, 40 mM CAA and 50 mM TEAB) and subjected to a 10-minute heat treatment at 70 °C. This step was performed to ensure complete protein solubilization, denaturation, reduction of cysteine residues and alkylation of cysteine residues. Subsequently, the samples were centrifuged at 21,000 x g for 10 minutes and the resulting supernatants were transferred to fresh Eppendorf tubes. Protein concentrations were quantified using the PierceTM 660 nm Protein Assay Reagent (Thermo Fisher Scientific, Waltham, MA, USA), with a standard curve generated using a dilution series of BSA. For the preparation of extracts for tryptic digestion, 10 µg of protein from each sample was transferred to a new Eppendorf tube and brought to a total volume of 50 µL with protein solubilization buffer. Following this, 1 µg of trypsin in 50 µL of 50 mM TEAB was added to each sample and the digestions were allowed to incubate overnight at 37 °C in an incubator. The following day, an additional 1 µg of trypsin in 1 µL of 50 mM TEAB per sample was added and the digestions were incubated for an additional 4 hours at 37 °C. The resulting peptides were purified using SDB-RPS stage tips, following the protocol developed by Rappsilber et al. (2007).",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1003253",
+    "cvLabel": "MS",
+    "name": "DIA-NN"
+   }
+  ],
+  "submissionDate": "2024-06-26",
+  "submissionType": "PARTIAL",
+  "title": "Breast cancer-derived extracellular vesicles modulate the cytoplasmic metabolism and cytoskeletal mechanics of blood-brain barrier endothelial cells",
+  "totalFileDownloads": 2099
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:37Z",
+ "source": "pride_v3"
+}
