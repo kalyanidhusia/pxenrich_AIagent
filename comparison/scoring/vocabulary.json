@@ -1,0 +1,49 @@
+{
+  "format_version": "reference-label-format v1",
+  "scored_fields": ["disease_context", "organism_context", "sample_type", "subtype", "er_status", "pr_status", "her2_status"],
+  "values": {
+    "disease_context": ["breast_cancer", "other_cancer", "not_cancer"],
+    "organism_context": ["human", "human_clinical", "human_cell_line", "human_xenograft", "animal_model", "non_disease_system"],
+    "sample_type": ["tumor_tissue", "biofluid", "cell_line", "xenograft", "organoid", "extracellular_vesicle", "subcellular_fraction", "other"],
+    "subtype": ["TNBC", "luminal_A", "luminal_B", "HER2_enriched", "basal_like", "HR_positive_HER2_negative", "HER2_positive"],
+    "er_status": ["positive", "negative"],
+    "pr_status": ["positive", "negative"],
+    "her2_status": ["positive", "negative", "low"]
+  },
+  "coarser": {
+    "organism_context": {"human": ["human_clinical", "human_cell_line", "human_xenograft"]}
+  },
+  "states": ["asserted", "mixed", "unknown", "abstained", "conflicting", "not_evaluable"],
+  "value_states": ["asserted", "mixed"],
+  "missing_output_states": ["not_produced", "explicit_unknown_or_not_available", "tool_unavailable_for_accession",
+                            "artifact_not_available_at_pinned_version", "artifact_version_ambiguous",
+                            "field_not_representable_in_native_schema"],
+  "scopes": ["dataset", "cohort_subset", "sample"],
+  "non_assertion_scopes": ["study_focus", "study_focus_mention"],
+  "basis": ["assay", "inferred_tn", "not_applicable"],
+  "receptor_fields": ["er_status", "pr_status", "her2_status"],
+  "review_status": ["confirmed", "proposed", "held"],
+  "pxenrich_value_map": {
+    "disease_context": {"breast cancer": "breast_cancer"},
+    "organism_context": {
+      "human — patient-derived samples": "human_clinical",
+      "human — patient-derived and cell-line components": "human_clinical|human_cell_line",
+      "human cell line (in vitro)": "human_cell_line",
+      "human (sample source not detailed)": "human",
+      "mixed: human and animal model": "human|animal_model"
+    },
+    "organism_context_prefixes": {"animal model (": "animal_model", "non-disease experimental system (": "non_disease_system"},
+    "sample_type": {
+      "patient-derived xenograft (PDX)": "xenograft", "organoid / tumoroid": "organoid",
+      "circulating tumor cells": "other", "tumor / clinical tissue": "tumor_tissue",
+      "plasma": "biofluid", "serum": "biofluid", "urine": "biofluid", "saliva": "biofluid",
+      "blood / immune cells": "biofluid", "extracellular vesicles": "extracellular_vesicle",
+      "cell line / in vitro": "cell_line"
+    },
+    "subtype": {"triple-negative (TNBC)": "TNBC", "luminal A": "luminal_A", "luminal B": "luminal_B",
+                "HER2-enriched": "HER2_enriched", "basal-like": "basal_like"},
+    "er_status": {"positive": "positive", "negative": "negative"},
+    "pr_status": {"positive": "positive", "negative": "negative"},
+    "her2_status": {"positive": "positive", "negative": "negative", "low": "low"}
+  }
+}
