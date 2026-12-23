@@ -16,6 +16,10 @@ folder, outside the repository. Only notes without names are written here.
                  specimen classes that the cohort selector reads, and a
                  summary without names.
 
+A frozen submission is never replaced. Running freeze again only verifies the
+recorded checksums. A file that arrives later is added with --add-late-files,
+and the draw and the export both check the checksums before they run.
+
 Expected private layout (the folder given as --private-dir):
 
     assignments/R01_shared_assigned.tsv, R01_solo_assigned.tsv, ...
@@ -162,6 +166,82 @@ def load_submissions(pdir, ids, allow_missing=False):
     return records, info, problems
 
 
+SUMMARY_COLUMNS = WORKSHEET_COLUMNS[:8]          # written by the tool; the rest belong to the instructor
+INSTRUCTOR_COLUMNS = tuple(c for c in WORKSHEET_COLUMNS[8:] if c != "notes")
+LOG_COLUMNS = ("file", "sha256", "rows", "frozen_on")
+
+
+def read_freeze_log(intake):
+    """The record of what was frozen and when. Empty when nothing has been frozen yet."""
+    path = intake / "FREEZE_LOG.tsv"
+    if path.is_file():
+        return read_tsv(path)
+    sums = intake / "SUBMISSION_SHA256SUMS.txt"            # a record written before the log existed
+    if sums.is_file():
+        rows = []
+        for line in sums.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                digest, name = line.split(None, 1)
+                rows.append({"file": name.strip(), "sha256": digest, "rows": "", "frozen_on": "before FREEZE_LOG"})
+        return rows
+    return []
+
+
+def compare_with_record(info, log):
+    """Returns (changed, gone, new). A frozen file may never change or disappear."""
+    recorded = {r["file"]: r["sha256"] for r in log}
+    now = {i["file"]: i["sha256"] for i in info}
+    changed = sorted(f for f in recorded if f in now and now[f] != recorded[f])
+    gone = sorted(f for f in recorded if f not in now)
+    new = sorted(f for f in now if f not in recorded)
+    return changed, gone, new
+
+
+def verify_frozen(pdir):
+    """Stop unless every frozen submission is still present and unchanged."""
+    intake = pdir / "intake"
+    log = read_freeze_log(intake)
+    if not log:
+        raise IntakeError("nothing has been frozen yet; run the freeze step first")
+    bad = []
+    for r in log:
+        path = pdir / "submissions" / r["file"]
+        if not path.is_file():
+            bad.append(f"{r['file']}: missing")
+        elif sha256(path) != r["sha256"]:
+            bad.append(f"{r['file']}: changed since it was frozen")
+    if bad:
+        raise IntakeError("the frozen submissions no longer match their recorded checksums:\n  " + "\n  ".join(bad))
+    return log
+
+
+def merge_late_rows(existing, fresh, date):
+    """Add rows for late files to an existing worksheet without touching the instructor's entries.
+
+    A new accession is appended. For an accession already present, only the columns that summarize
+    the students' answers are refreshed; if the instructor had already entered anything for that
+    row, a RECHECK note is added because the votes she saw have changed.
+    Returns (rows, n_added, n_updated, n_recheck).
+    """
+    by_acc = {r["accession"]: r for r in existing}
+    added = updated = recheck = 0
+    for f in fresh:
+        row = by_acc.get(f["accession"])
+        if row is None:
+            by_acc[f["accession"]] = dict({c: "" for c in WORKSHEET_COLUMNS}, **f)
+            added += 1
+        elif any(str(row.get(c, "")) != str(f[c]) for c in SUMMARY_COLUMNS):
+            touched = any((row.get(c) or "").strip() for c in INSTRUCTOR_COLUMNS)
+            row.update({c: f[c] for c in SUMMARY_COLUMNS})
+            updated += 1
+            if touched:
+                note = f"RECHECK: student votes changed when a late file was added on {date}"
+                row["notes"] = (row.get("notes") or "").strip()
+                row["notes"] = f"{row['notes']}; {note}" if row["notes"] else note
+                recheck += 1
+    return [by_acc[a] for a in sorted(by_acc)], added, updated, recheck
+
+
 def build_worksheet(records):
     by_acc = {}
     for r in records:
@@ -209,8 +289,36 @@ def cmd_freeze(args):
     intake = pdir / "intake"
     intake.mkdir(exist_ok=True)
 
+    log = read_freeze_log(intake)
+    late = []
+    if log:
+        changed, gone, late = compare_with_record(info, log)
+        if changed or gone:
+            raise IntakeError(
+                "a frozen submission has changed or is missing, and a frozen file is never replaced:\n  "
+                + "\n  ".join([f"{f}: changed" for f in changed] + [f"{f}: missing or no longer valid" for f in gone])
+                + "\nRestore the original file. If a student sent a correction, keep it under a new name "
+                  "outside the submissions folder and record it as a deviation.")
+        if not late:
+            print(f"Already frozen: {len(log)} file(s) verified against their recorded checksums. Nothing was rewritten.")
+            for p in problems:
+                print("NOTE: " + p)
+            print("FREEZE VERIFIED")
+            return 0
+        if not args.add_late_files:
+            raise IntakeError("file(s) arrived after the freeze: " + ", ".join(late)
+                              + "\nTo add them, run the freeze step again with --add-late-files. "
+                                "Files already frozen stay exactly as recorded.")
+        if (pdir / "expert_round1" / "cases_PRIVATE_KEY.tsv").exists():
+            raise IntakeError("late files cannot be added after the expert's cases were drawn: " + ", ".join(late)
+                              + "\nRecord the late return as a protocol deviation.")
+
+    frozen_now = [i for i in info if not log or i["file"] in late]
+    log = log + [{"file": i["file"], "sha256": i["sha256"], "rows": i["rows"], "frozen_on": args.date}
+                 for i in sorted(frozen_now, key=lambda i: i["file"])]
+    write_tsv(intake / "FREEZE_LOG.tsv", LOG_COLUMNS, log)
     (intake / "SUBMISSION_SHA256SUMS.txt").write_text(
-        "".join(f"{i['sha256']}  {i['file']}\n" for i in sorted(info, key=lambda i: i["file"])), encoding="utf-8")
+        "".join(f"{r['sha256']}  {r['file']}\n" for r in sorted(log, key=lambda r: r["file"])), encoding="utf-8")
 
     rows, by_acc = build_worksheet(records)
     summary = agreement_summary(by_acc, ids)
@@ -228,13 +336,22 @@ def cmd_freeze(args):
 
     worksheet = intake / "eligibility_adjudication_WORKSHEET.tsv"
     if worksheet.exists():
-        print(f"Worksheet already exists and was NOT overwritten: {worksheet}")
+        merged, n_added, n_updated, n_recheck = merge_late_rows(read_tsv(worksheet), rows, args.date)
+        write_tsv(worksheet, WORKSHEET_COLUMNS, merged)
+        print(f"Worksheet kept; late files added {n_added} row(s) and refreshed the student votes of {n_updated} row(s).")
+        if n_recheck:
+            print(f"ATTENTION: {n_recheck} row(s) you had already adjudicated now carry a RECHECK note.")
     else:
         write_tsv(worksheet, WORKSHEET_COLUMNS, rows)
 
-    note = ["# Eligibility review submissions: commitment note", "",
-            f"Recorded on {args.date} by `intake_reviews.py freeze`, before any adjudication. "
-            "This note contains no student names.", "",
+    dates = sorted({str(r["frozen_on"]) for r in log})
+    opening = (f"Recorded on {dates[0]} by `intake_reviews.py freeze`, before any adjudication. "
+               "This note contains no student names.")
+    if len(dates) > 1:
+        opening += (f" It was updated on {dates[-1]} when files that arrived late were added. Adjudication of other "
+                    "accessions may have begun by then. Any accession whose student votes changed was flagged for a "
+                    "second look, and the agreement values below include every file listed.")
+    note = ["# Eligibility review submissions: commitment note", "", opening, "",
             f"- Reviewers: {len(ids)}. Files received and validated: {len(info)} of {2 * len(ids)}.",
             f"- Accessions with at least one review: {len(rows)}.",
             f"- Shared accessions reviewed by every reviewer: {summary['n_with_all_reviewers']} "
@@ -247,8 +364,11 @@ def cmd_freeze(args):
         note.append(f"| {field} | {kappa} | {s['mean_pairwise_agreement']} | {s['n_unanimous']} |")
     if problems:
         note += ["", "## Files not yet received", ""] + [f"- {p.replace('missing submission: ', '')}" for p in problems]
-    note += ["", "## SHA-256 of each file as received", "", "| File | Rows | SHA-256 |", "|---|---:|---|"]
-    note += [f"| `{i['file']}` | {i['rows']} | `{i['sha256']}` |" for i in sorted(info, key=lambda i: i["file"])]
+    note += ["", "## SHA-256 of each file as received", "",
+             "A frozen file is never replaced. A file that arrived later carries its own date.", "",
+             "| File | Rows | Frozen on | SHA-256 |", "|---|---:|---|---|"]
+    note += [f"| `{r['file']}` | {r['rows']} | {r['frozen_on']} | `{r['sha256']}` |"
+             for r in sorted(log, key=lambda r: r["file"])]
     (HERE / "SUBMISSION_COMMITMENT.md").write_text("\n".join(note) + "\n", encoding="utf-8")
 
     print(f"Files validated: {len(info)} of {2 * len(ids)}")
@@ -390,6 +510,7 @@ def cmd_expert_sample(args):
     key_path = out / "cases_PRIVATE_KEY.tsv"
     if key_path.exists():
         raise IntakeError(f"the round 1 cases were already drawn and are not redrawn: {key_path}")
+    verify_frozen(pdir)
     rows = load_worksheet(pdir)
     problems = check_ready_for_expert(rows)
     if problems:
@@ -550,10 +671,11 @@ def cmd_export(args):
     pdir = private_dir(args.private_dir)
     rows = load_worksheet(pdir)
     key_path = pdir / "expert_round1" / "cases_PRIVATE_KEY.tsv"
+    verify_frozen(pdir)
     key = {k["accession"]: k for k in read_tsv(key_path)} if key_path.is_file() else {}
-    if not key and any(flag(r, "needs_expert") for r in rows):
-        raise IntakeError("some rows are marked needs_expert, but the round 1 cases were never drawn; "
-                          "run the expert-sample step first")
+    if not key:
+        raise IntakeError("the expert's round 1 cases were never drawn. The protocol sends agreed cases to the "
+                          "expert even when there is no disagreement, so run the expert-sample step first.")
     problems = check_worksheet_complete(rows, key)
     if problems:
         raise IntakeError(f"{len(problems)} worksheet problem(s), for example:\n  " + "\n  ".join(problems[:8]))
@@ -607,6 +729,8 @@ def main():
     sub = parser.add_subparsers(dest="command", required=True)
     p = sub.add_parser("freeze")
     p.add_argument("--private-dir", required=True)
+    p.add_argument("--add-late-files", action="store_true",
+                   help="after a freeze, add files that arrived later; frozen files are never replaced")
     p.add_argument("--allow-missing", action="store_true",
                    help="proceed when some files have not arrived; invalid files still stop the intake")
     p.add_argument("--date", default=dt.date.today().isoformat())
