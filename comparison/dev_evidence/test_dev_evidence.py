@@ -9,6 +9,15 @@ from unittest import mock
 import dev_evidence as de
 
 
+def setUpModule():
+    """The commands print progress. Keep that out of the test report."""
+    import contextlib
+    import io
+    quiet = contextlib.ExitStack()
+    quiet.enter_context(contextlib.redirect_stdout(io.StringIO()))
+    unittest.addModuleCleanup(quiet.close)
+
+
 class ScopeTests(unittest.TestCase):
     def test_development_accessions_are_outside_the_review_queue(self):
         accessions = de.development_accessions()

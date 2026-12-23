@@ -7,11 +7,15 @@ Why this exists
     development accession, so that the rules can be developed and tested on the text the
     engine will actually see in the evaluation.
 
-Two commands
-    fetch   Download the public record of every development accession, once, with checksums.
-            Needs network access to PRIDE and ProteomeCentral.
-    run     Run the current rule version on the saved records and compare it with the
-            seed-only run. Needs no network.
+Commands
+    fetch     Download the public record of every development accession, once, with checksums.
+              Needs network access to PRIDE and ProteomeCentral.
+    run       Run rule:v0.1 on the saved records and compare it with the seed-only run.
+    snapshot  Write the complete output of one rule version on the saved records. A snapshot
+              that exists is never replaced; it is the reference that proves a frozen rule
+              version still behaves the same.
+    compare   Run two rule versions on the saved records and write every difference.
+    Only fetch needs the network.
 
 Safety
     Only development accessions are touched. The tool stops if any of them is in the
@@ -38,6 +42,7 @@ CONTACT_KEYS = ("submitters", "labPIs", "labHeads", "contacts")
 FIELDS = ("disease_context", "organism_context", "sample_type", "subtype",
           "er_status", "pr_status", "her2_status", "treatment_context")
 ASSERTING = ("asserted", "mixed")
+BENCHMARKED = ("disease_context", "organism_context", "sample_type", "subtype", "er_status", "her2_status")
 MANIFEST_COLUMNS = ("accession", "repository", "source", "status", "retrieved_utc", "description_chars", "sha256")
 
 
@@ -58,7 +63,7 @@ def development_accessions(repo=REPO):
     """Every accession named in the assignment list or in a student file."""
     found = set(re.findall(r"\bP[XR]D\d{6}\b", (repo / "docs" / "accession_assignments.md").read_text(encoding="utf-8")))
     for path in glob.glob(str(repo / "submissions" / "*" / "*.jsonl")):
-        for line in open(path, encoding="utf-8"):
+        for line in Path(path).read_text(encoding="utf-8").splitlines():
             if line.strip():
                 found.add(json.loads(line, strict=False)["accession"])
     return sorted(found)
@@ -205,12 +210,137 @@ def curator_values(repo=REPO):
     """Per (accession, field): how many curators recorded a value. Counts only; no label leaves this function."""
     held = collections.Counter()
     for path in glob.glob(str(repo / "submissions" / "*" / "*.jsonl")):
-        for line in open(path, encoding="utf-8"):
+        for line in Path(path).read_text(encoding="utf-8").splitlines():
             if line.strip():
                 r = json.loads(line, strict=False)
                 if r.get("expected_status") in ASSERTING:
                     held[r["accession"], r["field"]] += 1
     return held
+
+
+def curator_label_counts(repo=REPO):
+    """Per (accession, field): (labels that hold a value, all labels). Counts only."""
+    held, total = collections.Counter(), collections.Counter()
+    for path in glob.glob(str(repo / "submissions" / "*" / "*.jsonl")):
+        for line in Path(path).read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                r = json.loads(line, strict=False)
+                if str(r.get("expected_status") or "").strip():
+                    total[r["accession"], r["field"]] += 1
+                    held[r["accession"], r["field"]] += r.get("expected_status") in ASSERTING
+    return held, total
+
+
+def verified_records(out):
+    """Saved records in accession order, each checked against its recorded checksum."""
+    paths = sorted((out / "records").glob("*.json"))
+    if not paths:
+        raise DevEvidenceError(f"no saved records in {out / 'records'}; run the fetch command first")
+    sums = out / "SHA256SUMS"
+    recorded = dict(reversed(line.split(None, 1)) for line in sums.read_text(encoding="utf-8").splitlines() if line.strip())
+    seed = seed_index()
+    for path in paths:
+        if recorded.get(f"records/{path.name}") != sha256(path):
+            raise DevEvidenceError(f"{path.name} does not match its recorded checksum")
+        saved = json.loads(path.read_text(encoding="utf-8"))
+        guard_against_queue([saved["accession"]])
+        yield saved, record_from_saved(saved, seed[saved["accession"]])
+
+
+def assertion_row(assertion):
+    """Every field of one assertion, as plain values."""
+    return {"accession": assertion.dataset_accession, "field": assertion.field,
+            "state": assertion.status.value, "value": assertion.value or "",
+            "scope": assertion.scope.value, "confidence": assertion.confidence,
+            "source_type": getattr(assertion.source_type, "value", "") or "",
+            "source_url": assertion.source_url or "", "evidence_text": assertion.evidence_text or "",
+            "note": assertion.note or "", "extracted_by": assertion.extracted_by}
+
+
+def output_rows(version, out):
+    from pxenrich import rules
+    extract = rules.extractor(version)
+    return [assertion_row(a) for _, rec in verified_records(out) for a in extract(rec)]
+
+
+def snapshot_name(version):
+    return version.replace(":", "_") + "_snapshot.jsonl"
+
+
+def cmd_snapshot(args):
+    out = Path(args.out)
+    target = out / snapshot_name(args.rules)
+    rows = output_rows(args.rules, out)
+    text = "".join(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n" for r in rows)
+    if target.exists():
+        if target.read_text(encoding="utf-8") == text:
+            print(f"SNAPSHOT VERIFIED: {target.name} matches the current output of {args.rules} ({len(rows)} rows)")
+            return 0
+        raise DevEvidenceError(f"{target.name} exists and differs from the current output of {args.rules}. "
+                               "A snapshot is never replaced. If the saved records changed, that is the cause; "
+                               "if the rule file changed, a frozen version was edited.")
+    target.write_text(text, encoding="utf-8")
+    print(f"SNAPSHOT WRITTEN: {target.name}, {len(rows)} rows, "
+          f"{sum(r['state'] in ASSERTING for r in rows)} asserted or mixed")
+    return 0
+
+
+def cmd_compare(args):
+    from pxenrich import rules
+    out = Path(args.out)
+    old_x, new_x = rules.extractor(args.old), rules.extractor(args.new)
+    rows = []
+    for saved, rec in verified_records(out):
+        old = {a.field: a for a in old_x(rec)}
+        new = {a.field: a for a in new_x(rec)}
+        for field in FIELDS:
+            o, n = old[field], new[field]
+            change = kind_of_change(label(o), label(n))
+            if change == "same" and (o.status, o.scope) != (n.status, n.scope):
+                change = "state_changed"
+            rows.append({"accession": saved["accession"], "repository": saved["repository"], "field": field,
+                         "old_version": args.old, "old_state": o.status.value, "old_value": o.value or "",
+                         "old_scope": o.scope.value, "new_version": args.new, "new_state": n.status.value,
+                         "new_value": n.value or "", "new_scope": n.scope.value, "change": change,
+                         "new_note": n.note or ""})
+    name = f"{args.old.replace(':', '_')}_vs_{args.new.replace(':', '_')}.tsv"
+    with open(out / name, "w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(rows[0]), delimiter="\t", lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+
+    print(f"{args.old} against {args.new} on {len(rows) // len(FIELDS)} saved records.")
+    print(f"\n{'field':18s} {'old asserts':>11s} {'new asserts':>11s} {'new':>5s} {'changed':>8s} {'withdrawn':>10s} {'state only':>11s}")
+    for field in FIELDS:
+        sub = [r for r in rows if r["field"] == field]
+        c = collections.Counter(r["change"] for r in sub)
+        print(f"{field:18s} {sum(r['old_state'] in ASSERTING for r in sub):11d} "
+              f"{sum(r['new_state'] in ASSERTING for r in sub):11d} {c['newly_asserted']:5d} "
+              f"{c['value_changed']:8d} {c['withdrawn']:10d} {c['state_changed']:11d}")
+    changed = [r for r in rows if r["change"] != "same"]
+    print(f"\nRows that differ: {len(changed)} of {len(rows)}")
+    for r in changed:
+        print(f"  {r['accession']} {r['field']:17s} {r['old_state']}:{r['old_value'] or '-'}  ->  {r['new_state']}:{r['new_value'] or '-'}")
+
+    held, total = curator_label_counts()
+    by_key = {(r["accession"], r["field"]): r for r in rows}
+    pairs = [k for k in total if k in by_key and k[1] in BENCHMARKED]
+    if pairs:
+        print(f"\nAgainst the curator labels, {len(pairs)} accession and field pairs, benchmarked fields only.")
+        print("A pair counts as holding a value when at least half of its curator labels do.")
+        print(f"{'':28s} {'curators hold a value':>22s} {'curators hold none':>19s}")
+        for which in ("old", "new"):
+            cells = collections.Counter()
+            for k in pairs:
+                engine = by_key[k][f"{which}_state"] in ASSERTING
+                cells[engine, held[k] * 2 >= total[k]] += 1
+            version = args.old if which == "old" else args.new
+            print(f"{version + ' asserts':28s} {cells[True, True]:22d} {cells[True, False]:19d}")
+            print(f"{version + ' silent':28s} {cells[False, True]:22d} {cells[False, False]:19d}")
+        print("These counts compare states only. They are not accuracy, because the labels are not adjudicated.")
+    print(f"\nWritten: {out / name}")
+    print("COMPARE OK")
+    return 0
 
 
 def cmd_run(args):
@@ -281,6 +411,15 @@ def main():
     p = sub.add_parser("run")
     p.add_argument("--out", default=str(HERE))
     p.set_defaults(func=cmd_run)
+    p = sub.add_parser("snapshot")
+    p.add_argument("--out", default=str(HERE))
+    p.add_argument("--rules", default="rule:v0.1", help="rule version to record")
+    p.set_defaults(func=cmd_snapshot)
+    p = sub.add_parser("compare")
+    p.add_argument("--out", default=str(HERE))
+    p.add_argument("--old", default="rule:v0.1")
+    p.add_argument("--new", default="rule:v0.2")
+    p.set_defaults(func=cmd_compare)
     args = parser.parse_args()
     try:
         return args.func(args)
