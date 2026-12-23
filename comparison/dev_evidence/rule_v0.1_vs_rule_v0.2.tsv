@@ -1,0 +1,465 @@
+accession	repository	field	old_version	old_state	old_value	old_scope	new_version	new_state	new_value	new_scope	change	new_note
+PXD007721	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD007721	PRIDE	organism_context	rule:v0.1	asserted	animal model (mouse)	dataset	rule:v0.2	asserted	animal model (mouse)	dataset	same	Animal-model study: informative for biology, not direct evidence in humans.
+PXD007721	PRIDE	sample_type	rule:v0.1	asserted	plasma; cell line / in vitro (extracellular-vesicle fraction)	dataset	rule:v0.2	asserted	cell line / in vitro (extracellular-vesicle fraction)	dataset	value_changed	
+PXD007721	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD007721	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD007721	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD007721	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD007721	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD023666	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD023666	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	dataset	rule:v0.2	asserted	human (sample source not detailed)	dataset	same	
+PXD023666	PRIDE	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD023666	PRIDE	subtype	rule:v0.1	asserted	triple-negative (TNBC)	dataset	rule:v0.2	asserted	triple-negative (TNBC)	dataset	same	
+PXD023666	PRIDE	er_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD023666	PRIDE	pr_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD023666	PRIDE	her2_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD023666	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD024190	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD024190	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	dataset	rule:v0.2	asserted	human (sample source not detailed)	dataset	same	
+PXD024190	PRIDE	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD024190	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD024190	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD024190	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD024190	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD024190	PRIDE	treatment_context	rule:v0.1	asserted	therapy resistance / persistence	dataset	rule:v0.2	asserted	therapy resistance / persistence	dataset	same	
+PXD030965	jPOST	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD030965	jPOST	organism_context	rule:v0.1	asserted	human — patient-derived and cell-line components	dataset	rule:v0.2	asserted	human — patient-derived and cell-line components	dataset	same	Both patient material and established cell lines are mentioned.
+PXD030965	jPOST	sample_type	rule:v0.1	asserted	tumor / clinical tissue; cell line / in vitro	dataset	rule:v0.2	asserted	tumor / clinical tissue; cell line / in vitro	dataset	same	
+PXD030965	jPOST	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD030965	jPOST	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD030965	jPOST	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD030965	jPOST	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD030965	jPOST	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD033361	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD033361	PRIDE	organism_context	rule:v0.1	asserted	human — patient-derived samples	dataset	rule:v0.2	asserted	human — patient-derived samples	dataset	same	
+PXD033361	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro (extracellular-vesicle fraction)	dataset	rule:v0.2	asserted	cell line / in vitro (extracellular-vesicle fraction)	dataset	same	
+PXD033361	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD033361	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD033361	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD033361	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD033361	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD037256	PRIDE	disease_context	rule:v0.1	abstained		study_focus	rule:v0.2	abstained		study_focus	same	'breast cancer' appears only in submitter keywords, not in the title or description. The study may be related to breast-cancer biology without being a breast-cancer study; not confidently labeled.
+PXD037256	PRIDE	organism_context	rule:v0.1	asserted	human cell line (in vitro)	dataset	rule:v0.2	asserted	human cell line (in vitro)	dataset	same	Human-derived but an established cell line, not patient tissue; findings may not transfer directly to patients.
+PXD037256	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro; serum	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	value_changed	
+PXD037256	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD037256	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD037256	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD037256	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD037256	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD040482	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD040482	PRIDE	organism_context	rule:v0.1	asserted	human cell line (in vitro)	dataset	rule:v0.2	asserted	human cell line (in vitro)	dataset	same	Human-derived but an established cell line, not patient tissue; findings may not transfer directly to patients.
+PXD040482	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	same	
+PXD040482	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD040482	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD040482	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD040482	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD040482	PRIDE	treatment_context	rule:v0.1	asserted	drug / treatment exposure	dataset	rule:v0.2	asserted	drug / treatment exposure	dataset	same	
+PXD042941	PRIDE	disease_context	rule:v0.1	abstained		study_focus	rule:v0.2	abstained		study_focus	same	'breast cancer' appears only in submitter keywords, not in the title or description. The study may be related to breast-cancer biology without being a breast-cancer study; not confidently labeled.
+PXD042941	PRIDE	organism_context	rule:v0.1	asserted	human — patient-derived samples	dataset	rule:v0.2	asserted	human — patient-derived samples	dataset	same	
+PXD042941	PRIDE	sample_type	rule:v0.1	asserted	patient-derived xenograft (PDX); organoid / tumoroid	dataset	rule:v0.2	asserted	patient-derived xenograft (PDX); organoid / tumoroid	dataset	same	
+PXD042941	PRIDE	subtype	rule:v0.1	asserted	triple-negative (TNBC)	dataset	rule:v0.2	abstained		study_focus	withdrawn	A subtype term appears only in submitter keywords, not in the title or description. Keywords alone are not enough to assert a subtype.
+PXD042941	PRIDE	er_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	abstained		study_focus	withdrawn	A triple-negative term appears only in submitter keywords. That is not enough to infer receptor status.
+PXD042941	PRIDE	pr_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	abstained		study_focus	withdrawn	A triple-negative term appears only in submitter keywords. That is not enough to infer receptor status.
+PXD042941	PRIDE	her2_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	abstained		study_focus	withdrawn	A triple-negative term appears only in submitter keywords. That is not enough to infer receptor status.
+PXD042941	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD042971	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD042971	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	dataset	rule:v0.2	asserted	human (sample source not detailed)	dataset	same	
+PXD042971	PRIDE	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD042971	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD042971	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD042971	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD042971	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD042971	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD045048	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD045048	PRIDE	organism_context	rule:v0.1	asserted	animal model (mouse)	dataset	rule:v0.2	asserted	animal model (mouse)	dataset	same	Animal-model study: informative for biology, not direct evidence in humans.
+PXD045048	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	same	
+PXD045048	PRIDE	subtype	rule:v0.1	asserted	triple-negative (TNBC)	dataset	rule:v0.2	asserted	triple-negative (TNBC)	dataset	same	
+PXD045048	PRIDE	er_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD045048	PRIDE	pr_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD045048	PRIDE	her2_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD045048	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD045257	PRIDE	disease_context	rule:v0.1	abstained		study_focus	rule:v0.2	abstained		study_focus	same	'breast cancer' appears only in submitter keywords, not in the title or description. The study may be related to breast-cancer biology without being a breast-cancer study; not confidently labeled.
+PXD045257	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	dataset	rule:v0.2	asserted	human (sample source not detailed)	dataset	same	
+PXD045257	PRIDE	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD045257	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD045257	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD045257	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD045257	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD045257	PRIDE	treatment_context	rule:v0.1	asserted	drug / treatment exposure	dataset	rule:v0.2	asserted	drug / treatment exposure	dataset	same	
+PXD046327	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD046327	PRIDE	organism_context	rule:v0.1	asserted	human cell line (in vitro)	dataset	rule:v0.2	asserted	human cell line (in vitro)	dataset	same	Human-derived but an established cell line, not patient tissue; findings may not transfer directly to patients.
+PXD046327	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	same	
+PXD046327	PRIDE	subtype	rule:v0.1	asserted	triple-negative (TNBC)	dataset	rule:v0.2	asserted	triple-negative (TNBC)	dataset	same	
+PXD046327	PRIDE	er_status	rule:v0.1	abstained		study_focus	rule:v0.2	asserted	negative	dataset	newly_asserted	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD046327	PRIDE	pr_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD046327	PRIDE	her2_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD046327	PRIDE	treatment_context	rule:v0.1	asserted	drug / treatment exposure	dataset	rule:v0.2	asserted	drug / treatment exposure	dataset	same	
+PXD046353	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD046353	PRIDE	organism_context	rule:v0.1	asserted	human cell line (in vitro)	dataset	rule:v0.2	asserted	human cell line (in vitro)	dataset	same	Human-derived but an established cell line, not patient tissue; findings may not transfer directly to patients.
+PXD046353	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	same	
+PXD046353	PRIDE	subtype	rule:v0.1	asserted	triple-negative (TNBC)	dataset	rule:v0.2	asserted	triple-negative (TNBC)	dataset	same	
+PXD046353	PRIDE	er_status	rule:v0.1	abstained		study_focus	rule:v0.2	asserted	negative	dataset	newly_asserted	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD046353	PRIDE	pr_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD046353	PRIDE	her2_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD046353	PRIDE	treatment_context	rule:v0.1	asserted	drug / treatment exposure	dataset	rule:v0.2	asserted	drug / treatment exposure	dataset	same	
+PXD046652	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD046652	PRIDE	organism_context	rule:v0.1	asserted	human — patient-derived and cell-line components	dataset	rule:v0.2	asserted	human — patient-derived and cell-line components	dataset	same	Both patient material and established cell lines are mentioned.
+PXD046652	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	same	
+PXD046652	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD046652	PRIDE	er_status	rule:v0.1	asserted	positive	dataset	rule:v0.2	asserted	positive	dataset	same	
+PXD046652	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD046652	PRIDE	her2_status	rule:v0.1	abstained		study_focus	rule:v0.2	abstained		study_focus	same	The study involves HER2 as a subject of investigation, but the metadata does not state the cohort's receptor status. Studying a receptor is not the same as the samples being receptor-positive or -negative.
+PXD046652	PRIDE	treatment_context	rule:v0.1	asserted	therapy resistance / persistence	dataset	rule:v0.2	asserted	therapy resistance / persistence	dataset	same	
+PXD046841	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD046841	PRIDE	organism_context	rule:v0.1	asserted	human cell line (in vitro)	dataset	rule:v0.2	asserted	human cell line (in vitro)	dataset	same	Human-derived but an established cell line, not patient tissue; findings may not transfer directly to patients.
+PXD046841	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	same	
+PXD046841	PRIDE	subtype	rule:v0.1	mixed		dataset	rule:v0.2	mixed		dataset	same	The cohort spans several subtype groups; no single subtype label applies.
+PXD046841	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD046841	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD046841	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD046841	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD047189	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD047189	PRIDE	organism_context	rule:v0.1	asserted	human — patient-derived samples	dataset	rule:v0.2	asserted	human — patient-derived samples	dataset	same	
+PXD047189	PRIDE	sample_type	rule:v0.1	asserted	tumor / clinical tissue; cell line / in vitro	dataset	rule:v0.2	asserted	tumor / clinical tissue; cell line / in vitro	dataset	same	
+PXD047189	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD047189	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD047189	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD047189	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD047189	PRIDE	treatment_context	rule:v0.1	asserted	therapy resistance / persistence	dataset	rule:v0.2	asserted	therapy resistance / persistence	dataset	same	
+PXD047557	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD047557	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	dataset	rule:v0.2	asserted	human (sample source not detailed)	dataset	same	
+PXD047557	PRIDE	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD047557	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD047557	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD047557	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD047557	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD047557	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD048125	iProX	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD048125	iProX	organism_context	rule:v0.1	asserted	animal model (mouse)	dataset	rule:v0.2	asserted	animal model (mouse)	dataset	same	Animal-model study: informative for biology, not direct evidence in humans.
+PXD048125	iProX	sample_type	rule:v0.1	asserted	cell line / in vitro (extracellular-vesicle fraction)	dataset	rule:v0.2	asserted	cell line / in vitro (extracellular-vesicle fraction)	dataset	same	
+PXD048125	iProX	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD048125	iProX	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD048125	iProX	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD048125	iProX	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD048125	iProX	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD048700	MassIVE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD048700	MassIVE	organism_context	rule:v0.1	asserted	human — patient-derived samples	dataset	rule:v0.2	asserted	human — patient-derived samples	dataset	same	
+PXD048700	MassIVE	sample_type	rule:v0.1	asserted	patient-derived xenograft (PDX)	dataset	rule:v0.2	asserted	patient-derived xenograft (PDX)	dataset	same	
+PXD048700	MassIVE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD048700	MassIVE	er_status	rule:v0.1	asserted	positive	dataset	rule:v0.2	asserted	positive	dataset	same	
+PXD048700	MassIVE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD048700	MassIVE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD048700	MassIVE	treatment_context	rule:v0.1	asserted	pre/post treatment comparison	dataset	rule:v0.2	asserted	pre/post treatment comparison	dataset	same	
+PXD050584	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD050584	PRIDE	organism_context	rule:v0.1	mixed	mixed: human and animal model	dataset	rule:v0.2	mixed	mixed: human and animal model	dataset	same	Contains both human and animal-model material; interpret per-sample.
+PXD050584	PRIDE	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD050584	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD050584	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD050584	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD050584	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD050584	PRIDE	treatment_context	rule:v0.1	asserted	therapy resistance / persistence	dataset	rule:v0.2	asserted	therapy resistance / persistence	dataset	same	
+PXD051176	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD051176	PRIDE	organism_context	rule:v0.1	asserted	animal model (mouse)	dataset	rule:v0.2	asserted	animal model (mouse)	dataset	same	Animal-model study: informative for biology, not direct evidence in humans.
+PXD051176	PRIDE	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD051176	PRIDE	subtype	rule:v0.1	asserted	triple-negative (TNBC)	dataset	rule:v0.2	asserted	triple-negative (TNBC)	dataset	same	
+PXD051176	PRIDE	er_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD051176	PRIDE	pr_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD051176	PRIDE	her2_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD051176	PRIDE	treatment_context	rule:v0.1	asserted	pre/post treatment comparison	dataset	rule:v0.2	asserted	pre/post treatment comparison	dataset	same	
+PXD052819	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD052819	PRIDE	organism_context	rule:v0.1	asserted	human — patient-derived samples	dataset	rule:v0.2	asserted	human — patient-derived samples	dataset	same	
+PXD052819	PRIDE	sample_type	rule:v0.1	asserted	plasma	dataset	rule:v0.2	unknown		dataset	withdrawn	No sample-type terms found in available metadata.
+PXD052819	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD052819	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD052819	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD052819	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD052819	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD053158	iProX	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD053158	iProX	organism_context	rule:v0.1	mixed	mixed: human and animal model	dataset	rule:v0.2	mixed	mixed: human and animal model	dataset	same	Contains both human and animal-model material; interpret per-sample.
+PXD053158	iProX	sample_type	rule:v0.1	asserted	extracellular vesicles (extracellular-vesicle fraction)	dataset	rule:v0.2	asserted	extracellular vesicles (extracellular-vesicle fraction)	dataset	same	
+PXD053158	iProX	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD053158	iProX	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD053158	iProX	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD053158	iProX	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD053158	iProX	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD053369	MassIVE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD053369	MassIVE	organism_context	rule:v0.1	asserted	human cell line (in vitro)	dataset	rule:v0.2	asserted	human cell line (in vitro)	dataset	same	Human-derived but an established cell line, not patient tissue; findings may not transfer directly to patients.
+PXD053369	MassIVE	sample_type	rule:v0.1	asserted	cell line / in vitro	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	same	
+PXD053369	MassIVE	subtype	rule:v0.1	asserted	triple-negative (TNBC)	dataset	rule:v0.2	asserted	triple-negative (TNBC)	dataset	same	
+PXD053369	MassIVE	er_status	rule:v0.1	asserted	positive	dataset	rule:v0.2	asserted	positive	dataset	same	
+PXD053369	MassIVE	pr_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD053369	MassIVE	her2_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD053369	MassIVE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD053436	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD053436	PRIDE	organism_context	rule:v0.1	asserted	animal model (mouse)	dataset	rule:v0.2	asserted	animal model (mouse)	dataset	same	Animal-model study: informative for biology, not direct evidence in humans.
+PXD053436	PRIDE	sample_type	rule:v0.1	asserted	blood / immune cells; cell line / in vitro (extracellular-vesicle fraction)	dataset	rule:v0.2	asserted	cell line / in vitro (extracellular-vesicle fraction)	dataset	value_changed	
+PXD053436	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD053436	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD053436	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD053436	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD053436	PRIDE	treatment_context	rule:v0.1	asserted	drug / treatment exposure	dataset	rule:v0.2	asserted	drug / treatment exposure	dataset	same	
+PXD053787	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD053787	PRIDE	organism_context	rule:v0.1	asserted	human — patient-derived samples	dataset	rule:v0.2	asserted	human — patient-derived samples	dataset	same	
+PXD053787	PRIDE	sample_type	rule:v0.1	asserted	blood / immune cells; tumor / clinical tissue; cell line / in vitro	dataset	rule:v0.2	asserted	blood / immune cells; tumor / clinical tissue; cell line / in vitro	dataset	same	
+PXD053787	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD053787	PRIDE	er_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	
+PXD053787	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD053787	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD053787	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD054085	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD054085	PRIDE	organism_context	rule:v0.1	asserted	animal model (mouse)	dataset	rule:v0.2	asserted	animal model (mouse)	dataset	same	Animal-model study: informative for biology, not direct evidence in humans.
+PXD054085	PRIDE	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD054085	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD054085	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD054085	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD054085	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD054085	PRIDE	treatment_context	rule:v0.1	asserted	drug / treatment exposure	dataset	rule:v0.2	asserted	drug / treatment exposure	dataset	same	
+PXD054102	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD054102	PRIDE	organism_context	rule:v0.1	asserted	animal model (mouse)	dataset	rule:v0.2	asserted	animal model (mouse)	dataset	same	Animal-model study: informative for biology, not direct evidence in humans.
+PXD054102	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	same	
+PXD054102	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD054102	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD054102	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD054102	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD054102	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD055422	iProX	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD055422	iProX	organism_context	rule:v0.1	asserted	human (sample source not detailed)	dataset	rule:v0.2	asserted	human (sample source not detailed)	dataset	same	
+PXD055422	iProX	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD055422	iProX	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD055422	iProX	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD055422	iProX	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD055422	iProX	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD055422	iProX	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD056499	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD056499	PRIDE	organism_context	rule:v0.1	asserted	human — patient-derived samples	dataset	rule:v0.2	asserted	human — patient-derived samples	dataset	same	
+PXD056499	PRIDE	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD056499	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD056499	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD056499	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD056499	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD056499	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD058365	jPOST	disease_context	rule:v0.1	abstained		study_focus	rule:v0.2	abstained		study_focus	same	'breast cancer' appears only in submitter keywords, not in the title or description. The study may be related to breast-cancer biology without being a breast-cancer study; not confidently labeled.
+PXD058365	jPOST	organism_context	rule:v0.1	asserted	human cell line (in vitro)	dataset	rule:v0.2	asserted	human cell line (in vitro)	dataset	same	Human-derived but an established cell line, not patient tissue; findings may not transfer directly to patients.
+PXD058365	jPOST	sample_type	rule:v0.1	asserted	cell line / in vitro	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	same	
+PXD058365	jPOST	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD058365	jPOST	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD058365	jPOST	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD058365	jPOST	her2_status	rule:v0.1	abstained		study_focus	rule:v0.2	abstained		study_focus	same	The study involves HER2 as a subject of investigation, but the metadata does not state the cohort's receptor status. Studying a receptor is not the same as the samples being receptor-positive or -negative.
+PXD058365	jPOST	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD059147	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD059147	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	dataset	rule:v0.2	asserted	human (sample source not detailed)	dataset	same	
+PXD059147	PRIDE	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD059147	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD059147	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD059147	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD059147	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD059147	PRIDE	treatment_context	rule:v0.1	asserted	drug / treatment exposure	dataset	rule:v0.2	asserted	drug / treatment exposure	dataset	same	
+PXD059164	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD059164	PRIDE	organism_context	rule:v0.1	asserted	animal model (mouse)	dataset	rule:v0.2	asserted	animal model (mouse)	dataset	same	Animal-model study: informative for biology, not direct evidence in humans.
+PXD059164	PRIDE	sample_type	rule:v0.1	asserted	tumor / clinical tissue; cell line / in vitro	dataset	rule:v0.2	asserted	tumor / clinical tissue	dataset	value_changed	
+PXD059164	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD059164	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD059164	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD059164	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD059164	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD059789	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD059789	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	dataset	rule:v0.2	asserted	human (sample source not detailed)	dataset	same	
+PXD059789	PRIDE	sample_type	rule:v0.1	asserted	extracellular vesicles (extracellular-vesicle fraction)	dataset	rule:v0.2	asserted	extracellular vesicles (extracellular-vesicle fraction)	dataset	same	
+PXD059789	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD059789	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD059789	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD059789	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD059789	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD059920	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD059920	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	dataset	rule:v0.2	asserted	human (sample source not detailed)	dataset	same	
+PXD059920	PRIDE	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD059920	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD059920	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD059920	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD059920	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD059920	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD060185	iProX	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD060185	iProX	organism_context	rule:v0.1	asserted	human cell line (in vitro)	dataset	rule:v0.2	asserted	human cell line (in vitro)	dataset	same	Human-derived but an established cell line, not patient tissue; findings may not transfer directly to patients.
+PXD060185	iProX	sample_type	rule:v0.1	asserted	cell line / in vitro	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	same	
+PXD060185	iProX	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD060185	iProX	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD060185	iProX	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD060185	iProX	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD060185	iProX	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD060651	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD060651	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	dataset	rule:v0.2	asserted	human (sample source not detailed)	dataset	same	
+PXD060651	PRIDE	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD060651	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD060651	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD060651	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD060651	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD060651	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD060684	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD060684	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	dataset	rule:v0.2	asserted	human (sample source not detailed)	dataset	same	
+PXD060684	PRIDE	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD060684	PRIDE	subtype	rule:v0.1	mixed		dataset	rule:v0.2	mixed		dataset	same	The cohort spans several subtype groups; no single subtype label applies.
+PXD060684	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD060684	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD060684	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD060684	PRIDE	treatment_context	rule:v0.1	asserted	drug / treatment exposure	dataset	rule:v0.2	asserted	drug / treatment exposure	dataset	same	
+PXD060831	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD060831	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	dataset	rule:v0.2	asserted	human (sample source not detailed)	dataset	same	
+PXD060831	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	same	
+PXD060831	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD060831	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD060831	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD060831	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD060831	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD061628	iProX	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD061628	iProX	organism_context	rule:v0.1	asserted	human — patient-derived samples	dataset	rule:v0.2	asserted	human — patient-derived samples	dataset	same	
+PXD061628	iProX	sample_type	rule:v0.1	asserted	tumor / clinical tissue	dataset	rule:v0.2	asserted	tumor / clinical tissue	dataset	same	
+PXD061628	iProX	subtype	rule:v0.1	asserted	triple-negative (TNBC)	dataset	rule:v0.2	asserted	triple-negative (TNBC)	dataset	same	
+PXD061628	iProX	er_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD061628	iProX	pr_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD061628	iProX	her2_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	Derived: triple-negative = ER-, PR-, HER2- by definition.
+PXD061628	iProX	treatment_context	rule:v0.1	asserted	drug / treatment exposure	dataset	rule:v0.2	asserted	drug / treatment exposure	dataset	same	
+PXD062004	iProX	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD062004	iProX	organism_context	rule:v0.1	asserted	human — patient-derived samples	dataset	rule:v0.2	asserted	human — patient-derived samples	dataset	same	
+PXD062004	iProX	sample_type	rule:v0.1	asserted	tumor / clinical tissue	dataset	rule:v0.2	asserted	tumor / clinical tissue	dataset	same	
+PXD062004	iProX	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD062004	iProX	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD062004	iProX	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD062004	iProX	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD062004	iProX	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD062164	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD062164	PRIDE	organism_context	rule:v0.1	asserted	human — patient-derived samples	dataset	rule:v0.2	asserted	human — patient-derived samples	dataset	same	
+PXD062164	PRIDE	sample_type	rule:v0.1	asserted	plasma (extracellular-vesicle fraction)	dataset	rule:v0.2	asserted	plasma (extracellular-vesicle fraction)	dataset	same	
+PXD062164	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD062164	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD062164	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD062164	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD062164	PRIDE	treatment_context	rule:v0.1	asserted	drug / treatment exposure	dataset	rule:v0.2	asserted	drug / treatment exposure	dataset	same	
+PXD062508	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD062508	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	dataset	rule:v0.2	asserted	human (sample source not detailed)	dataset	same	
+PXD062508	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	same	
+PXD062508	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD062508	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD062508	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD062508	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD062508	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD062859	PRIDE	disease_context	rule:v0.1	abstained		study_focus	rule:v0.2	abstained		study_focus	same	'breast cancer' appears only in submitter keywords, not in the title or description. The study may be related to breast-cancer biology without being a breast-cancer study; not confidently labeled.
+PXD062859	PRIDE	organism_context	rule:v0.1	asserted	human cell line (in vitro)	dataset	rule:v0.2	asserted	human cell line (in vitro)	dataset	same	Human-derived but an established cell line, not patient tissue; findings may not transfer directly to patients.
+PXD062859	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	same	
+PXD062859	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD062859	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD062859	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD062859	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD062859	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD063930	MassIVE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD063930	MassIVE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	dataset	rule:v0.2	asserted	human (sample source not detailed)	dataset	same	
+PXD063930	MassIVE	sample_type	rule:v0.1	asserted	tumor / clinical tissue	dataset	rule:v0.2	asserted	tumor / clinical tissue	dataset	same	
+PXD063930	MassIVE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD063930	MassIVE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD063930	MassIVE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD063930	MassIVE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD063930	MassIVE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD064572	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD064572	PRIDE	organism_context	rule:v0.1	asserted	human — patient-derived and cell-line components	dataset	rule:v0.2	asserted	human — patient-derived and cell-line components	dataset	same	Both patient material and established cell lines are mentioned.
+PXD064572	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	same	
+PXD064572	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD064572	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD064572	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD064572	PRIDE	her2_status	rule:v0.1	asserted	negative	dataset	rule:v0.2	asserted	negative	dataset	same	
+PXD064572	PRIDE	treatment_context	rule:v0.1	asserted	therapy resistance / persistence	dataset	rule:v0.2	asserted	therapy resistance / persistence	dataset	same	
+PXD065221	PRIDE	disease_context	rule:v0.1	abstained		study_focus	rule:v0.2	abstained		study_focus	same	'breast cancer' appears only in submitter keywords, not in the title or description. The study may be related to breast-cancer biology without being a breast-cancer study; not confidently labeled.
+PXD065221	PRIDE	organism_context	rule:v0.1	asserted	animal model (mouse)	dataset	rule:v0.2	asserted	animal model (mouse)	dataset	same	Animal-model study: informative for biology, not direct evidence in humans.
+PXD065221	PRIDE	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD065221	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD065221	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD065221	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD065221	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD065221	PRIDE	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD065898	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD065898	PRIDE	organism_context	rule:v0.1	asserted	human — patient-derived samples	dataset	rule:v0.2	asserted	human — patient-derived samples	dataset	same	
+PXD065898	PRIDE	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD065898	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD065898	PRIDE	er_status	rule:v0.1	asserted	positive	dataset	rule:v0.2	asserted	positive	dataset	same	
+PXD065898	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD065898	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD065898	PRIDE	treatment_context	rule:v0.1	asserted	therapy resistance / persistence	dataset	rule:v0.2	asserted	therapy resistance / persistence	dataset	same	
+PXD066045	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD066045	PRIDE	organism_context	rule:v0.1	asserted	human — patient-derived samples	dataset	rule:v0.2	asserted	human — patient-derived samples	dataset	same	
+PXD066045	PRIDE	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD066045	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD066045	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD066045	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD066045	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD066045	PRIDE	treatment_context	rule:v0.1	asserted	drug / treatment exposure	dataset	rule:v0.2	asserted	drug / treatment exposure	dataset	same	
+PXD066103	jPOST	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD066103	jPOST	organism_context	rule:v0.1	asserted	human (sample source not detailed)	dataset	rule:v0.2	asserted	human (sample source not detailed)	dataset	same	
+PXD066103	jPOST	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD066103	jPOST	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD066103	jPOST	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD066103	jPOST	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD066103	jPOST	her2_status	rule:v0.1	abstained		study_focus	rule:v0.2	abstained		study_focus	same	The study involves HER2 as a subject of investigation, but the metadata does not state the cohort's receptor status. Studying a receptor is not the same as the samples being receptor-positive or -negative.
+PXD066103	jPOST	treatment_context	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No treatment or therapy-response terms found.
+PXD066377	iProX	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD066377	iProX	organism_context	rule:v0.1	asserted	human (sample source not detailed)	dataset	rule:v0.2	asserted	human (sample source not detailed)	dataset	same	
+PXD066377	iProX	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD066377	iProX	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD066377	iProX	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD066377	iProX	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD066377	iProX	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD066377	iProX	treatment_context	rule:v0.1	asserted	drug / treatment exposure	dataset	rule:v0.2	asserted	drug / treatment exposure	dataset	same	
+PXD067744	MassIVE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD067744	MassIVE	organism_context	rule:v0.1	asserted	animal model (mouse)	dataset	rule:v0.2	asserted	animal model (mouse)	dataset	same	Animal-model study: informative for biology, not direct evidence in humans.
+PXD067744	MassIVE	sample_type	rule:v0.1	asserted	cell line / in vitro	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	same	
+PXD067744	MassIVE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD067744	MassIVE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD067744	MassIVE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD067744	MassIVE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD067744	MassIVE	treatment_context	rule:v0.1	asserted	drug / treatment exposure	dataset	rule:v0.2	asserted	drug / treatment exposure	dataset	same	
+PXD067936	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD067936	PRIDE	organism_context	rule:v0.1	asserted	human — patient-derived samples	dataset	rule:v0.2	asserted	human — patient-derived samples	dataset	same	
+PXD067936	PRIDE	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD067936	PRIDE	subtype	rule:v0.1	asserted	luminal A	dataset	rule:v0.2	asserted	luminal A	dataset	same	
+PXD067936	PRIDE	er_status	rule:v0.1	asserted	positive	dataset	rule:v0.2	asserted	positive	dataset	same	
+PXD067936	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD067936	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD067936	PRIDE	treatment_context	rule:v0.1	asserted	therapy resistance / persistence	dataset	rule:v0.2	asserted	therapy resistance / persistence	dataset	same	
+PXD068299	iProX	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD068299	iProX	organism_context	rule:v0.1	asserted	human cell line (in vitro)	dataset	rule:v0.2	asserted	human cell line (in vitro)	dataset	same	Human-derived but an established cell line, not patient tissue; findings may not transfer directly to patients.
+PXD068299	iProX	sample_type	rule:v0.1	asserted	cell line / in vitro	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	same	
+PXD068299	iProX	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD068299	iProX	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD068299	iProX	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD068299	iProX	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD068299	iProX	treatment_context	rule:v0.1	asserted	drug / treatment exposure	dataset	rule:v0.2	asserted	drug / treatment exposure	dataset	same	
+PXD069792	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD069792	PRIDE	organism_context	rule:v0.1	asserted	human — patient-derived samples	dataset	rule:v0.2	asserted	human — patient-derived samples	dataset	same	
+PXD069792	PRIDE	sample_type	rule:v0.1	asserted	organoid / tumoroid; tumor / clinical tissue	dataset	rule:v0.2	asserted	organoid / tumoroid; tumor / clinical tissue	dataset	same	
+PXD069792	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD069792	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD069792	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD069792	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD069792	PRIDE	treatment_context	rule:v0.1	asserted	therapy resistance / persistence	dataset	rule:v0.2	asserted	therapy resistance / persistence	dataset	same	
+PXD073739	iProX	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD073739	iProX	organism_context	rule:v0.1	asserted	human — patient-derived samples	dataset	rule:v0.2	asserted	human — patient-derived samples	dataset	same	
+PXD073739	iProX	sample_type	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No sample-type terms found in available metadata.
+PXD073739	iProX	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD073739	iProX	er_status	rule:v0.1	asserted	positive	dataset	rule:v0.2	asserted	positive	dataset	same	
+PXD073739	iProX	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD073739	iProX	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD073739	iProX	treatment_context	rule:v0.1	asserted	therapy resistance / persistence	dataset	rule:v0.2	asserted	therapy resistance / persistence	dataset	same	
+PXD073763	PRIDE	disease_context	rule:v0.1	abstained		study_focus	rule:v0.2	abstained		study_focus	same	'breast cancer' appears only in submitter keywords, not in the title or description. The study may be related to breast-cancer biology without being a breast-cancer study; not confidently labeled.
+PXD073763	PRIDE	organism_context	rule:v0.1	asserted	human cell line (in vitro)	dataset	rule:v0.2	asserted	human cell line (in vitro)	dataset	same	Human-derived but an established cell line, not patient tissue; findings may not transfer directly to patients.
+PXD073763	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	same	
+PXD073763	PRIDE	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD073763	PRIDE	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD073763	PRIDE	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD073763	PRIDE	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD073763	PRIDE	treatment_context	rule:v0.1	asserted	therapy resistance / persistence	dataset	rule:v0.2	asserted	therapy resistance / persistence	dataset	same	
+PXD074021	iProX	disease_context	rule:v0.1	asserted	breast cancer	dataset	rule:v0.2	asserted	breast cancer	dataset	same	
+PXD074021	iProX	organism_context	rule:v0.1	asserted	human cell line (in vitro)	dataset	rule:v0.2	asserted	human cell line (in vitro)	dataset	same	Human-derived but an established cell line, not patient tissue; findings may not transfer directly to patients.
+PXD074021	iProX	sample_type	rule:v0.1	asserted	cell line / in vitro	dataset	rule:v0.2	asserted	cell line / in vitro	dataset	same	
+PXD074021	iProX	subtype	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No subtype terms found in title, description, or keywords.
+PXD074021	iProX	er_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD074021	iProX	pr_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD074021	iProX	her2_status	rule:v0.1	unknown		dataset	rule:v0.2	unknown		dataset	same	No receptor-status statement found in available metadata.
+PXD074021	iProX	treatment_context	rule:v0.1	asserted	therapy resistance / persistence	dataset	rule:v0.2	asserted	therapy resistance / persistence	dataset	same	
