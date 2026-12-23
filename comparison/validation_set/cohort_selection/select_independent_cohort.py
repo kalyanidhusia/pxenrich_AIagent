@@ -79,6 +79,19 @@ def read_tsv(path, required):
     return rows
 
 
+def no_duplicates(path, rows):
+    """A table that lists an accession twice is ambiguous, and a dictionary would keep only the last row."""
+    seen, twice = set(), []
+    for r in rows:
+        acc = r["accession"].strip()
+        if acc and acc in seen:
+            twice.append(acc)
+        seen.add(acc)
+    if twice:
+        raise SelectionError(f"{path} lists these accessions more than once: " + ", ".join(sorted(set(twice))[:10]))
+    return rows
+
+
 def accessions_in(path):
     return [r["accession"].strip() for r in read_tsv(path, ["accession"]) if r["accession"].strip()]
 
@@ -277,10 +290,12 @@ def main():
                                      REPO / "data" / "seed" / "seed_datasets.json")
         decisions = {r["accession"].strip(): {"final_eligibility": r["final_eligibility"].strip(),
                                               "exclusion_reason": r["exclusion_reason"].strip()}
-                     for r in read_tsv(args.decisions, ["accession", "final_eligibility", "exclusion_reason"])
+                     for r in no_duplicates(args.decisions, read_tsv(
+                         args.decisions, ["accession", "final_eligibility", "exclusion_reason"]))
                      if r["accession"].strip()}
         classes = {r["accession"].strip(): r["specimen_class"].strip()
-                   for r in read_tsv(args.classes, ["accession", "specimen_class"]) if r["accession"].strip()}
+                   for r in no_duplicates(args.classes, read_tsv(args.classes, ["accession", "specimen_class"]))
+                   if r["accession"].strip()}
         cohort, reserve, report = select(queue, decisions, classes, excluded, cfg)
     except SelectionError as exc:
         print("STOPPED: " + str(exc), file=sys.stderr)

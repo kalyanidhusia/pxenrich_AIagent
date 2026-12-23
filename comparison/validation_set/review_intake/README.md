@@ -21,6 +21,10 @@ It also writes `SUBMISSION_COMMITMENT.md` in this folder. Commit it the same day
 
 If a file has not arrived, add `--allow-missing`. A file that fails validation always stops the intake.
 
+A frozen file is never replaced. Running `freeze` again only checks every file against its recorded checksum and rewrites nothing. If a frozen file has changed or is missing, the tool stops, so please keep any correction a student sends under a new name outside the `submissions` folder and record it as a deviation.
+
+When a missing file arrives later, save it in `submissions` and run the step with `--add-late-files`. The new file is recorded with its own date in `intake/FREEZE_LOG.tsv` and in the public note. Rows for new accessions are added to your worksheet, and your existing entries are kept. If a late file changes the student votes on a row you had already adjudicated, that row receives a `RECHECK` note. A late file cannot be added after the expert's cases have been drawn.
+
 ## Step 2. Adjudicate in the worksheet
 
 Open `intake/eligibility_adjudication_WORKSHEET.tsv`. The first eight columns summarize what the students returned, including their votes and their reason codes. Fill in the remaining columns for every row. The evidence the students quoted is in `intake/evidence_digest.md`.
@@ -62,7 +66,7 @@ python comparison/validation_set/review_intake/intake_reviews.py export \
 python comparison/validation_set/cohort_selection/select_independent_cohort.py
 ```
 
-The export checks every row against the rules above and stops with a list if any row breaks one. It then writes the adjudicated decisions to `eligibility_decisions.tsv`, the specimen classes to `cohort_selection/specimen_class.tsv`, and `ADJUDICATION_SUMMARY.md` in this folder. The summary gives the counts the manuscript needs, including how many agreed cases the expert overturned, with an exact 95% interval.
+The export runs only after the expert's cases have been drawn, because the protocol sends agreed cases to the expert even when there is no disagreement. The draw and the export both check the frozen files against their checksums first. The export then checks every row against the rules above and stops with a list if any row breaks one. It then writes the adjudicated decisions to `eligibility_decisions.tsv`, the specimen classes to `cohort_selection/specimen_class.tsv`, and `ADJUDICATION_SUMMARY.md` in this folder. The summary gives the counts the manuscript needs, including how many agreed cases the expert overturned, with an exact 95% interval.
 
 ## Tests
 

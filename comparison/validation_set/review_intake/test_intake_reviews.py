@@ -194,5 +194,68 @@ class ExpertSampleTests(unittest.TestCase):
         self.assertIn("Synthetic &lt;title&gt;", questionnaire_html(["PXD940004"], queue))
 
 
+class FreezeIsImmutableTests(unittest.TestCase):
+    """A frozen submission is never replaced, and late files never disturb the instructor's entries."""
+
+    def test_changed_missing_and_new_files_are_told_apart(self):
+        from intake_reviews import compare_with_record
+        log = [{"file": "R01_shared.tsv", "sha256": "aa"}, {"file": "R01_solo.tsv", "sha256": "bb"},
+               {"file": "R02_shared.tsv", "sha256": "cc"}]
+        info = [{"file": "R01_shared.tsv", "sha256": "aa"}, {"file": "R01_solo.tsv", "sha256": "XX"},
+                {"file": "R03_solo.tsv", "sha256": "dd"}]
+        self.assertEqual(compare_with_record(info, log), (["R01_solo.tsv"], ["R02_shared.tsv"], ["R03_solo.tsv"]))
+        self.assertEqual(compare_with_record(info[:1], log[:1]), ([], [], []))
+
+    def test_verify_frozen_detects_a_changed_file(self):
+        import tempfile
+        from pathlib import Path
+        from intake_reviews import IntakeError, sha256, verify_frozen, write_tsv
+        with tempfile.TemporaryDirectory() as tmp:
+            pdir = Path(tmp)
+            (pdir / "submissions").mkdir()
+            (pdir / "intake").mkdir()
+            with self.assertRaises(IntakeError):                      # nothing frozen yet
+                verify_frozen(pdir)
+            f = pdir / "submissions" / "R01_solo.tsv"
+            f.write_text("synthetic original\n", encoding="utf-8")
+            write_tsv(pdir / "intake" / "FREEZE_LOG.tsv", ("file", "sha256", "rows", "frozen_on"),
+                      [{"file": f.name, "sha256": sha256(f), "rows": 1, "frozen_on": "2027-01-15"}])
+            self.assertEqual(len(verify_frozen(pdir)), 1)
+            f.write_text("synthetic edited\n", encoding="utf-8")
+            with self.assertRaises(IntakeError):
+                verify_frozen(pdir)
+            f.unlink()
+            with self.assertRaises(IntakeError):
+                verify_frozen(pdir)
+
+    def test_late_file_adds_rows_and_keeps_adjudication(self):
+        from intake_reviews import WORKSHEET_COLUMNS, merge_late_rows
+        blank = {c: "" for c in WORKSHEET_COLUMNS}
+        done = dict(blank, accession="PXD960001", set="shared", n_reviewers="5", votes_final_eligibility="yes x5",
+                    student_agreement="unanimous", student_recommendation="yes",
+                    instructor_agrees="yes", adjudicated_eligibility="yes", specimen_class="clinical_specimen")
+        untouched = dict(blank, accession="PXD960002", set="shared", n_reviewers="5", votes_final_eligibility="no x5",
+                         student_agreement="unanimous", student_recommendation="no")
+        fresh = [dict(accession="PXD960001", set="shared", n_reviewers=6, votes_final_eligibility="yes x5; no x1",
+                      votes_biological_review="", votes_exclusion_reason="", student_agreement="split",
+                      student_recommendation=""),
+                 dict(accession="PXD960002", set="shared", n_reviewers=6, votes_final_eligibility="no x6",
+                      votes_biological_review="", votes_exclusion_reason="", student_agreement="unanimous",
+                      student_recommendation="no"),
+                 dict(accession="PXD960003", set="solo", n_reviewers=1, votes_final_eligibility="yes x1",
+                      votes_biological_review="", votes_exclusion_reason="", student_agreement="single",
+                      student_recommendation="yes")]
+        rows, added, updated, recheck = merge_late_rows([done, untouched], fresh, "2027-01-18")
+        self.assertEqual((added, updated, recheck), (1, 2, 1))
+        by = {r["accession"]: r for r in rows}
+        self.assertEqual(by["PXD960001"]["adjudicated_eligibility"], "yes")          # her entry is kept
+        self.assertEqual(by["PXD960001"]["student_agreement"], "split")              # the votes are refreshed
+        self.assertIn("RECHECK", by["PXD960001"]["notes"])
+        self.assertEqual(by["PXD960002"]["notes"], "")                               # nothing adjudicated, no flag
+        self.assertEqual(set(by["PXD960003"]), set(WORKSHEET_COLUMNS))
+        again, a2, u2, r2 = merge_late_rows(rows, fresh, "2027-01-19")               # running twice changes nothing
+        self.assertEqual((a2, u2, r2), (0, 0, 0))
+
+
 if __name__ == "__main__":
     unittest.main()

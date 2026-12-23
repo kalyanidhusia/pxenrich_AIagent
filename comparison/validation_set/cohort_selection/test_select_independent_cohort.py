@@ -1,7 +1,7 @@
 """Synthetic tests for the cohort selector. Accessions here are placeholders, not research data."""
 import unittest
 
-from select_independent_cohort import SelectionError, select
+from select_independent_cohort import SelectionError, no_duplicates, select
 
 CFG = {"seed": 7,
        "targets": {"primary_clinical": 3, "primary_model": 3, "animal_model": 2, "negative_control": 4},
@@ -132,6 +132,12 @@ class SelectorTests(unittest.TestCase):
         queue, decisions, classes, excluded = world()
         self.assertNotIn(acc(36), decisions)
         select(queue, decisions, classes, excluded, CFG)   # must not raise
+
+    def test_duplicate_accession_in_an_input_table_stops_the_run(self):
+        rows = [{"accession": acc(1)}, {"accession": acc(2)}, {"accession": " " + acc(1)}]
+        with self.assertRaises(SelectionError):
+            no_duplicates("decisions.tsv", rows)
+        self.assertEqual(len(no_duplicates("decisions.tsv", rows[:2])), 2)
 
 
 if __name__ == "__main__":
