@@ -18,7 +18,7 @@ VOCAB = ss.load_vocabulary()
 FIELDS = VOCAB["scored_fields"]
 
 
-def ref_row(acc, field, state="unknown", value="", scope="dataset", entity="", basis=None, status=None):
+def ref_row(acc, field, state="unknown", value="", scope="dataset", entity="", basis=None, status=None, also=None):
     holds = state in ("asserted", "mixed")
     if basis is None:
         basis = "inferred_tn" if holds and field in VOCAB["receptor_fields"] else "not_applicable"
@@ -27,6 +27,8 @@ def ref_row(acc, field, state="unknown", value="", scope="dataset", entity="", b
            "source_url": "https://example.org", "reviewer": "instructor", "date": "2026-12-22"}
     if status:
         row["review_status"] = status
+    if also:
+        row["also_supported"] = also
     return row
 
 
@@ -55,11 +57,13 @@ class Case:
 
     def write(self):
         ref_rows = [r for rows in self.ref.values() for r in rows]
-        columns = list(ss.REFERENCE_COLUMNS) + (["review_status"] if any("review_status" in r for r in ref_rows) else [])
+        columns = list(ss.REFERENCE_COLUMNS) + [c for c in ss.OPTIONAL_REFERENCE_COLUMNS if any(c in r for r in ref_rows)]
         with open(self.dir / "ref.tsv", "w", encoding="utf-8", newline="") as fh:
-            w = csv.DictWriter(fh, fieldnames=columns, delimiter="\t", lineterminator="\n", restval="confirmed")
+            w = csv.DictWriter(fh, fieldnames=columns, delimiter="\t", lineterminator="\n")
             w.writeheader()
-            w.writerows(ref_rows)
+            for r in ref_rows:
+                full = {"also_supported": "", "review_status": "confirmed", **r}
+                w.writerow({c: full[c] for c in columns})
         with open(self.dir / "sys.tsv", "w", encoding="utf-8", newline="") as fh:
             w = csv.DictWriter(fh, fieldnames=list(ss.SYSTEM_COLUMNS), delimiter="\t", lineterminator="\n")
             w.writeheader()
@@ -148,6 +152,20 @@ class ScoringRules(unittest.TestCase):
         self.assertEqual(s["rollup"], "unsupported_value")
         self.assertEqual(sorted(c["category"] for c in s["claims"]), ["supported", "unsupported_value"])
         self.assertEqual(s["ref_missed"], [])
+
+    def test_source_and_fraction_are_both_supported(self):                          # decision of 2026-12-22
+        label = [ref_row("D1", "sample_type", "asserted", "extracellular_vesicle", also="cell_line")]
+        for claimed in ("extracellular_vesicle", "cell_line", "cell_line|extracellular_vesicle"):
+            s = self.one("sample_type", label, [sys_row("D1", "sample_type", "asserted", claimed)])
+            self.assertEqual((s["rollup"], s["ref_missed"]), ("supported", []), claimed)
+        s = self.one("sample_type", label, [sys_row("D1", "sample_type", "asserted", "cell_line|xenograft")])
+        self.assertEqual(sorted(c["category"] for c in s["claims"]), ["supported", "unsupported_value"])
+        s = self.one("sample_type", label, [sys_row("D1", "sample_type", "unknown")])
+        self.assertEqual((s["rollup"], s["ref_missed"]), ("missed", ["extracellular_vesicle"]))
+
+    def test_inferred_value_for_a_named_part_only(self):                            # triple-negative policy in a mixed deposit
+        label = [ref_row("D1", "er_status", "asserted", "negative", scope="cohort_subset", entity="one of two cell lines", basis="inferred_tn")]
+        self.assertEqual(self.one("er_status", label, [sys_row("D1", "er_status", "asserted", "negative")])["rollup"], "wrong_scope")
 
     def test_two_wrong_values(self):
         s = self.one("sample_type", [ref_row("D1", "sample_type", "asserted", "cell_line")],
@@ -278,6 +296,18 @@ class FailClosed(unittest.TestCase):
         c = Case()
         c.label("D1", "er_status", ref_row("D1", "er_status", "asserted", "negative", basis="not_applicable"))
         self.assertIn("needs the basis", self.problems(c))
+
+    def test_stated_is_a_basis_for_a_receptor_value(self):
+        c = Case()
+        c.label("D1", "er_status", ref_row("D1", "er_status", "asserted", "positive", basis="stated"))
+        c.output("D1", "er_status", sys_row("D1", "er_status", "asserted", "positive"))
+        summary, _ = c.score()
+        self.assertEqual(summary["systems"]["S"]["supported_receptor_claims_by_basis"], {"stated": 1})
+
+    def test_also_supported_is_for_sample_type_only(self):
+        c = Case()
+        c.label("D1", "subtype", ref_row("D1", "subtype", "asserted", "TNBC", also="basal_like"))
+        self.assertIn("also_supported is only for", self.problems(c))
 
     def test_part_label_needs_an_entity(self):
         c = Case()

@@ -28,7 +28,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 REFERENCE_COLUMNS = ("accession", "field", "entity", "scope", "ref_state", "ref_value", "basis",
                      "evidence_quote", "source_step", "source_url", "reviewer", "date")
-OPTIONAL_REFERENCE_COLUMNS = ("review_status",)
+OPTIONAL_REFERENCE_COLUMNS = ("also_supported", "review_status")
 SYSTEM_COLUMNS = ("system", "accession", "field", "state", "value", "scope")
 OPTIONAL_SYSTEM_COLUMNS = ("entity",)
 BAD = ("unsupported_value", "wrong_scope")
@@ -72,9 +72,10 @@ def sha256(path):
 def load_reference(path, vocab, draft=False):
     """Validate the reference labels and return {(accession, field): reference dict}.
 
-    A reference dict has: values = [{value, part, basis, entity}], whole (True when the
-    listed values describe the whole deposit), state (the state of the label when it
-    holds no value), status (confirmed, proposed or held).
+    A reference dict has: values = [{value, accept, part, basis, entity}], whole (True
+    when the listed values describe the whole deposit), state (the state of the label
+    when it holds no value), status (confirmed, proposed or held). `accept` is the value
+    together with the values in also_supported: a claim of any of them is supported.
     """
     rows = read_table(path, REFERENCE_COLUMNS, OPTIONAL_REFERENCE_COLUMNS)
     problems, grouped = [], collections.defaultdict(list)
@@ -99,6 +100,14 @@ def load_reference(path, vocab, draft=False):
             problems.append(f"{where}: mixed needs every value listed, at least two (decision 5)")
         if r["ref_state"] not in vocab["value_states"] and values:
             problems.append(f"{where}: state {r['ref_state']} cannot carry a value")
+        also = split_values(r.get("also_supported", ""))
+        if also and (r["field"] not in vocab["also_supported_fields"] or r["ref_state"] != "asserted"):
+            problems.append(f"{where}: also_supported is only for an asserted label of {vocab['also_supported_fields']}")
+        for v in also:
+            if v not in allowed:
+                problems.append(f"{where}: also_supported value '{v}' is not in the vocabulary of {r['field']}")
+            if v in values:
+                problems.append(f"{where}: also_supported repeats the value of the label")
         if r["scope"] not in vocab["scopes"]:
             problems.append(f"{where}: scope '{r['scope']}' is not one of {vocab['scopes']}")
         if r["scope"] != "dataset" and not r["entity"]:
@@ -109,7 +118,7 @@ def load_reference(path, vocab, draft=False):
             problems.append(f"{where}: basis '{r['basis']}' is not one of {vocab['basis']}")
         holds_value = r["ref_state"] in vocab["value_states"]
         if r["field"] in vocab["receptor_fields"] and holds_value and r["basis"] == "not_applicable":
-            problems.append(f"{where}: a receptor value needs the basis assay or inferred_tn")
+            problems.append(f"{where}: a receptor value needs the basis assay, stated or inferred_tn")
         if (r["field"] not in vocab["receptor_fields"] or not holds_value) and r["basis"] != "not_applicable":
             problems.append(f"{where}: basis must be not_applicable here")
         status = r.get("review_status") or "confirmed"
@@ -142,7 +151,8 @@ def load_reference(path, vocab, draft=False):
         for r in group:
             part = r["scope"] != "dataset" or r["ref_state"] == "mixed"
             for v in split_values(r["ref_value"]):
-                values.append({"value": v, "part": part, "basis": r["basis"], "entity": r["entity"]})
+                values.append({"value": v, "part": part, "basis": r["basis"], "entity": r["entity"],
+                               "accept": {v} | set(split_values(r.get("also_supported", "")))})
         statuses = {r.get("review_status") or "confirmed" for r in group}
         reference[acc, field] = {
             "values": values,
@@ -234,14 +244,14 @@ def judge_claim(claim, ref, coarser):
     if claim["value"] == UNSPECIFIED:
         return ("supported" if len(set(ref_values)) > 1 else "unsupported_value"), []
     children = set(coarser.get(claim["value"], ()))
-    matched = [x for x in ref["values"] if x["value"] == claim["value"] or x["value"] in children]
+    matched = [x for x in ref["values"] if claim["value"] in x["accept"] or x["accept"] & children]
     if not matched:
         return "unsupported_value", []
     if claim["whole"]:
         covers_everything = ref["whole"] and len(matched) == len(ref["values"])
         if not covers_everything:
             return "wrong_scope", []
-    exact = all(x["value"] == claim["value"] for x in matched)
+    exact = all(claim["value"] in x["accept"] for x in matched)
     return ("supported" if exact else "supported_coarser"), matched
 
 

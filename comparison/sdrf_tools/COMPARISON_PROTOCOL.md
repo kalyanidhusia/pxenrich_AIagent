@@ -456,3 +456,43 @@ not the biological eligibility criteria or primary scoring endpoints.
 **Why.** These rules are built into the intake tool, `comparison/validation_set/review_intake/intake_reviews.py`. The tool and this note are committed together, before any review is returned, so that none of these rules can be chosen after the data are seen.
 
 **Outputs inspected before this change.** None. No student eligibility review had been returned, and the tool was tested only on synthetic submissions.
+
+---
+
+## AMENDMENT 2026-12-22: Scoring rules and reference labels, fixed before any reference label exists
+
+**What changed.** Sections 8 to 13 define the scoring. This amendment records how the scorer in `comparison/scoring` applies them, adds the method for uncertainty, and records the decisions the instructor made on 2026-12-22 after scoring 35 development cases by hand. The primary endpoint in section 1 is unchanged.
+
+1. **Measured material.** A reference label describes the measured material of the deposit. Material that appears only in another experiment of the publication, such as a validation xenograft or a tissue cohort used for staining, is not part of the label.
+
+2. **Scoring unit.** The primary endpoint counts claims as section 9 defines them: one value, for one field of one accession, at one scope. An output with the state `mixed` is evaluable and makes one claim per value, each for part of the deposit. An output with the state `asserted` and several values is scored the same way. A statement at study focus scope is not a claim. The same counts by field are reported beside the claim counts.
+
+3. **Categories.** A claim is `supported`, `supported_coarser`, `wrong_scope` or `unsupported_value`. A value that is true but coarser than the reference counts as supported and is reported separately. A value that is finer than the reference is unsupported. A value claimed for the whole deposit that the reference holds for a part only is wrong scope. A mixed output that lists no values is one claim, supported only when the reference holds more than one value.
+
+4. **Reference labels.** Labels use the controlled vocabulary in `comparison/scoring/vocabulary.json`. A `mixed` label lists every value. A value that holds for part of the deposit names that part. The format is specified in `comparison/scoring/REFERENCE_LABEL_FORMAT.md`.
+
+5. **Statements in titles.** A subtype or receptor statement in a title counts as a description of the specimens only when the words apply to the measured cells or tumors.
+
+6. **Disease context.** A named breast cancer cell line establishes the disease context. A deposit that measures breast cancer material together with another cancer is `mixed`.
+
+7. **Sample type.** The label records the biological source and the measured fraction, and a claim of either is supported.
+
+8. **Triple-negative inference in a deposit with several specimens.** AMENDMENT 2026-12-14B limits the inference to the specimens described as triple negative. Such a value is therefore labelled for the named part, and a claim of it for the whole deposit is wrong scope.
+
+9. **Murine models.** A murine model that a source calls triple negative receives no inferred receptor values.
+
+10. **Evidence basis.** A receptor status that the source states in words, without assay detail, is recorded with the basis `stated`, beside `assay` and `inferred_tn`. Results are reported by all three.
+
+11. **Coverage.** Section 11 is reported as supported-claim recall, which is the reference values matched by a supported claim divided by all reference values, and as the fraction of scored fields with an evaluable assertion and with a supported assertion.
+
+12. **Uncertainty.** The primary rate of each system, and each paired difference between systems, is reported with a 95 percent percentile interval from a cluster bootstrap that resamples accessions, with 10,000 resamples and the seed 20270115. Exact numerators and denominators are always reported.
+
+13. **Fail closed.** The scorer stops when a value is outside the vocabulary, a label is incomplete or not confirmed, or a system has no row for a scored field. A missing output is written as an explicit row with a category of section 13.
+
+Items 7, 9 and 10 hold until the designated domain expert advises otherwise. A change to any of them would be recorded as a dated amendment before reference labeling begins on January 29, 2027.
+
+**Why.** The hand-scoring exercise showed that the scoring rules were not complete enough to give one answer for every case. Curators had also labelled material from the publication that the deposit did not measure. Fixing the rules now, in code and in this text, prevents any of them from being chosen after the independent results are seen.
+
+**Outputs inspected before this change.** Only development material: the 58 development accessions, the output of `rule:v0.1` and of the unlocked `rule:v0.2` on them, and the curator labels of the development benchmark. No student eligibility submission had been opened, no cohort accession had been selected, and no reference label of the independent evaluation existed.
+
+**Effect on the analysis.** The primary endpoint, the comparison systems and the cohort are unchanged. The scoring unit, the categories, the coverage measures and the method for uncertainty are now fixed. `rule:v0.2` follows items 5, 6, 8 and 9. Results by evidence basis gain a third class.

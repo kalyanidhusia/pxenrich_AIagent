@@ -22,6 +22,15 @@ The instructor made these decisions on 2026-12-22, after scoring 35 development 
 
 One principle came out of the same exercise and governs every label: a reference label describes the measured material of the deposit, not everything in the publication. A xenograft or a patient cohort that appears only in a validation experiment of the paper is not part of the label.
 
+Four further decisions were made the same day. They hold until the domain expert advises otherwise, and a change would be recorded as a dated amendment before reference labeling begins.
+
+6. For `sample_type`, the label records the biological source and the measured fraction, and a claim of either is supported. Vesicles isolated from a cell line are an example.
+7. In a deposit with several specimens, a receptor value inferred from a triple-negative statement is labelled for the named part only. A claim of that value for the whole deposit is `wrong_scope`.
+8. A murine model that a source calls triple negative receives no inferred receptor values.
+9. A receptor status that the source states in words, without assay detail, has the basis `stated`.
+
+The same exercise settled three points of interpretation. A named breast cancer cell line establishes the disease context. A deposit that measures breast cancer material together with another cancer is `mixed`. Patient material that appears only in a companion experiment, such as immunohistochemistry, does not count for the organism or the sample type.
+
 ## Reference label file
 
 The file is tab separated with these columns, in this order.
@@ -34,12 +43,13 @@ The file is tab separated with these columns, in this order.
 | `scope` | `dataset` for the whole deposit, `cohort_subset` or `sample` for a part. |
 | `ref_state` | `asserted`, `mixed`, `unknown`, `abstained`, `conflicting` or `not_evaluable`. |
 | `ref_value` | Controlled values, separated by a vertical bar. Empty unless the state is `asserted` or `mixed`. |
-| `basis` | For a receptor value: `assay` or `inferred_tn`. Otherwise `not_applicable`. |
+| `basis` | For a receptor value: `assay`, `stated` or `inferred_tn`. Otherwise `not_applicable`. |
 | `evidence_quote` | The exact sentence that supports the label. |
 | `source_step` | 1 to 5, as in the curation assignment. |
 | `source_url` | Where the sentence was read. |
 | `reviewer` | A role such as `instructor`. No names. |
 | `date` | The date of the label. |
+| `also_supported` | Optional, for `sample_type` only. Further values that are also true of the same measured material, under decision 6. |
 | `review_status` | Optional. `confirmed`, `proposed` or `held`. A file without this column is treated as confirmed. |
 
 Rules that the scorer checks before it scores anything:
@@ -62,7 +72,7 @@ The scoring unit is the claim of protocol section 9: one value, for one field of
 
 | Category | When |
 |---|---|
-| `supported` | The value is in the reference, and the claim does not reach further than the reference does. |
+| `supported` | The value is in the reference, or in `also_supported`, and the claim does not reach further than the reference does. |
 | `supported_coarser` | The same, with a value that is a defined parent of the reference value. The parents are listed in `vocabulary.json`. |
 | `wrong_scope` | The value is claimed for the whole deposit, and the reference holds it for a part only. |
 | `unsupported_value` | The value is not in the reference, or the reference holds no value. |
@@ -93,11 +103,6 @@ These follow from the protocol or were needed to make the rules complete. They a
 3. A value that is finer than the reference value is unsupported, because the reference does not support the added detail.
 4. The bootstrap, its 10,000 resamples and its seed are not yet in the protocol. They belong in a dated amendment before the reference labels are opened.
 5. Three choices in the pxEnrich map: `blood / immune cells` becomes `biofluid`, `circulating tumor cells` becomes `other`, and `mixed: human and animal model` becomes the two values `human` and `animal_model`.
-
-Two questions about the labels themselves are open.
-
-1. `sample_type` mixes two things, the biological source and the measured fraction. Vesicles from a cell line and an organelle fraction of a cell line raise the same question: is the reference the source, the fraction, or both?
-2. The protocol names two bases for a receptor value, assay and inferred. A status that the source states in words, without assay detail, fits neither.
 
 ## Commands
 
