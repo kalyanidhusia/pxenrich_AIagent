@@ -20,7 +20,8 @@
                             "field_not_representable_in_native_schema"],
   "scopes": ["dataset", "cohort_subset", "sample"],
   "non_assertion_scopes": ["study_focus", "study_focus_mention"],
-  "basis": ["assay", "inferred_tn", "not_applicable"],
+  "basis": ["assay", "stated", "inferred_tn", "not_applicable"],
+  "also_supported_fields": ["sample_type"],
   "receptor_fields": ["er_status", "pr_status", "her2_status"],
   "review_status": ["confirmed", "proposed", "held"],
   "pxenrich_value_map": {
