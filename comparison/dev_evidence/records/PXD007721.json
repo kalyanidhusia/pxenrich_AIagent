@@ -1,0 +1,158 @@
+{
+ "accession": "PXD007721",
+ "record": {
+  "accession": "PXD007721",
+  "additionalAttributes": [],
+  "botCount": 160,
+  "countries": [
+   "France"
+  ],
+  "dataProcessingProtocol": "Relative intensity-based label-free quantification was processed using the MaxLFQ algorithm from the freely available MaxQuant computational proteomics platform, version 1.5.3.8. The acquired raw LC Orbitrap MS data were first processed using the integrated Andromeda search engine. Spectra were searched against a UniProt Mouse database (version 2015.08) implemented of a bovine database generated from serum contamination (483 entries).  The following parameters were used for searches : (i) trypsin allowing cleavage before proline; (ii) two missed cleavages were allowed; (ii) monoisotopic precursor tolerance of 20 ppm in the first search used for recalibration, followed by 4.5 ppm for the main search and 0.5 Da for fragment ions from MS/MS ; (iii) cysteine carbamidomethylation as a fixed modification and methionine oxidation and N-terminal acetylation as variable modifications; (iv) a maximum of five modifications per peptide allowed; and (v) minimum peptide length was 7 amino acids and a maximum mass of 4,600 Da. The match between runs option was enabled to transfer identifications across different LC-MS/MS replicates based on their masses and retention time using default parameters. The quantification was performed using a minimum ratio count of 1 (unique+razor) and the second peptide option to allow identification of two co-fragmented co-eluting peptides with similar masses. The false discovery rate at the peptide and protein levels were set to 1% and determined by searching a reverse database. The statistical analysis was done with Perseus program (version 1.5.1.6). The LFQ normalised intensities were uploaded from the proteinGroups.txt file. First, proteins marked as contaminant, reverse hits, and “only identified by site” were discarded. Protein LFQ intensities were base 2 logarithmized to obtain a normal distribution. Missing values were replaced using data imputation by randomly selecting from a normal distribution centred on the lower edge of the intensity values that simulates signals of low abundant proteins using default parameters. Two-sample t-test were done using permutation based FDR-controlled at 0.05 and employing 250 permutations. The p value was adjusted using a scaling factor s0.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer",
+    "value": ""
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000429",
+    "cvLabel": "PRIDE",
+    "name": "Shotgun proteomics"
+   }
+  ],
+  "hubCount": 158,
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00425",
+    "cvLabel": "MOD",
+    "name": "monohydroxylated residue",
+    "value": ""
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00397",
+    "cvLabel": "MOD",
+    "name": "iodoacetamide derivatized residue",
+    "value": ""
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001911",
+    "cvLabel": "MS",
+    "name": "Q Exactive",
+    "value": ""
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Syntenin",
+   "Crispr/cas9",
+   "Exosomes"
+  ],
+  "license": "EBI terms of use",
+  "organicCount": 74,
+  "organismParts": [],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:10090",
+    "cvLabel": "NEWT",
+    "name": "Mus musculus (mouse)",
+    "value": ""
+   },
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9913",
+    "cvLabel": "NEWT",
+    "name": "Bos taurus (bovine)",
+    "value": ""
+   }
+  ],
+  "projectDescription": "Tumor cells are known to induce tumor-supporting phenotypes in surrounding stroma cells which leads to the creation of a favourable tumor niche and sustained growth as well as progression of the tumor. One mechanism how tumor cells can modulate surrounding stroma cells is through the release of extracellular vesicles. These vesicles comprise large plasma membrane-derived microvesicles (diameter 100-1000 nm) as well as the better characterized smaller exosomes (diameter <100 nm) which are derived from intraluminal vesicles inside endosomal compartments. In spite of the identification of vesicle-mediated tumor-tumor and tumor-stroma intracellular communication loops, the tumor-supporting factors present on tumor vesicles as well as the factors that regulate their export are largely unknown.  One attractive candidate protein which could be involved in controlling vesicular cargo selection is the adaptor scaffolding protein syntenin/SDCBP, which is known as a marker protein highly expressed on exosomes. Syntenin is characterized by two structural protein interaction modules, the PDZ domains, which can either bind to other PDZ domains or to the C-terminus of target proteins in a sequence-specific way, thereby enabling protein-protein interactions. PDZ proteins in general are known to be involved in the recruitment and assembly of specific protein complexes, especially at the cellular plasma membrane. Syntenin is a factor that has been shown to control not only the biogenesis of exosomes, but also the sorting of specific proteins to these vesicles. While it is highly expressed in human fetal tissues, its expression is significantly downregulated in adult tissues with the exception of the heart or placenta. However, high levels of syntenin seem to be restored in advanced human cancer of different entities and thereby suggest a role for syntenin in tumor progression.  Previous results from the group of Pascale Zimmermann showed that syntenin is of particular importance for regulating the sorting of its (known) target proteins to exosomes which would allow their distribution to neighboring stroma cells. To analyze which tumor-supporting factors are present on breast cancer exosomes and which of them are regulated by syntenin, exosomes from 4T1 wildtype cells (syntenin-high) and from two clones of syntenin CRISPR/Cas9 syntenin knockout cells were isolated from cell culture supernatants by differential ultracentrifugation and then analyzed and compared by label-free mass spectrometry.",
+  "projectTags": [
+   "Biological",
+   "Biomedical"
+  ],
+  "publicationDate": "2025-08-24",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000323",
+    "cvLabel": "PRIDE",
+    "name": "TIC"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1002/jev2.70133",
+    "pubmedID": 40831280,
+    "referenceLine": "Irmer B, Angenendt A, Camoin L, Audebert S, Geyer C, Gerwing M, Spiessbach H, Hebel M, Baudelet É, Wlochowitz D, Hansen U, Bleckmann A, Zimmermann P, Menck K. Syntenin Controls Extracellular Vesicle-Induced Tumour Migration by Regulating the Expression of Adhesion Proteins on Small Extracellular Vesicles. J Extracell Vesicles. 2025 14(8):e70133"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9913",
+      "cvLabel": "NEWT",
+      "name": "Bos taurus (Bovine)",
+      "value": ""
+     },
+     {
+      "accession": "NEWT:10090",
+      "cvLabel": "NEWT",
+      "name": "Mus musculus (Mouse)",
+      "value": ""
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer",
+      "value": ""
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "4T1 cells were seeded in T175 flasks, washed twice with PBS (-/-, Gibco) and cultivated for 24h in RPMI-1640 medium (Gibco) supplemented with 10% FCS (Eurobio, depleted for endogenous exosomes at 100,000g, 18h followed by filtration trough a 0.2µm filter). The supernatant was collected and centrifuged at 500g for 5min, then 1,500g for 15min in order to deplete residual cells and cell debris, respectively. Microvesicles were pelleted at 10,000g for 30min and the supernatant used to isolate exosomes at 100,000g for 3h. Vesicles were washed once in PBS and lyzed in 50µl Laemmli buffer. Samples were heated for 10min at 70°C, then stored at -20°C until processing for mass spectrometry.  Purified exosomes or microvesicules were loaded on NuPAGE™ 4–12% Bis–tris acrylamide gels according to the manufacturer’s instructions (Life Technologies). Running of protein was stopped as soon as proteins stacked in a single band. Protein containing bands were stained with Imperial Blue (Pierce), cut from the gel and digested with high sequencing grade trypsin (Promega) before mass spectrometry analysis. Briefly, gel pieces were washed and destained using few steps of 100mM NH4HCO3. Destained gel pieces were shrunk with 100 mM ammonium bicarbonate in 50% acetonitrile and dried at RT. Protein spots were then rehydrated using 10mM DTT in 25 mM ammonium bicarbonate pH 8.0 for 45 min at 56°C. This solution was replaced by 55 mM iodoacetamide in 25 mM ammonium bicarbonate pH 8.0 and the gel pieces were incubated for 30 min at room temperature in the dark. They were then washed twice in 25 mM ammonium bicarbonate and finally shrunk by incubation for 5 min with 25 mM ammonium bicarbonate in 50% acetonitrile. The resulting alkylated gel pieces were dried at RT. The dried gel pieces were reswollen by incubation in 25 mM ammonium bicarbonate pH 8.0 supplemented with 12.5 ng/µl trypsin (Promega) for 1h at 4°C and then incubated overnight at 37°C. Peptides were harvested by collecting the initial digestion solution and carrying out two extractions; first in 5% formic acid and then in 5% formic acid in 60% acetonitrile. Pooled extracts were dried down in a centrifugal vacuum system. Samples (injected in duplicate) were reconstitued in 0.1% TFA 4% acetonitrile and analyzed by LC-MS/MS using a Q Exactive Mass Spectrometer online with a nanoLC Ultimate 3000 chromatography system (ThermoFisher Scientific). For each biological sample, 5 microliters corresponding to 5 % of initial sample were injected in duplicate on the system. After pre-concentration and washing of the sample on a Acclaim PepMap 100 column (C18, 2 cm × 100 μm i.d. 100 A pore size, 5 μm particle size), peptides were separated on a PepMap RSLC column (C18, 50 cm × 75 μm i.d., 100 A, 2 µm particle size) at a flow rate of 300 nL/min with a three steps linear gradient (4-20% acetonitrile/H20; 0.1 % formic acid for 220 min; 20-38% acetonitrile/H20; 0.1 % formic acid for 75 min and 38-55% acetonitrile/H20; 0.1 % formic acid for 25 min). The separation of the peptides was monitored by a UV detector (absorption at 214 nm). For peptides ionization in the nanospray source, spray voltage was set at 1.5 kV and the capillary temperature at 275 °C. All samples were measured in a data dependent acquisition mode. Each run was preceded by a blank MS run in order to monitor system background. The peptide masses were measured in a survey full scan (scan range 300-1700 m/z, with 70 K FWHM resolution at m/z=400, target AGC value of 1.00×106 and maximum injection time of 120 ms). Following the high-resolution full scan in the Orbitrap, the 12 most intense data-dependent precursor ions were successively fragmented in HCD cell and measured in Orbitrap (normalized collision energy of 25 %, activation time of 10 ms, target AGC value of 5.00×105, maximum injection time 250 ms, isolation window 2 m/z, 17.5 K FWHM resolution). Parent masses obtained in orbitrap analyzer were automatically calibrated on the 445.120025 ion used as lock mass. Dynamic exclusion was implemented with a repeat count of 1 and exclusion duration of 40 s.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001583",
+    "cvLabel": "MS",
+    "name": "MaxQuant"
+   }
+  ],
+  "submissionDate": "2017-09-12",
+  "submissionType": "PARTIAL",
+  "title": "Characterization of syntenin knockout exosomes from 4T1 murine breast cancer cells",
+  "totalFileDownloads": 392
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:06:56Z",
+ "source": "pride_v3"
+}

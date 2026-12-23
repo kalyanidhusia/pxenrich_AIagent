@@ -1,0 +1,209 @@
+{
+ "accession": "PXD053369",
+ "record": {
+  "datasetFiles": [],
+  "datasetHistory": [
+   {
+    "PXPartner": "MassIVE",
+    "announcementXML": null,
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD053369",
+    "dataset_id": 53369,
+    "identifierDate": "2024-06-24T11:58:39Z",
+    "instrument": null,
+    "isLatestRevision": "N",
+    "keywordList": null,
+    "primarySubmitter": null,
+    "publication": null,
+    "reanalysisNumber": null,
+    "revisionDate": null,
+    "revisionNumber": 0,
+    "species": null,
+    "status": "ID requested",
+    "submissionDate": null,
+    "title": null
+   },
+   {
+    "PXPartner": null,
+    "announcementXML": "Submission_2026-01-23_10:27:08.771.xml",
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD053369",
+    "dataset_id": 53369,
+    "identifierDate": null,
+    "instrument": "Orbitrap Exploris 480",
+    "isLatestRevision": "Y",
+    "isReturnedVersion": "Y",
+    "keywordList": "submitter keyword: lysine methylation, Isobaric Trigger Channel, lysine demethylases, breast cancer; ",
+    "primarySubmitter": "Christine Berryhill",
+    "publication": "<a href=\"https://www.ncbi.nlm.nih.gov/pubmed/39345446\" target=\"_blank\">Berryhill et al. (2024)</a>",
+    "reanalysisNumber": 0,
+    "revisionDate": null,
+    "revisionNumber": 1,
+    "species": "Homo sapiens",
+    "status": "announced",
+    "submissionDate": "2026-01-23T10:27:09Z",
+    "title": "Quantitative analysis of non histone lysine methylation sites and lysine demethylases in breast cancer cell lines "
+   }
+  ],
+  "datasetOrigins": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002868",
+      "name": "Original data"
+     }
+    ]
+   }
+  ],
+  "datasetSummary": {
+   "announceDate": "2026-01-23",
+   "hostingRepository": "MassIVE",
+   "terms": [
+    {
+     "accession": "MS:1002854",
+     "name": "Peer-reviewed dataset"
+    },
+    {
+     "accession": "MS:1002856",
+     "name": "Supported dataset by repository"
+    }
+   ]
+  },
+  "description": "Tandem Mass Tag labeling (TMT labels) based mass spectrometry was used to quantify lysine methylation from four different cell lines (n=4 replicates): MCF7 (ER positive breast cancer), MDAMB231 (TNBC), HCC1806 (TNBC), and MCF10A (non-cancerous), sans antibody enrichment. To boost the detection of lysine demethylases, we generated a GFP-KDM Trigger Channel. Briefly, 27 GFP-KDMs were overexpressed and immunoprecipitated from HEK293T cells. The immunoprecipitated proteins were subsequently trypsin digested, TMT labeled, and added to the Breast Cancer 16-plex. All runs were conducted on the Orbitrap Exploris and processed using Proteome Discoverer. Database searching was conducted using Sequest HTS using the Uniprot-reviewed human proteome. Downstream data and bioinformatic analysis was conducted using R.",
+  "fullDatasetLinks": [
+   {
+    "accession": "MS:1002488",
+    "name": "MassIVE dataset URI",
+    "value": "http://massive.ucsd.edu/ProteoSAFe/dataset.jsp?task=c9e7eb18ec1c46d7b550cc1fe9cf7d0c"
+   },
+   {
+    "accession": "MS:1002852",
+    "name": "Dataset FTP location",
+    "value": "ftp://massive-ftp.ucsd.edu/v08/MSV000095132/"
+   }
+  ],
+  "identifiers": [
+   {
+    "accession": "MS:1002487",
+    "name": "MassIVE dataset identifier",
+    "value": "MSV000095132"
+   },
+   {
+    "accession": "MS:1001919",
+    "name": "ProteomeXchange accession number",
+    "value": "PXD053369"
+   },
+   {
+    "accession": "MS:1001921",
+    "name": "ProteomeXchange accession number version number",
+    "value": "1"
+   }
+  ],
+  "instruments": [
+   {
+    "accession": "MS:1003028",
+    "name": "Orbitrap Exploris 480"
+   }
+  ],
+  "keywords": [
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "lysine methylation"
+   },
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "Isobaric Trigger Channel"
+   },
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "lysine demethylases"
+   },
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "breast cancer"
+   }
+  ],
+  "modifications": [
+   {
+    "accession": "UNIMOD:36",
+    "name": "Dimethyl"
+   },
+   {
+    "accession": "MOD:01683",
+    "name": "monomethylated L-lysine"
+   },
+   {
+    "accession": "UNIMOD:37",
+    "name": "Trimethyl"
+   }
+  ],
+  "publications": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1000879",
+      "name": "PubMed identifier",
+      "value": "39345446"
+     },
+     {
+      "accession": "MS:1002866",
+      "name": "Reference",
+      "value": "Berryhill CA, Evans TN, Doud EH, Smith-Kinnaman WR, Hanquier JN, Mosley AL, Cornett EM. Quantitative analysis of non-histone lysine methylation sites and lysine demethylases in breast cancer cell lines. bioRxiv. Epub 2024 Sep 22."
+     }
+    ]
+   }
+  ],
+  "sdrf_metadata": {
+   "external_sdrf_data_url": null,
+   "external_sdrf_ui_url": null,
+   "sdrf_best_source": null,
+   "sdrf_data": null,
+   "sdrf_source": {
+    "agentic": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "curated": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "repository": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    }
+   }
+  },
+  "species": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1001469",
+      "name": "taxonomy: scientific name",
+      "value": "Homo sapiens"
+     },
+     {
+      "accession": "MS:1001468",
+      "name": "taxonomy: common name",
+      "value": "human"
+     },
+     {
+      "accession": "MS:1001467",
+      "name": "taxonomy: NCBI TaxID",
+      "value": "9606"
+     }
+    ]
+   }
+  ],
+  "title": "Quantitative analysis of non histone lysine methylation sites and lysine demethylases in breast cancer cell lines "
+ },
+ "repository": "MassIVE",
+ "retrieved_utc": "2026-12-23T03:07:36Z",
+ "source": "proxi_v0.1"
+}

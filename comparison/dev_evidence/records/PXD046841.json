@@ -1,0 +1,157 @@
+{
+ "accession": "PXD046841",
+ "record": {
+  "accession": "PXD046841",
+  "additionalAttributes": [],
+  "botCount": 150,
+  "countries": [
+   "Norway"
+  ],
+  "dataProcessingProtocol": "Heatmap, GSEA and UMAP (Uniform Manifold Approximation and Projection) visualizations were generated using RStudio. For UMAP, GSEA and heatmap, the entire proteome was analyzed both pre- and post-drug treatment. Data was imported and processed in R using in house generated scripts. Gene enrichment analysis was conducted to study the abundance of protein values and their biological function17. The molecular signature database (MSigDB) was utilized for its collection of annotated gene sets. Where we utilized the H hallmark gene sets and the C6 oncogenic signature gene sets to determine enrichment40. Gene sets criteria were minimum 20 and maximum 1000 per term, while Benjamini Hockberg adjusted p-value cutoff was set at 0.05. Log2 fold change between the drug treatment and control was utilized as the input data. Upregulated gene sets were determined as normalized enrichment score (NES) > 0, while downregulated were determined as < 0.  Proteins significant by an alpha level of 0.05 were uploaded to Pathway Ingenuity Pathway Analysis program (IPA®, QIAGEN Redwood City, www.qiagen.com/ingenuity), working as previously described41. In brief, following settings were used: Expression Fold Change (Exp Fold Change), Relationships to consider (Direct and Indirect Relationships), Reference set (Corresponding data analysis), Interaction networks (35 molecules/network; 25 networks/analysis), Species (mammal: Human, mouse, rat), Molecule & Canonical Pathway subcategories were determined by “all” data types if not otherwise stated.   We identified upstream regulators influenced by noradrenalin treatment by conducting core analyses on the fold-change values between control and noradrenalin-treated cell lines. To determine how terms of cancer progression were influenced by our drug treatment, we superimposed datasets comprising noradrenalin-treated samples and employed the 'grow' function to isolate five key upstream molecules. These molecules were curated based on their relevance to the following terms: 'Immune Response in Tumor Cell Lines,' 'Epithelial-Mesenchymal Transition in Breast Cancer Cell Lines,' 'Cell Proliferation in Breast Cancer Cell Lines,' 'Migration in Breast Cancer Cell Lines,' 'Metastasis in Breast Cancer Cell Lines,' and 'Apoptosis in Breast Cancer Cell Lines.' Having identified these proteins, we expanded our analysis to grow out the full dataset in relation to these predefined terms. Subsequently, the datasets for both noradrenalin+propranolol and propranolol treatments, respectively, were superimposed onto the proteins initially selected through noradrenalin treatment, to establish the different interaction networks.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000428",
+    "cvLabel": "PRIDE",
+    "name": "Bottom-up proteomics"
+   }
+  ],
+  "hubCount": 82,
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000398",
+    "cvLabel": "PRIDE",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1003029",
+    "cvLabel": "MS",
+    "name": "Orbitrap Eclipse"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Proteomics",
+   "Propranolol",
+   "Noradrenalin",
+   "Cancer",
+   "Adrenergic signaling"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organicCount": 1,
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "CL:0000066",
+    "cvLabel": "CL",
+    "name": "Epithelial cell"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "projectDescription": "Breast cancer, a global health challenge, exhibits molecular heterogeneity and complex interactions with the tumor microenvironment. We investigated adrenergic modulation in breast cancer spheroids, differentiating between basal-like (MDA-MB-231 and BT549) and luminal-like (T47D and MCF-7) subtypes. Noradrenalin reduced MDA-MB-231 spheroid size, reversed by propranolol, suggesting therapeutic potential. Luminal-like spheroids displayed subtler responses. Proteomic analysis revealed subtype-specific alterations, with TP53 as a consistent regulator affected by noradrenalin. Our study highlights subtype-dependent adrenergic signaling in breast cancer, providing insights for targeted therapies.",
+  "projectTags": [],
+  "publicationDate": "2025-10-12",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000314",
+    "cvLabel": "PRIDE",
+    "name": "TMT"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.3389/fnins.2025.1608017",
+    "pubmedID": 41040952,
+    "referenceLine": "Carrasco M, Bjørnstad OV, Vethe H, Akslen LA. Adrenergic signals influence proteomic responses in breast cancer cells. Front Neurosci. 2025 19:1608017"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture"
+     },
+     {
+      "accession": "CL:0000066",
+      "cvLabel": "CL",
+      "name": "epithelial cell"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Cells were lysed in 4% SDS in 100mM Tris-HCl, pH 8.5. Water bath sonicated for 30 seconds three times. Extracted proteins were treated with chloroacetamide and Tris(2-carboxyethyl)phosphine for cystein reduction and alkylation. SP3 (Single-Pot Solid-Phase-enhanced Sample Preparation) was used for capturing, cleaning and digestion of proteins followed by desalting using C18 columns (SPE). The tryptic peptides were dissolved in 100 mM Triethyl ammonium bicarbonate and labelled with the TMT 18plex kit (ThermoFisher Scientific), using only 16 of the channels, and the resulting mix of 16 samples were fractionated in 8 fractions using Pierce High pH Reversed-Phase Peptide Fractionation Kit (ThermoFisher Scientific). Fractions were analysed on LC-MSMS",
+  "softwares": [],
+  "submissionDate": "2023-11-10",
+  "submissionType": "PARTIAL",
+  "title": "Adrenergic Signaling and Proteomic Responses in Breast Cancer Spheroids: Implications for Tumor Microenvironment and Therapeutic Strategies",
+  "totalFileDownloads": 233
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:21Z",
+ "source": "pride_v3"
+}

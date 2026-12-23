@@ -1,0 +1,144 @@
+{
+ "accession": "PXD059164",
+ "record": {
+  "accession": "PXD059164",
+  "additionalAttributes": [],
+  "countries": [
+   "United States"
+  ],
+  "dataProcessingProtocol": "MS and MS/MS data were analyzed using Bruker DataAnalysis (version 4.3) and in-house developed MASH Explorer. The resulting mass lists were searched for protein identification using the TopPIC version 1.234 search algorithm run against the reviewed and unreviewed mus musculus UniProt proteome (55,470 entries, downloaded on August 3rd, 2020).",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000427",
+    "cvLabel": "PRIDE",
+    "name": "Top-down proteomics"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00696",
+    "cvLabel": "MOD",
+    "name": "phosphorylated residue"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00394",
+    "cvLabel": "MOD",
+    "name": "acetylated residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001541",
+    "cvLabel": "MS",
+    "name": "maXis"
+   }
+  ],
+  "keywords": [
+   "Post-translational modifications",
+   "2d-sec-rpc-ms",
+   "High molecular weight proetoforms",
+   "Breast cancer",
+   "Proteoform",
+   "Mmtv-pymt tumors"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0004851",
+    "cvLabel": "BTO",
+    "name": "Mammary ductal carcinoma cell"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:10090",
+    "cvLabel": "NEWT",
+    "name": "Mus musculus (mouse)"
+   }
+  ],
+  "projectDescription": "We developed a top-down proteomic approach to characterize late-stage, primary tumor tissues harvested from MMTV-PyVT mice. This methodology allowed us to expand the coverage for high MW proteoforms using a murine model of breast cancer.",
+  "projectTags": [
+   "Cancer (b/d-hpp)"
+  ],
+  "publicationDate": "2026-03-16",
+  "quantificationMethods": [],
+  "references": [
+   {
+    "doi": "10.1021/acs.jproteome.4c01044",
+    "pubmedID": 39936522,
+    "referenceLine": "Knott SJ, Tucholski T, Josyer H, Inman D, Friedl A, Zhu Y, Ge Y, Ponik SM. Deciphering Proteoform Landscape of Mammary Carcinoma by Top-Down Proteomics. J Proteome Res. 2025 24(3):1425-1438"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0004851",
+      "cvLabel": "BTO",
+      "name": "mammary ductal carcinoma cell"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:10090",
+      "cvLabel": "NEWT",
+      "name": "Mus musculus (Mouse)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Murine tumor samples seperated into TFA and HEPES extracts to detect post-translational modifications. The extracts were processed by a two-dimensional (2D) liquid chromatography combining size exclusion chromatography (SEC) with reverse phase chromatography (RPC) followed by high-resolution mass spectrometry (MS).",
+  "softwares": [],
+  "submissionDate": "2024-12-23",
+  "submissionType": "PARTIAL",
+  "title": "Top-down murine MMTV-PyMT proteoform landscape",
+  "totalFileDownloads": 0
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:51Z",
+ "source": "pride_v3"
+}

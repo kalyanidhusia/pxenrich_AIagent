@@ -1,0 +1,207 @@
+{
+ "accession": "PXD060185",
+ "record": {
+  "datasetFiles": [
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0010972000/IPX0010972001/RESULT.rar"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0010972000/IPX0010972001/RAW.rar"
+   }
+  ],
+  "datasetHistory": [
+   {
+    "PXPartner": "iProX",
+    "announcementXML": null,
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD060185",
+    "dataset_id": 60185,
+    "identifierDate": "2025-01-25T00:21:00Z",
+    "instrument": null,
+    "isLatestRevision": "N",
+    "keywordList": null,
+    "primarySubmitter": null,
+    "publication": null,
+    "reanalysisNumber": null,
+    "revisionDate": null,
+    "revisionNumber": 0,
+    "species": null,
+    "status": "ID requested",
+    "submissionDate": null,
+    "title": null
+   },
+   {
+    "PXPartner": null,
+    "announcementXML": "Submission_2025-01-27_03:24:13.985.xml",
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD060185",
+    "dataset_id": 60185,
+    "identifierDate": null,
+    "instrument": "timsTOF Pro",
+    "isLatestRevision": "N",
+    "keywordList": "submitter keyword: lactylproteomics, breast cancer; ",
+    "primarySubmitter": "Hao Wu",
+    "publication": "Dataset with its publication pending",
+    "reanalysisNumber": 0,
+    "revisionDate": null,
+    "revisionNumber": 1,
+    "species": "Homo sapiens",
+    "status": "announced",
+    "submissionDate": "2025-01-27T03:24:14Z",
+    "title": "4D label-free quantitative lactylproteomics analysis of breast cancer cells."
+   },
+   {
+    "PXPartner": null,
+    "announcementXML": "Submission_2025-09-11_20:10:37.676.xml",
+    "changeLogEntry": "2025-09-12: Add info",
+    "datasetIdentifier": "PXD060185",
+    "dataset_id": 60185,
+    "identifierDate": null,
+    "instrument": "timsTOF Pro",
+    "isLatestRevision": "Y",
+    "isReturnedVersion": "Y",
+    "keywordList": "submitter keyword: lactylproteomics, breast cancer; ",
+    "primarySubmitter": "Hao Wu",
+    "publication": "<a href=\"https://www.ncbi.nlm.nih.gov/pubmed/40849487\" target=\"_blank\">Liu et al. (2025)</a>",
+    "reanalysisNumber": 0,
+    "revisionDate": "2025-09-11T20:10:38Z",
+    "revisionNumber": 2,
+    "species": "Homo sapiens",
+    "status": "announced",
+    "submissionDate": null,
+    "title": "4D label-free quantitative lactylproteomics analysis of breast cancer cells"
+   }
+  ],
+  "datasetOrigins": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002868",
+      "name": "Original data"
+     }
+    ]
+   }
+  ],
+  "datasetSummary": {
+   "announceDate": "2025-01-24",
+   "hostingRepository": "iProX",
+   "terms": [
+    {
+     "accession": "MS:1002854",
+     "name": "Peer-reviewed dataset"
+    },
+    {
+     "accession": "MS:1002857",
+     "name": "Unsupported dataset by repository"
+    }
+   ]
+  },
+  "description": "4D label-free quantitative lactylproteomics analysis was performed to identify the differentially lactylated proteins between human normal mammary epithelial cell line (MCF 10A) and BC cells (MCF7, T-47D, and MDA-MB-468)",
+  "fullDatasetLinks": [
+   {
+    "accession": "MS:1002837",
+    "name": "iProX dataset URI",
+    "value": "http://www.iprox.org/page/project.html?id=IPX0010972000"
+   }
+  ],
+  "identifiers": [
+   {
+    "accession": "MS:1001919",
+    "name": "ProteomeXchange accession number",
+    "value": "PXD060185"
+   },
+   {
+    "accession": "MS:1001921",
+    "name": "ProteomeXchange accession number version number",
+    "value": "2"
+   },
+   {
+    "accession": "MS:1002836",
+    "name": "iProX dataset identifier",
+    "value": "IPX0010972000"
+   }
+  ],
+  "instruments": [
+   {
+    "accession": "MS:1003005",
+    "name": "timsTOF Pro"
+   }
+  ],
+  "keywords": [
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "lactylproteomics, breast cancer"
+   }
+  ],
+  "modifications": [
+   {
+    "accession": "MS:1002864",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "publications": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1000879",
+      "name": "PubMed identifier",
+      "value": "40849487"
+     },
+     {
+      "accession": "MS:1002866",
+      "name": "Reference",
+      "value": "Liu J, Zhao L, Yan M, Jin S, Shang L, Wang J, Wang Q, Zhao S, Shen Z, Liu T, Wu H, Pang D. H4K79 and H4K91 histone lactylation, newly identified lactylation sites enriched in breast cancer. Journal of Experimental &amp; Clinical Cancer Research. 2025 Aug 23;44(1):252-. doi:10.1186/s13046-025-03512-6. "
+     }
+    ]
+   }
+  ],
+  "sdrf_metadata": {
+   "external_sdrf_data_url": null,
+   "external_sdrf_ui_url": null,
+   "sdrf_best_source": null,
+   "sdrf_data": null,
+   "sdrf_source": {
+    "agentic": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "curated": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "repository": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    }
+   }
+  },
+  "species": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1001469",
+      "name": "taxonomy: scientific name",
+      "value": "Homo sapiens"
+     },
+     {
+      "accession": "MS:1001467",
+      "name": "taxonomy: NCBI TaxID",
+      "value": "9606"
+     }
+    ]
+   }
+  ],
+  "title": "4D label-free quantitative lactylproteomics analysis of breast cancer cells"
+ },
+ "repository": "iProX",
+ "retrieved_utc": "2026-12-23T03:07:56Z",
+ "source": "proxi_v0.1"
+}

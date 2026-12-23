@@ -1,0 +1,236 @@
+{
+ "accession": "PXD068299",
+ "record": {
+  "datasetFiles": [
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0013391000/IPX0013391001/XA02436LQ_Ctrl_DOX_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0013391000/IPX0013391001/XA02436LQ_Ctrl_DOX_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0013391000/IPX0013391001/XA02436LQ_Ctrl_DOX_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0013391000/IPX0013391001/XA02436LQ_Si_DOX_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0013391000/IPX0013391001/XA02436LQ_Si_DOX_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0013391000/IPX0013391001/XA02436LQ_Si_DOX_3.raw"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0013391000/IPX0013391001/allPeptides.txt"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0013391000/IPX0013391002/DE532LQ_Ctrl.TAM_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0013391000/IPX0013391002/DE532LQ_Ctrl.TAM_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0013391000/IPX0013391002/DE532LQ_Ctrl.TAM_3.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0013391000/IPX0013391002/DE532LQ_Si.TAM_1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0013391000/IPX0013391002/DE532LQ_Si.TAM_2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0013391000/IPX0013391002/DE532LQ_Si.TAM_3.raw"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0013391000/IPX0013391002/allPeptides.txt"
+   }
+  ],
+  "datasetHistory": [
+   {
+    "PXPartner": "iProX",
+    "announcementXML": null,
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD068299",
+    "dataset_id": 68299,
+    "identifierDate": "2025-09-11T17:25:24Z",
+    "instrument": null,
+    "isLatestRevision": "N",
+    "keywordList": null,
+    "primarySubmitter": null,
+    "publication": null,
+    "reanalysisNumber": null,
+    "revisionDate": null,
+    "revisionNumber": 0,
+    "species": null,
+    "status": "ID requested",
+    "submissionDate": null,
+    "title": null
+   },
+   {
+    "PXPartner": null,
+    "announcementXML": "Submission_2025-09-11_17:25:55.433.xml",
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD068299",
+    "dataset_id": 68299,
+    "identifierDate": null,
+    "instrument": "LCQ Deca XP Plus",
+    "isLatestRevision": "Y",
+    "isReturnedVersion": "Y",
+    "keywordList": "submitter keyword: breast cancer, apoptosis, proteomics, interference with FoxO3a; ",
+    "primarySubmitter": "Liying Sun",
+    "publication": "Dataset with its publication pending",
+    "reanalysisNumber": 0,
+    "revisionDate": null,
+    "revisionNumber": 1,
+    "species": "Homo sapiens",
+    "status": "announced",
+    "submissionDate": "2025-09-11T17:25:55Z",
+    "title": "Inhibition of apoptosis in  breast cancer cells by si-FoxO3a through the protein digestion and absorption signaling pathway"
+   }
+  ],
+  "datasetOrigins": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002868",
+      "name": "Original data"
+     }
+    ]
+   }
+  ],
+  "datasetSummary": {
+   "announceDate": "2025-09-11",
+   "hostingRepository": "iProX",
+   "terms": [
+    {
+     "accession": "MS:1002854",
+     "name": "Peer-reviewed dataset"
+    },
+    {
+     "accession": "MS:1002857",
+     "name": "Unsupported dataset by repository"
+    }
+   ]
+  },
+  "description": "Following 24-hour DOX treatment of MDA-MB-231 control cells and FoxO3a-interfered cells, cells were lysed, cell pellets were collected, and proteomic analysis was performed.",
+  "fullDatasetLinks": [
+   {
+    "accession": "MS:1002837",
+    "name": "iProX dataset URI",
+    "value": "http://www.iprox.org/page/project.html?id=IPX0013391000"
+   }
+  ],
+  "identifiers": [
+   {
+    "accession": "MS:1001919",
+    "name": "ProteomeXchange accession number",
+    "value": "PXD068299"
+   },
+   {
+    "accession": "MS:1002836",
+    "name": "iProX dataset identifier",
+    "value": "IPX0013391000"
+   }
+  ],
+  "instruments": [
+   {
+    "accession": "MS:1000169",
+    "name": "LCQ Deca XP Plus"
+   }
+  ],
+  "keywords": [
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "breast cancer, apoptosis, proteomics, interference with FoxO3a"
+   }
+  ],
+  "modifications": [
+   {
+    "accession": "MS:1002864",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "publications": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002858",
+      "name": "Dataset with its publication pending"
+     }
+    ]
+   }
+  ],
+  "sdrf_metadata": {
+   "external_sdrf_data_url": null,
+   "external_sdrf_ui_url": null,
+   "sdrf_best_source": null,
+   "sdrf_data": null,
+   "sdrf_source": {
+    "agentic": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "curated": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "repository": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    }
+   }
+  },
+  "species": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1001469",
+      "name": "taxonomy: scientific name",
+      "value": "Homo sapiens"
+     },
+     {
+      "accession": "MS:1001467",
+      "name": "taxonomy: NCBI TaxID",
+      "value": "9606"
+     }
+    ]
+   }
+  ],
+  "title": "Inhibition of apoptosis in  breast cancer cells by si-FoxO3a through the protein digestion and absorption signaling pathway"
+ },
+ "repository": "iProX",
+ "retrieved_utc": "2026-12-23T03:08:25Z",
+ "source": "proxi_v0.1"
+}

@@ -1,0 +1,287 @@
+{
+ "accession": "PXD073739",
+ "record": {
+  "datasetFiles": [
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0015408000/IPX0015408001/20250525-LJP-C.msf"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0015408000/IPX0015408001/20250525-LJP-C.raw"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0015408000/IPX0015408001/20250616-LJP-CK18-3.msf"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0015408000/IPX0015408001/20250616-LJP-CK18-2.msf"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0015408000/IPX0015408001/20250616-LJP-CK18-2.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0015408000/IPX0015408001/20250616-LJP-CK18-3.raw"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0015408000/IPX0015408002/F007086.csv"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0015408000/IPX0015408002/20250525-LJP-K.msf"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0015408000/IPX0015408002/20250525-LJP-K.raw"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0015408000/IPX0015408002/20250616-LJP-E1.msf"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0015408000/IPX0015408002/20250616-LJP-E1.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0015408000/IPX0015408002/LJP-1.raw"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0015408000/IPX0015408003/20250616-LJP-CARM13.msf"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0015408000/IPX0015408003/20250616-LJP-CARM13.raw"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0015408000/IPX0015408003/20250616-LJP-CARM12.msf"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0015408000/IPX0015408003/20250616-LJP-CARM12.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0015408000/IPX0015408003/20250616-LJP-E2.raw"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0015408000/IPX0015408003/20250616-LJP-E2.msf"
+   }
+  ],
+  "datasetHistory": [
+   {
+    "PXPartner": "iProX",
+    "announcementXML": null,
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD073739",
+    "dataset_id": 73739,
+    "identifierDate": "2026-01-28T17:36:20Z",
+    "instrument": null,
+    "isLatestRevision": "N",
+    "keywordList": null,
+    "primarySubmitter": null,
+    "publication": null,
+    "reanalysisNumber": null,
+    "revisionDate": null,
+    "revisionNumber": 0,
+    "species": null,
+    "status": "ID requested",
+    "submissionDate": null,
+    "title": null
+   },
+   {
+    "PXPartner": null,
+    "announcementXML": "Submission_2026-03-15_17:35:10.412.xml",
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD073739",
+    "dataset_id": 73739,
+    "identifierDate": null,
+    "instrument": "Orbitrap Fusion",
+    "isLatestRevision": "N",
+    "keywordList": "submitter keyword: bone metastasis, breast cancer, osteoclastogenesis, large oncosomes; ",
+    "primarySubmitter": "Jinpeng Luo",
+    "publication": "Dataset with its publication pending",
+    "reanalysisNumber": 0,
+    "revisionDate": null,
+    "revisionNumber": 1,
+    "species": "Homo sapiens",
+    "status": "announced",
+    "submissionDate": "2026-03-15T17:35:10Z",
+    "title": "Targeting RANKL-Independent Osteoclastogenesis Overcomes Denosumab Resistance in ER+ Breast Cancer Bone Metastasis"
+   },
+   {
+    "PXPartner": null,
+    "announcementXML": "Submission_2026-06-30_18:31:12.377.xml",
+    "changeLogEntry": "2026-07-01: Add info",
+    "datasetIdentifier": "PXD073739",
+    "dataset_id": 73739,
+    "identifierDate": null,
+    "instrument": "Orbitrap Fusion",
+    "isLatestRevision": "Y",
+    "isReturnedVersion": "Y",
+    "keywordList": "submitter keyword: bone metastasis, breast cancer, osteoclastogenesis, large oncosomes; ",
+    "primarySubmitter": "Jinpeng Luo",
+    "publication": "<a href=\"https://www.ncbi.nlm.nih.gov/pubmed/42138086\" target=\"_blank\">Lin et al. (2026)</a>",
+    "reanalysisNumber": 0,
+    "revisionDate": "2026-06-30T18:31:13Z",
+    "revisionNumber": 2,
+    "species": "Homo sapiens",
+    "status": "announced",
+    "submissionDate": null,
+    "title": "Targeting RANKL-Independent Osteoclastogenesis Overcomes Denosumab Resistance in ER+ Breast Cancer Bone Metastasis"
+   }
+  ],
+  "datasetOrigins": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002868",
+      "name": "Original data"
+     }
+    ]
+   }
+  ],
+  "datasetSummary": {
+   "announceDate": "2026-01-29",
+   "hostingRepository": "iProX",
+   "terms": [
+    {
+     "accession": "MS:1002854",
+     "name": "Peer-reviewed dataset"
+    },
+    {
+     "accession": "MS:1002857",
+     "name": "Unsupported dataset by repository"
+    }
+   ]
+  },
+  "description": "Bone metastasis remains a major cause of morbidity in ER+ breast cancer, with RANKL inhibitor resistance emerging as a critical clinical challenge. Nearly 40% of patients develop progressive skeletal lesions despite denosumab therapy, highlighting an urgent need to identify resistance mechanisms and alternative therapeutic strategies. We identified a RANKL-independent osteoclast activation pathway mediated by the CRKL/circCCDC50/NFATc1 axis. Mechanistically, CRKL promotes EIF4A3-dependent circCCDC50 biogenesis, which is packaged into large oncosomes and transferred to osteoclast precursors. Nuclear circCCDC50 recruits CARM1 to epigenetically activate NFATc1 transcription, establishing a self-reinforcing loop that sustains osteolysis despite RANKL blockade. Pharmacological inhibition of CARM1 (TP-064) effectively suppresses osteoclastogenesis and bone metastasis in denosumab-resistant models. These findings reveal a targetable resistance mechanism and provide a clinically actionable strategy to overcome microenvironment-driven metastasis through dual targeting of tumor and bone niches.",
+  "fullDatasetLinks": [
+   {
+    "accession": "MS:1002837",
+    "name": "iProX dataset URI",
+    "value": "http://www.iprox.org/page/project.html?id=IPX0015408000"
+   }
+  ],
+  "identifiers": [
+   {
+    "accession": "MS:1001919",
+    "name": "ProteomeXchange accession number",
+    "value": "PXD073739"
+   },
+   {
+    "accession": "MS:1001921",
+    "name": "ProteomeXchange accession number version number",
+    "value": "2"
+   },
+   {
+    "accession": "MS:1002836",
+    "name": "iProX dataset identifier",
+    "value": "IPX0015408000"
+   }
+  ],
+  "instruments": [
+   {
+    "accession": "MS:1002416",
+    "name": "Orbitrap Fusion"
+   }
+  ],
+  "keywords": [
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "bone metastasis, breast cancer, osteoclastogenesis, large oncosomes"
+   }
+  ],
+  "modifications": [
+   {
+    "accession": "MS:1002864",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "publications": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1000879",
+      "name": "PubMed identifier",
+      "value": "42138086"
+     },
+     {
+      "accession": "MS:1002866",
+      "name": "Reference",
+      "value": "Lin Q, Luo J, Duan Z, Luo J, Zhang W, Xia Y, Zeng Y, Fang X, Liang J, Chen J, Lin Q, Quan Y, Hu R, Liu H, Liu Q, Li J, Gong C. Targeting RANKL-independent osteoclastogenesis overcomes denosumab resistance in models of ER+ breast cancer bone metastasis. Journal of Clinical Investigation. 2026 May 15;136(10):e199285-. doi:10.1172/JCI199285. "
+     }
+    ]
+   }
+  ],
+  "sdrf_metadata": {
+   "external_sdrf_data_url": null,
+   "external_sdrf_ui_url": null,
+   "sdrf_best_source": null,
+   "sdrf_data": null,
+   "sdrf_source": {
+    "agentic": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "curated": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "repository": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    }
+   }
+  },
+  "species": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1001469",
+      "name": "taxonomy: scientific name",
+      "value": "Homo sapiens"
+     },
+     {
+      "accession": "MS:1001467",
+      "name": "taxonomy: NCBI TaxID",
+      "value": "9606"
+     }
+    ]
+   }
+  ],
+  "title": "Targeting RANKL-Independent Osteoclastogenesis Overcomes Denosumab Resistance in ER+ Breast Cancer Bone Metastasis"
+ },
+ "repository": "iProX",
+ "retrieved_utc": "2026-12-23T03:08:31Z",
+ "source": "proxi_v0.1"
+}

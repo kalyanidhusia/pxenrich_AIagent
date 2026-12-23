@@ -1,0 +1,159 @@
+{
+ "accession": "PXD053787",
+ "record": {
+  "accession": "PXD053787",
+  "additionalAttributes": [],
+  "botCount": 2279,
+  "countries": [
+   "Netherlands"
+  ],
+  "dataProcessingProtocol": "Samples were measured with LC-MS and raw data files from the Orbitrap Fusion mass spectrometer were processed. From the raw data files of the Orbitrap Fusion mass spectrometer, MS/MS spectra were extracted and converted into mgf files using MSConvert of ProteoWizard1 (version 3.0.06245). All mgf files were analyzed using Mascot (version 2.3.02; the Matrix Science, London, UK), which was used to perform searches against the Uniprot_sprot_2015_11 database; Homo sapiens species restriction. For the database search the following settings were used: a maximum of two miss cleavages, oxidation as a variable modification of methionine, carbamidomethylation as a fixed modification of cysteine and trypsin was set as enzyme. A peptide mass tolerance of 10 ppm and a fragment mass tolerance of 0.5 Da were allowed. An ion score of 40 was used as cut-off value. Scaffold software (version 4.8.3, Portland, OR) was used to identify peptides and proteins. Identified proteins of each type of breast cancer cell lines, that were co-cultured with either activated T lymphocytes or conditioned media were compared to those of cancer cells cultured without activated T lymphocytes. The comparison was based on Anova analysis using Scaffold software, and the p values of all proteins were considered differentially expressed if p < 0.05. The selection procedure of relevant proteins was based on significant expressional difference before and after T cell contact and functional properties related to cell migration and/or cell locomotion.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   }
+  ],
+  "doi": "10.6019/PXD053787",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000428",
+    "cvLabel": "PRIDE",
+    "name": "Bottom-up proteomics"
+   }
+  ],
+  "hubCount": 1998,
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000398",
+    "cvLabel": "PRIDE",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002416",
+    "cvLabel": "MS",
+    "name": "Orbitrap Fusion"
+   }
+  ],
+  "keywords": [
+   "Breast cancer; brain metastasis; blood-brain barrier; proteomics; liquid chromatography-mass spectrometry; coronin-1a"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organicCount": 101,
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "CL:0000066",
+    "cvLabel": "CL",
+    "name": "Epithelial cell"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "projectDescription": "Background: In previous work we discovered that T lymphocytes play a prominent role in the rise of brain metastases of ER-negative breast cancers. In the present study we explored expressional changes due to T cell contact associated with penetration through the BBB for breast cancer cell lines derived from cancers with various affinities for brain.  Methods: Differential expression of proteins was identified by comparing the proteomes of the breast cancer cells before and after co-culture with T cells by using liquid chromatography-mass spectrometry (LC-MS). siRNA was used to silence protein expression in the tumor cells and the artificial BBB model was employed to study the effects on passage of the breast carcinoma cell lines. Results: Mass spectrometry-based proteomics revealed significant alterations in the expression of 35 proteins by the breast cancer cell lines upon T cell contact. Among the proteins is coronin-1A, a protein related to cell motility. Knockdown of CORO1A in the breast cancer cells reduced their ability to cross the artificial BBB to 60%. The effects were significantly less for the cell line derived from breast cancer with affinity for brain. The expression of coronin-1A was confirmed by immunohistochemistry and RT-PCR of 52 breast cancer samples of patients with metastasized breast cancers, with and without brain locations. Lastly, CORO1A upregulation was validated in a publicly available mRNA expression database from 204 primary breast cancers with known metastatic sites.  Conclusions: We conclude that T lymphocytes trigger cancer cells to express proteins including coronin-1A thereby facilitating their passage through an in vitro BBB. In addition, a prominent role of coronin-1A in the formation of cerebral metastases in breast cancer patients is strongly suggestive by its upregulation in tissue samples of breast cancer patients with brain metastases.",
+  "projectTags": [],
+  "publicationDate": "2025-02-24",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000436",
+    "cvLabel": "PRIDE",
+    "name": "Spectrum counting"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1038/s41598-024-83301-x",
+    "pubmedID": 39733107,
+    "referenceLine": "Kros JM, Zeneyedpour L, Pedrosa RMSM, Belcaid Z, Dik WA, Luider TM, Mustafa DAM. T cell induced expression of Coronin-1A facilitates blood-brain barrier transmigration of breast cancer cells. Sci Rep. 2024 14(1):31516"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture"
+     },
+     {
+      "accession": "CL:0000066",
+      "cvLabel": "CL",
+      "name": "epithelial cell"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Breast cancer cell lines The MDA-MB-231 cell line is ER, PR, and E-cadherin negative and expresses mutated p53 and was isolated from an invasive ductal carcinoma [4]. The MDA-MB-231 genome clusters with basal subtype of breast cancer. The cells lack HER2 and are commonly used as a model for triple-negative breast cancer. MDA-MB-231 cells are known to seed to lymph nodes upon orthotopic transplantation in mice. Various cell lines derived from MDA-MB-231 were selected for specific metastatic predilection among which line MDA-MB-231-B2M2 that preferentially metastasizes to brain [3]. The SK-BR-3 (SKBR3) cells were isolated in 1970 from pleural effusion of a breast adenocarcinoma patient. This cell line overexpresses Her2 and is a preferential model for Her2 positive breast cancer with metastatic potential without organ-specificity [1] . Cell line culture procedure Human astrocytes (ScienCell) were cultured in astrocyte medium (AM, ScienCell) supplemented with 1% astrocyte growth factors (AGS, ScienCell), 2% fetal bovine serum (FBS, ScienCell), and 1% penicillin and streptomycin (P/S, ScienCell). Human umbilical vein endothelial cells (HUVECs, ScienCell) were cultured in endothelial cell medium (ECM, ScienCell) supplemented with 1% endothelial cell growth factors (ECGS, ScienCell), 5% FBS, and 1% P/S. Human astrocytes and HUVECs were used between passage 2 and 5. Breast cancer cell lines were cultured in RPMI-1640 with L-glutamine (BioWhittaker®) medium supplemented with 10% FBS and 1% P/S, and 1% gentamicin was added to the breast cancer cells. All cell lines were cultured at 37˚C, in a humidified incubator with 5% CO2. Cell pellet preparation for LC-MS and RT-PCR measurements Co-culturing experiments were repeated twice for proteomics and genomics measurements. Following the first five days of the co-culture procedure, the T lymphocytes were removed by three consecutive vigorous PBS-washing steps. The tumor cells were trypsinized, collected into sterile tubes, and washed with PBS in six consecutive steps. During the last wash step, cells were collected in 1.5 ml Eppendorf tubes, centrifuged for five minutes at 1,000 g, and the presence of residual T cells was excluded by screening for CD3, CD4, and CD8. The supernatant was removed and the cell pellets were snap-frozen in dry ice and stored at -80˚C until further use. Protein digestion and proteomics measurements  Frozen cell pellets were re-suspended in 50 μL 0.1% RapiGest buffer (Waters Corporation, Milford, MA) and cells were disrupted by external sonification for one minute at 70% amplitude at a maximum temperature of 25˚C (Branson Ultrasonics, Danbury, CT). A reducing agent, 0.5 M DL-dithiothreitol (Sigma-Aldrich), was added to a final concentration of 5 mM and the samples were incubated at 60°C for 30 minutes. Iodoacetamide (Sigma-Aldrich) alkylating reagent was added to a final concentration of 15 mM and samples were kept in the dark for 30 minutes. For protein digestion to each sample, 0.5 µg trypsin gold, mass spectrometry grade (Promega, Madison, WI), was added and incubated overnight at 37 °C. To stop the digestion, the pH of the solution was adjusted to pH < 2 with trifluoroacetic acid (TFA, Sigma-Aldrich) to a final percentage of 0.5%. Protein samples were incubated at 37˚C for 30 to 45 minutes. Subsequently, these samples were spun at maximum speed for 40 minutes at 4˚C. The supernatant was transferred into sterile LC-vials to be measured with LC-MS, as previously described [16].",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001207",
+    "cvLabel": "MS",
+    "name": "Mascot"
+   }
+  ],
+  "submissionDate": "2024-07-09",
+  "submissionType": "COMPLETE",
+  "title": "T Lymphocytes induce the expression of Coronin-1A in breast cancer cells enabling the transmigration through a blood-brain-barrier model",
+  "totalFileDownloads": 4378
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:39Z",
+ "source": "pride_v3"
+}

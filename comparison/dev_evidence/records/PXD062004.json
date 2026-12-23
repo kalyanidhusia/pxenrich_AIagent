@@ -1,0 +1,371 @@
+{
+ "accession": "PXD062004",
+ "record": {
+  "datasetFiles": [
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/IBC_14.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/IBC_9.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/IBC_2.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/IBC_13.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_18.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/IBC_4.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_10.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/IBC_6.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/IBC_11.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_22.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/IBC_12.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_12.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_14.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/IBC_3.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_8.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_16.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_15.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_17.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/IBC_1.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_9.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_21.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/IBC_7.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_20.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_11.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_3.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_19.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/IBC_10.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_24.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_7.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_23.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_25.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/IBC_8.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_6.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_2.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/IBC_15.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_1.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/IBC_5.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_5.zip"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/DCIS_4.zip"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/report.pg_matrix.tsv"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0011392000/IPX0011392002/uniprot_proteomeUP000005640_human_20230504.fasta"
+   }
+  ],
+  "datasetHistory": [
+   {
+    "PXPartner": "iProX",
+    "announcementXML": null,
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD062004",
+    "dataset_id": 62004,
+    "identifierDate": "2025-03-18T18:56:12Z",
+    "instrument": null,
+    "isLatestRevision": "N",
+    "keywordList": null,
+    "primarySubmitter": null,
+    "publication": null,
+    "reanalysisNumber": null,
+    "revisionDate": null,
+    "revisionNumber": 0,
+    "species": null,
+    "status": "ID requested",
+    "submissionDate": null,
+    "title": null
+   },
+   {
+    "PXPartner": null,
+    "announcementXML": "Submission_2025-03-18_18:56:54.326.xml",
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD062004",
+    "dataset_id": 62004,
+    "identifierDate": null,
+    "instrument": "timsTOF Pro",
+    "isLatestRevision": "Y",
+    "isReturnedVersion": "Y",
+    "keywordList": "submitter keyword: MSI, LMD, breast cancer; ",
+    "primarySubmitter": "Shuhai Lin",
+    "publication": "Dataset with its publication pending",
+    "reanalysisNumber": 0,
+    "revisionDate": null,
+    "revisionNumber": 1,
+    "species": "Homo sapiens",
+    "status": "announced",
+    "submissionDate": "2025-03-18T18:56:54Z",
+    "title": "Integrative spatially-resolved multi-omics analysis reveals metabolic evolution of the transition to invasive breast cancer"
+   }
+  ],
+  "datasetOrigins": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002868",
+      "name": "Original data"
+     }
+    ]
+   }
+  ],
+  "datasetSummary": {
+   "announceDate": "2025-03-18",
+   "hostingRepository": "iProX",
+   "terms": [
+    {
+     "accession": "MS:1002854",
+     "name": "Peer-reviewed dataset"
+    },
+    {
+     "accession": "MS:1002857",
+     "name": "Unsupported dataset by repository"
+    }
+   ]
+  },
+  "description": "We performed LMD (Laser Microdissection) on breast cancer tumor tissue, conducted 4-D proteomics, and explored the protein changes during the evolution from DCIS (Ductal Carcinoma in Situ) to IBC (Invasive Breast Cancer) regions.",
+  "fullDatasetLinks": [
+   {
+    "accession": "MS:1002837",
+    "name": "iProX dataset URI",
+    "value": "http://www.iprox.org/page/project.html?id=IPX0011392000"
+   }
+  ],
+  "identifiers": [
+   {
+    "accession": "MS:1001919",
+    "name": "ProteomeXchange accession number",
+    "value": "PXD062004"
+   },
+   {
+    "accession": "MS:1002836",
+    "name": "iProX dataset identifier",
+    "value": "IPX0011392000"
+   }
+  ],
+  "instruments": [
+   {
+    "accession": "MS:1003005",
+    "name": "timsTOF Pro"
+   }
+  ],
+  "keywords": [
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "MSI, LMD, breast cancer"
+   }
+  ],
+  "modifications": [
+   {
+    "accession": "MS:1002864",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "publications": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002858",
+      "name": "Dataset with its publication pending"
+     }
+    ]
+   }
+  ],
+  "sdrf_metadata": {
+   "external_sdrf_data_url": null,
+   "external_sdrf_ui_url": null,
+   "sdrf_best_source": null,
+   "sdrf_data": null,
+   "sdrf_source": {
+    "agentic": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "curated": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "repository": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    }
+   }
+  },
+  "species": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1001469",
+      "name": "taxonomy: scientific name",
+      "value": "Homo sapiens"
+     },
+     {
+      "accession": "MS:1001467",
+      "name": "taxonomy: NCBI TaxID",
+      "value": "9606"
+     }
+    ]
+   }
+  ],
+  "title": "Integrative spatially-resolved multi-omics analysis reveals metabolic evolution of the transition to invasive breast cancer"
+ },
+ "repository": "iProX",
+ "retrieved_utc": "2026-12-23T03:08:04Z",
+ "source": "proxi_v0.1"
+}

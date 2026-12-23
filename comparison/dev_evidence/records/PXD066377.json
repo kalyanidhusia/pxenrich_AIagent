@@ -1,0 +1,201 @@
+{
+ "accession": "PXD066377",
+ "record": {
+  "datasetFiles": [
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0012471000/IPX0012471002/SL-mashuai-AF-1-20241104.raw"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0012471000/IPX0012471002/proteinGroups.txt"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0012471000/IPX0012471002/SL-mashuai-AF-2-20241104.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0012471000/IPX0012471002/SL-mashuai-AF-3-20241104.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0012471000/IPX0012471002/SL-mashuai-ctrl-1-20241104.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0012471000/IPX0012471002/SL-mashuai-ctrl-2-20241104.raw"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0012471000/IPX0012471002/SL-mashuai-ctrl-3-20241104.raw"
+   }
+  ],
+  "datasetHistory": [
+   {
+    "PXPartner": "iProX",
+    "announcementXML": null,
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD066377",
+    "dataset_id": 66377,
+    "identifierDate": "2025-07-21T20:28:07Z",
+    "instrument": null,
+    "isLatestRevision": "N",
+    "keywordList": null,
+    "primarySubmitter": null,
+    "publication": null,
+    "reanalysisNumber": null,
+    "revisionDate": null,
+    "revisionNumber": 0,
+    "species": null,
+    "status": "ID requested",
+    "submissionDate": null,
+    "title": null
+   },
+   {
+    "PXPartner": null,
+    "announcementXML": "Submission_2025-07-21_20:28:23.072.xml",
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD066377",
+    "dataset_id": 66377,
+    "identifierDate": null,
+    "instrument": "Q Exactive",
+    "isLatestRevision": "Y",
+    "isReturnedVersion": "Y",
+    "keywordList": "submitter keyword: Auranofin, TOPBP1, breast cancer; ",
+    "primarySubmitter": "Shuai Ma",
+    "publication": "Dataset with its publication pending",
+    "reanalysisNumber": 0,
+    "revisionDate": null,
+    "revisionNumber": 1,
+    "species": "Homo sapiens",
+    "status": "announced",
+    "submissionDate": "2025-07-21T20:28:23Z",
+    "title": "Auranofin improves chemotherapeutic response of breast tumor by targeting TOPBP1-nucleated protein complexes"
+   }
+  ],
+  "datasetOrigins": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002868",
+      "name": "Original data"
+     }
+    ]
+   }
+  ],
+  "datasetSummary": {
+   "announceDate": "2025-07-21",
+   "hostingRepository": "iProX",
+   "terms": [
+    {
+     "accession": "MS:1002854",
+     "name": "Peer-reviewed dataset"
+    },
+    {
+     "accession": "MS:1002857",
+     "name": "Unsupported dataset by repository"
+    }
+   ]
+  },
+  "description": "Genome instability is most commonly caused by replication stress, which also renders cancer cells extremely vulnerable once their response to replication stress is impeded. Topoisomerase II binding protein 1 (TOPBP1), an allosteric activator of ataxia telangiectasia and Rad3 related (ATR) kinase, coordinates ATR in replication stress response and has emerged as a potential therapeutic target for tumors. Here, we identify auranofin, the FDA-approved drug for rheumatoid arthritis, as a lead compound capable of binding to the BRCT 7-8 domains and blocking TOPBP1 interaction with PHF8 and FANCJ. The liquid-liquid phase separation (LLPS) of TOPBP1 was also disrupted by auranofin. Through targeting these TOPBP1-nucleated molecular machineries, auranofin leads to an accumulation of replication defects by impairing ATR activation and attenuating RPA loading on perturbed replication forks, and it shows significant anti-breast tumor activity in combination with PARP inhibitor (PARPi). This study provides mechanistic insights into how auranofin challenges replication integrity and expands the application of this FDA-approved drug in breast tumor intervention.",
+  "fullDatasetLinks": [
+   {
+    "accession": "MS:1002837",
+    "name": "iProX dataset URI",
+    "value": "http://www.iprox.org/page/project.html?id=IPX0012471000"
+   }
+  ],
+  "identifiers": [
+   {
+    "accession": "MS:1001919",
+    "name": "ProteomeXchange accession number",
+    "value": "PXD066377"
+   },
+   {
+    "accession": "MS:1002836",
+    "name": "iProX dataset identifier",
+    "value": "IPX0012471000"
+   }
+  ],
+  "instruments": [
+   {
+    "accession": "MS:1001911",
+    "name": "Q Exactive"
+   }
+  ],
+  "keywords": [
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "Auranofin, TOPBP1, breast cancer"
+   }
+  ],
+  "modifications": [
+   {
+    "accession": "MS:1002864",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "publications": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002858",
+      "name": "Dataset with its publication pending"
+     }
+    ]
+   }
+  ],
+  "sdrf_metadata": {
+   "external_sdrf_data_url": null,
+   "external_sdrf_ui_url": null,
+   "sdrf_best_source": null,
+   "sdrf_data": null,
+   "sdrf_source": {
+    "agentic": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "curated": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "repository": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    }
+   }
+  },
+  "species": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1001469",
+      "name": "taxonomy: scientific name",
+      "value": "Homo sapiens"
+     },
+     {
+      "accession": "MS:1001467",
+      "name": "taxonomy: NCBI TaxID",
+      "value": "9606"
+     }
+    ]
+   }
+  ],
+  "title": "Auranofin improves chemotherapeutic response of breast tumor by targeting TOPBP1-nucleated protein complexes"
+ },
+ "repository": "iProX",
+ "retrieved_utc": "2026-12-23T03:08:20Z",
+ "source": "proxi_v0.1"
+}

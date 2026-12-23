@@ -1,0 +1,162 @@
+{
+ "accession": "PXD051176",
+ "record": {
+  "accession": "PXD051176",
+  "additionalAttributes": [],
+  "countries": [
+   "Spain"
+  ],
+  "dataProcessingProtocol": "Data analysis Raw files were processed with MaxQuant (v1.5.3.30) using the standard settings against a mouse protein database (UniProtKB/Swiss-Prot and TrEMBL, 2016; 43,539 sequences) supplemented with contaminants. Carbamidomethylation of cysteines was set as a fixed modification, whereas oxidation of methionines and protein N-terminal acetylation were set as variable modifications. The minimal peptide length was set to 7 amino acids, and a maximum of 2 tryptic missed cleavages were allowed. Results were filtered at a FDR of 0.01 (peptide and protein level). Afterwards, the “proteinGroup.txt” file was loaded in Prostar package (v1.28.5) (Wieczorek et al. 2017) for further statistical analysis. Reporter intensities were Log2-transformed and normalized using Loess function. Only proteins with a log2 ratio <-0.25 or >0.25 and p-value<0.05 (FDR<8%) (Limma) were defined as regulated. The output was uploaded in Perseus (v1.6.7.0) for further analysis.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000428",
+    "cvLabel": "PRIDE",
+    "name": "Bottom-up proteomics"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002864",
+    "cvLabel": "MS",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002523",
+    "cvLabel": "MS",
+    "name": "Q Exactive HF"
+   }
+  ],
+  "keywords": [
+   "Platelets",
+   "Breast cancer",
+   "Pre-metastatic niche",
+   "Itraq",
+   "High fat diet"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000089",
+    "cvLabel": "BTO",
+    "name": "Blood"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "CL:0000233",
+    "cvLabel": "CL",
+    "name": "Platelet"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:10090",
+    "cvLabel": "NEWT",
+    "name": "Mus musculus (mouse)"
+   }
+  ],
+  "otherOmicsLinks": [
+   "geo:GSE237839"
+  ],
+  "projectDescription": "Metastasis involves dynamic interactions between tumor cells and the tumor microenvironment. Obesity has emerged as a significant contributor to tumor progression, particularly in breast cancer (BC). This study explores the impact of obesity on BC metastasis, focusing on the role of platelets and the formation of premetastatic niches (PMN). We found that high fat diet (HFD) leads to a basal pre-activation of platelets in circulation and endothelial cells in the lungs promoting the formation of “obese PMNs”. We observed that Fibronectin (FN) expression is upregulated both in platelets and endothelial cells in the lung of HFD-fed mice. We found that HFD led to enhanced interaction between platelets, tumor cells and endothelial cells within the PMN, increasing tumor cell homing and metastasis. Importantly, therapeutic interventions such as anti-platelet antibody administration or dietary restriction showed reduced metastatic cell homing and outgrowth. Moreover, FN blocking reduced tumor cell interaction with endothelial cell in HFD conditions. Importantly, analysis of coagulation parameters in triple negative BC patients before neoadjuvant treatment showed that subjects with reduced partial thromboplastin had a significantly shorter time to relapse. These findings highlight the significance of obesity-related factors and platelet-mediated coagulation in metastasis, suggesting potential therapeutic interventions and prognostic markers for BC patients.",
+  "projectTags": [],
+  "publicationDate": "2025-03-22",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000313",
+    "cvLabel": "PRIDE",
+    "name": "iTRAQ"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1038/S41467-025-57938-9",
+    "pubmedID": 0
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000089",
+      "cvLabel": "BTO",
+      "name": "blood"
+     },
+     {
+      "accession": "CL:0000233",
+      "cvLabel": "CL",
+      "name": "platelet"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:10090",
+      "cvLabel": "NEWT",
+      "name": "Mus musculus (Mouse)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Sample preparation for proteomic analysis Cells were lysed using 7 M urea and 2 M thiourea in 100 mM HEPES, pH 7.5, supplemented with 1:1,000 (v/v) benzonase (Novagen) and 1:100 (v/v) protease inhibitor cocktail (Thermo Fisher Scientific).The protein concentration was measured with the Qubit® Protein Assay Kit, with BSA as the standard. Samples (110 μg) were digested by means of the standard FASP protocol. Briefly, proteins were reduced (15 mM TCEP, 30 min at RT), alkylated (30 mM CAA, 20 min in the dark at RT), and sequentially digested with Lys-C (Wako) (protein/enzyme ratio of 1:50, overnight at RT) and trypsin (Promega) (protein/enzyme ratio of 1:100, 6 h at 37°C). Peptides were labelled using iTRAQ Reagent 8-plex (Sciex) following the manufacturer’s instructions. Samples were mixed at 1:1 ratios based on the total amount of peptide, which was determined from an aliquot by comparing overall signal intensities on a regular liquid chromatography tandem mass spectrometry (LC-MS/MS) run. The final mixture was finally desalted using a Sep-Pak C18 cartridge (Waters) and dried. High pH reverse phase chromatography Peptides were pre-fractionated offline by means of high pH reverse phase chromatography using an Ultimate 3000 HPLC system equipped with a sample collector. Briefly, peptides were dissolved in 100 µL of phase A (10 mM NH4OH) and loaded onto a XBridge BEH130 C18 column (3.5 µm, 150 mm length and 1 mm ID) (Waters). Phase B was 10 mM NH4OH in 90% CH3CN. The following gradient (flow rate of 100 µL/min) was used: 0-50 min 0-25% B, 50-56 min 25-60% B, 56-57 min 60-90% B. 50 fractions were collected and concatenated into 15 fractions. Mass spectrometry  LC-MS/MS was done by coupling a nanoLC-Ultra 1D+ System (Eksigent) to an Impact Mass Spectrometer (Bruker) via a Captivespray Source (Bruker) supplemented with a nanoBooster operated at 0.2 bar/minute with isopropanol as a dopant. Peptides were loaded into a trap column (NS-MP-10 BioSphere C18 5 μm, 20-mm length, Nanoseparations) for 10 minutes at a flow rate of 2.5 μl/minute in 0.1% formic acid (FA). Then, peptides were transferred to an analytical column (ReproSil Pur C18-AQ 2.4 μm, 500-mm length and 0.075-mm ID) and separated using a 95-minute gradient (buffer A: 4% acetonitrile [ACN], 0.1% FA; buffer B: 100% ACN, 0.1% FA) at a flow rate of 250 nl/minute. The gradients used were: 0–2 minutes, 6% B; 2–80 minutes, 30% B; 80.5–87.5 minutes, 98% B; 88–95 minutes, 2% B. The peptides were electrosprayed (1.35 kV) into the mass spectrometer with a heated capillary temperature of 180°C. The mass spectrometer was operated in the data-dependent mode, with an automatic switch between MS (80-1,600 m/z) and MS/MS (80–1,600 m/z) scans using a top-30 method (threshold signal ≥ 500 counts, z ≥ 2 and m/z ≥ 350). An active exclusion of 30 seconds was used. The precursor intensities were reevaluated in the MS scan (n) regarding their values in the previous MS scan (n minus 1). Any m/z intensity exceeding 5 times the measured value in the preceding MS scan was reconsidered for MS/MS. Peptides were isolated using a 2 Th window and fragmented using collision-induced dissociation (CID), with a collision energy of 23 to 56 eV as a function of the m/z value.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001583",
+    "cvLabel": "MS",
+    "name": "MaxQuant"
+   }
+  ],
+  "submissionDate": "2024-04-03",
+  "submissionType": "PARTIAL",
+  "title": "Impact of high fat diet and platelet activation on pre-metastatic niche formation",
+  "totalFileDownloads": 334
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:30Z",
+ "source": "pride_v3"
+}

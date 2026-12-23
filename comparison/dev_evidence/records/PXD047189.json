@@ -1,0 +1,123 @@
+{
+ "accession": "PXD047189",
+ "record": {
+  "accession": "PXD047189",
+  "additionalAttributes": [],
+  "countries": [
+   "Germany"
+  ],
+  "dataProcessingProtocol": "Data analysis was performed using MaxQuant software (version 1.5.8.3). Data were loaded into the software and labeled as fractions corresponding to the experiment (ten fractions for each replicate). Spectra were searched against the human FASTA database, which was obtained from Uniprot in October 2014 and contains 20193 entries. An additional contamination database was used (provided by the software). Cysteine carbamidomethylation was set as fixed modification, oxidation on methionine and N-terminal acetylation were set as variable modifications. Arg6 and Lys6 were set as heavy labeled amino acids. Trypsin was selected as the enzyme; two missed cleavages were allowed. The minimum peptide length was set to six amino acids. Identified peptides were filtered to a false discovery rate of 1%. Default parameters were used for all other settings. For protein identification, only those peptide sequences determined from the mass spectrometry data that corresponded to a single individual protein (unique peptides) were considered.",
+  "diseases": [],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000428",
+    "cvLabel": "PRIDE",
+    "name": "Bottom-up proteomics"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00544",
+    "cvLabel": "MOD",
+    "name": "6x(13)C labeled residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002416",
+    "cvLabel": "MS",
+    "name": "Orbitrap Fusion"
+   }
+  ],
+  "keywords": [
+   "Genomic instability",
+   "Premature mitotic entry",
+   "Breast cancer",
+   "Homologous recombination",
+   "Poly-(adp-ribose)"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "otherOmicsLinks": [
+   "arrayexpress:E-MTAB-7071"
+  ],
+  "projectDescription": "Genome instability is a fundamental feature and hallmark of cancer associated with aggressiveness, drug resistance and poor prognosis. Here, we provide evidence for an essential function of the Retinoic acid-induced 2 (RAI2) protein as a suppressor of genome instability. Analysis of clinical samples revealed that in primary breast tumors, low RAI2 gene expression is significantly associated with genomically unstable tumors and poor prognosis. RAI2 depletion in breast cancer cell lines resulted in loss of mitotic fidelity characterized by prolonged mitosis with increased chromosome segregation errors and micronuclei formation. Drug screening revealed increased sensitivity of RAI2-depleted breast cancer cells to topoisomerase I and Aurora A inhibitors. We also found that genotoxic stress induces RAI2 protein, which shows affinity for poly-(ADP-ribose) and contributes to efficient DNA repair by homologous recombination. We validated the functional association of RAI2 gene expression with DNA double-strand break repair capacity in clinical samples. Our findings support, for the first time, an important functional role of RAI2 in the maintenance of mitotic fidelity and DNA repair associated with early metastatic relapse.",
+  "projectTags": [],
+  "publicationDate": "2025-08-03",
+  "quantificationMethods": [],
+  "references": [
+   {
+    "doi": "10.1186/s13058-025-02085-8",
+    "pubmedID": 40696381,
+    "referenceLine": "Boettcher L, Greimeier S, Borgmann K, Mughal SS, Ellinger B, Bartkowiak K, Zobiak B, Failla AV, Steffen P, Claus E, Besler K, Buccitelli C, Schaaf V, Ozga AK, Parretta S, Schneegans S, Mansour WY, Korbel JO, Schlueter H, Brors B, Pantel K, Wikman H, Werner S. Retinoic acid-induced 2 deficiency impairs genomic stability in breast cancer. Breast Cancer Res. 2025 27(1):137"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "The SILAC protein quantification kit (Pierce Biotechnology; MA, USA) was used for metabolic labeling. HEK293T cells were grown in DMEM medium supplemented with 10% dialyzed FBS, 2 mM L-glutamine and proline 55 mg/l. For heavy isotope labeling, 13C6-Arginine-HCl (50 mg/l) and 13C6-Lysine-2HCl (25 mg/l) were added to the medium after sterile filtration resulting in complete SILAC medium. For preparative labeling, cells were cultured in 75 cm2 cell culture flasks containing SILAC medium under standard conditions for 14 days. Cells were transfected with 4 µg of phCMV3 expression plasmids containing either wild-type or mutant RAI2 cDNA sequence using Lipofectamine 2000 (Life Technologies, CA, USA). After 48 hours, the cells were lysed in buffer containing 50 mM Tris/HCl, pH 8, 0.4% NP-40, 300 mM NaCl and 10 mM MgCl2 plus phosphatase and protease inhibitors. Cell nuclei were pelleted by centrifugation and equal volumes of dilution buffer containing 50 mM Tris/HCl, pH 8 and 0.4% NP-40 were added to each sample. Protein complexes were precipitated with 1 mg of total protein from each sample and 40 µL of anti-HA agarose slurry (Abcam, ab214758) for 16 hours at 4°C. Washing was performed in Pierce® spin columns (Pierce Biotechnology; MA, USA) with buffer containing 50 mM Tris/HCl, pH 8, 0.4% NP-40, 150 mM NaCl, and 5 mM MgCl2. Finally, protein samples were boiled in 2x SDS sample buffer. Protein concentration was determined using the Pierce BCA Protein Assay Kit (Pierce Biotechnology, MA, USA) according to the manufacturer's instructions using BSA as a standard. A 1:1 mixture of preparations from control and RAI2-transfected cells was then separated by SDS-polyacrylamide gel electrophoresis (PAGE). Protein separation was performed on a Novex XCell Sure-Lock mini system (Invitrogen, MA, USA) using 10% polyacrylamide separating gels and a Laemmli buffer system. Samples were diluted in SDS sample buffer, heat denatured at 95°C for 5 minutes, and loaded onto the gels. The molecular size standard was the peqGOLD protein marker V (Peqlab, Germany). Protein visualization was performed by colloidal Coomassie staining of SDS gels according to Neuhoff. (13). Coomassie-stained lanes from three independent experiments were cut into ten pieces each. In-gel reduction, alkylation with iodoacetamide, tryptic digestion, and extraction of peptides were performed as described in Mass spectrometric sequencing of proteins silver-stained polyacrylamide gels (Shevchenko A. et al, 1996).  Peptides were dried in vacuo and resuspended in buffer A (0.1% FA) before injection into a nano-ultra-pressure liquid chromatography system (Ultimate 3000 RSLCnano, Thermo Fisher, MA, USA) coupled to a tandem mass spectrometer (Orbitrap Fusion, Thermo Fisher, MA, USA) with a nano-electrospray ionization (nano-ESI) source. Peptides were trapped on a reversed-phase trap column (2 cm x 75 µm ID; Acclaim PepMap trap column packed with 3 µm beads, Thermo Fisher, MA, USA) and separated on a reversed-phase column (25 cm x 75 µm ID, Acclaim PepMap, 3 µm beads, Thermo Fisher, MA, USA). The column temperature was maintained at 45ºC. Each sample was separated using a two-step 70-minute gradient starting with 3% buffer B (99.9% ACN, 0.1% FA) to 28% in 35 minutes, increasing to 35% in 5 minutes, followed by a ramp to 90% for 10 minutes and equilibration to 3% for 20 minutes at a flow rate of 300 nL/min. Eluting peptides were transferred to the mass spectrometer via the nano-ESI source. Data were acquired in data dependent acquisition mode using the top speed setting for precursor selection for fragmentation using higher energy collisional dissociation. Full scan spectra were acquired in the Orbitrap at a resolution of 120000 with a scan range of 300-1500 m/z. The automatic gain control target was set to 2 x 105 with a maximum injection time of 120 ms. A dynamic exclusion list of 30 seconds was used. Fragment ion spectra were acquired in the ion trap with the scan rate set to fast. The AGC target was set to 1*104 with a maximum injection time of 35 ms.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001583",
+    "cvLabel": "MS",
+    "name": "MaxQuant"
+   }
+  ],
+  "submissionDate": "2023-11-23",
+  "submissionType": "PARTIAL",
+  "title": "Retinoic acid-induced 2 protein contributes to proficient homologous recombination and maintains genomic stability in breast cancer",
+  "totalFileDownloads": 409
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:23Z",
+ "source": "pride_v3"
+}

@@ -1,0 +1,151 @@
+{
+ "accession": "PXD046652",
+ "record": {
+  "accession": "PXD046652",
+  "additionalAttributes": [],
+  "botCount": 149,
+  "countries": [
+   "United States"
+  ],
+  "dataProcessingProtocol": "Raw data files were searched against the reviewed human database (containing 20,396 entries, downloaded March 2021), appended with a contaminants database, using Andromeda within MaxQuant (v1.6.15.0). Enzyme specificity was set to trypsin, up to two missed cleavage sites were allowed, and methionine oxidation and N-terminus acetylation were set as variable modifications. A 1% FDR was used to filter all data. Match between runs was enabled (5 min match time window, 20 min alignment window), and a minimum of two unique peptides was required for label-free quantitation using the LFQ intensities. Perseus was used for further processing (Tyanova et al., Nat Methods, 2016). Only proteins with >1 unique+razor peptide were used for LFQ analysis. Proteins with 50% missing values in experimental conditions were removed and missing values were imputed from normal distribution within Perseus. Log2 fold change (FC) ratios were calculated using the averaged Log2 LFQ intensities of sample compared to control, and students t-test performed for each pairwise comparison, with p-values calculated. Proteins with significant p-values (<0.05) and Log2 FC >1 were considered biological interactors.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000433",
+    "cvLabel": "PRIDE",
+    "name": "Affinity purification coupled with mass spectrometry proteomics"
+   }
+  ],
+  "hubCount": 105,
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00425",
+    "cvLabel": "MOD",
+    "name": "monohydroxylated residue"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00394",
+    "cvLabel": "MOD",
+    "name": "acetylated residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002523",
+    "cvLabel": "MS",
+    "name": "Q Exactive HF"
+   }
+  ],
+  "keywords": [
+   "Nr2c2",
+   "Biotin ligase",
+   "Foxa1",
+   "Proximity labeling",
+   "Breast cancer"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organicCount": 5,
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "projectDescription": "Approximately 75% of breast cancers are driven by the estrogen receptor alpha (ER), and despite the advent of endocrine therapy to block ER signaling pathways, a significant portion of women develop resistance to these drugs. The pioneer factor FOXA1 has been shown to facilitate nearly all DNA-binding events of ER in response to estrogen in ER+ breast cancer (ER+BC). Notably, up-regulation of FOXA1 is a hallmark of endocrine-resistant phenotypes and has been shown to reprogram enhancer elements, leading to an altered transcriptome. However, FOXA1 is a critical pioneer factor for multiple nuclear hormone receptors aside from ER and is implicated in regulation of important factors such as HER2 and the androgen receptor (AR). With the diverse array of breast cancer molecular subtypes displaying complex interplay between ER, HER2, AR, PR, and other hormone receptors, describing the complete ensemble of FOXA1 binding partners in various contexts, such as endocrine-resistant tumors, is of increasing importance. To classify FOXA1 interactors, we generated MCF-7 cell lines stably expressing the biotin ligase miniTurbo fused to the N- or C-terminus of FOXA1. Using proximity labeling (PL) coupled with LC-MS/MS, we have comprehensively cataloged interactors of FOXA1, including expected proteins such as ER, AR, MLL3, YAP1, and GATA-3. Moreover, we have discovered 157 previously unpublished interactors of FOXA1. Importantly, poorer prognosis for relapse-free survival among ER+BC patients is associated with several of these novel interactors, including NR2C2, an orphan nuclear receptor previously shown to regulate various nuclear hormone receptor signaling but whose roles in breast cancer remain unclear. NR2C2 ChIP-seq in MCF-7 cells under control or FOXA1-depleted conditions revealed multiple NR2C2 binding mechanisms in relation to FOXA1 levels and binding, suggesting possible coordinate regulation of key loci. Integrating proteomic and genomic approaches, we have potentially highlighted new mechanisms of FOXA1 that could have future clinical impacts.",
+  "projectTags": [],
+  "publicationDate": "2025-10-05",
+  "quantificationMethods": [],
+  "references": [
+   {
+    "doi": "10.1158/1541-7786.mcr-25-0085",
+    "pubmedID": 40874905,
+    "referenceLine": "Plagens RN, Tirado CSR, Li S, Maldonado-Vazquez N, Montes-Rodriguez IM, Dutil J, Mills CA, Herring LE, Franco HL. Mapping the FOXA1 Interactome in ER+ Breast Cancer Cells using Proximity Labeling Reveals Novel Interactions with the Orphan Nuclear Receptor NR2C2. Mol Cancer Res. 2025"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "MCF-7 cell lines stably expressing the biotin ligase miniTurbo fused to the N- or C-terminus of FOXA1 and WT MCF-7 cells were treated with or without biotin, lysed and 3mg of protein was used for biotin enrichment using streptavidin. Streptavidin pulldown protein samples were subjected to on-bead trypsin digestion as previously described (Rank et al., J Bacteriol., 2021). Briefly, after the last wash step of the pulldown, beads were resuspended in 50µl of 50mM ammonium bicarbonate, pH 8. On-bead digestion was performed by adding 1µg trypsin and incubated with shaking, overnight at 37ºC. The following day, 1ug trypsin was added to each sample and incubated shaking, at 37ºC for 3 hours.  Beads were pelleted and supernatants were transferred to fresh tubes. The beads were washed twice with 100µl LC-MS grade water, and washes were added to the original supernatants. Samples were acidified by adding TFA to final concentration of 2%, to pH ~2. Peptides were desalted using peptide desalting spin columns (Thermo), lyophilized, and stored at -80ºC until further analysis. Pulldown samples were analyzed by LC-MS/MS using an Easy nLC 1200 coupled to a QExactive HF mass spectrometer (Thermo). Samples were injected onto an Easy Spray PepMap C18 column (75 μm id × 25 cm, 2 μm particle size; Thermo) and separated over a 2 hour method. The gradient for separation consisted of 5–48% mobile phase B at a 250 nl/min flow rate, where mobile phase A was 0.1% formic acid in water and mobile phase B consisted of 0.1% formic acid in 80% ACN. The QExactive HF was operated in data-dependent mode where the 15 most intense precursors were selected for subsequent fragmentation. Resolution for the precursor scan (m/z 350–1700) was set to 60,000, while MS/MS scans resolution was set to 15,000. The normalized collision energy was set to 27% for HCD. Peptide match was set to preferred, and precursors with unknown charge or a charge state of 1 and ≥ 7 were excluded.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001583",
+    "cvLabel": "MS",
+    "name": "MaxQuant"
+   }
+  ],
+  "submissionDate": "2023-11-03",
+  "submissionType": "PARTIAL",
+  "title": "FOXA1 proximity labeling reveals novel interactions with NR2C2 in ER+ breast cancer",
+  "totalFileDownloads": 259
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:19Z",
+ "source": "pride_v3"
+}

@@ -1,0 +1,119 @@
+{
+ "accession": "PXD069792",
+ "record": {
+  "accession": "PXD069792",
+  "additionalAttributes": [],
+  "countries": [
+   "France"
+  ],
+  "dataProcessingProtocol": "Raw dia-PASEF data files were processed with DIA-NN software (version 2.1) for peptide identification and quantification. A project-specific spectral library was first generated from the data: DIA-NN was configured with the UniProt Homo sapiens reference proteome (release 2024_12, ~82,000 entries) as the protein sequence database. Enzyme specificity was set to trypsin with up to 2 missed cleavages allowed. Carbamidomethylation of cysteine was specified as a fixed modification, and methionine oxidation was allowed as a variable modification (up to 3 modifications per peptide). Precursor and fragment ion mass ranges were set to 100–1700 m/z (consistent with the acquisition method). DIA-NN’s library-free mode with RT and ion mobility profiling was used to build a spectrum prediction library from the experimental data itself. A precursor false discovery rate (FDR) cutoff of 0.1% and a protein FDR of 1% were applied for identifications. Quantification was performed in robust LC mode with cross-run normalization enabled to account for technical variance between runs. Protein inference was done at the gene level (unique peptides consolidated per gene). The output of DIA-NN provided a matrix of protein group abundances across all samples (each sample representing a specific region or bulk sample from a tumour ortumoroid).",
+  "diseases": [],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000450",
+    "cvLabel": "PRIDE",
+    "name": "Data-independent acquisition"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002864",
+    "cvLabel": "MS",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1003124",
+    "cvLabel": "MS",
+    "name": "timsTOF fleX"
+   }
+  ],
+  "keywords": [
+   "Breast cancer; mass spectrometry imaging; patient-derived tumouroids; drug discovery; precision therapy"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000150",
+    "cvLabel": "BTO",
+    "name": "Breast cancer cell"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000149",
+    "cvLabel": "BTO",
+    "name": "Breast"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "projectDescription": "Breast cancer (BC) remains the leading cause of cancer-related death among women worldwide, with 2.26 million new cases and ~685,000 deaths reported in 2020 (Globocan 2020). A major challenge in treating BC, particularly luminal subtypes, is the pronounced molecular heterogeneity both between patients and within individual tumours. This intratumoural diversity underlies many cases of therapy resistance and relapse. Here, we present a theranostic approach that integrates spatial proteomics and patient-derived tumoroids (PDTs) to guide personalized treatment in luminal BC. Formalin-fixed, paraffin-embedded (FFPE) tumour tissues from three patients were analyzed by MALDI mass spectrometry imaging (MSI) and spatially-resolved micro-proteomics, mapping distinct clonal subpopulations and their protein expression profiles. Proteomic pathway analysis revealed subclone-specific vulnerabilities that are not apparent from standard histopathology. We exploited these insights to design alternative combination therapies tailored to each tumour’s molecular makeup. The efficacy of proteomics-guided regimens was then evaluated in vitro using PDTs established from the same patients, in direct comparison to conventional chemotherapy. Proteomic-informed treatments demonstrated significantly enhanced anti-tumour activity in the PDT models, yielding lower IC₅₀ values and greater cell death than standard treatments. In several cases, PDTs exhibited resistance to conventional therapy, which was explained by the presence of proteomic resistance markers (such as EDIL3, CA12, PGK1, and CapG) in the corresponding tumour clones. These results underscore the potential of spatial proteomic profiling to expose actionable intratumoural heterogeneity and to inform more effective, clone-specific therapies. Our study highlights an innovative pipeline for luminal BC therapy guidance, combining MALDI MSI and PDT drug testing, and advocates for the integration of spatial proteomics into precision oncology to improve treatment outcomes.",
+  "projectTags": [],
+  "publicationDate": "2026-09-02",
+  "quantificationMethods": [],
+  "references": [
+   {
+    "doi": "10.1016/J.MCPRO.2026.101639",
+    "pubmedID": 0
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000150",
+      "cvLabel": "BTO",
+      "name": "breast cancer cell"
+     },
+     {
+      "accession": "BTO:0000149",
+      "cvLabel": "BTO",
+      "name": "breast"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "All peptide samples were reconstituted in 0.1% formic acid and analyzed by nano-flow liquid chromatography tandem mass spectrometry (LC–MS/MS). A Bruker timsTOF Pro (timsTOF flex) mass spectrometer, coupled to an Evosep One nano-LC system, was used for peptide separation and detection. Peptides were loaded onto an 8 cm × 150 µm i.d. C18 column (1.5 µm bead size) and eluted using a segmented gradient (Evosep 60 samples-per-day method) with mobile phase A: 0.1% formic acid (aqueous) and B: 0.1% formic acid in acetonitrile. The timsTOF was operated in Data-Independent Acquisition-PASEF mode (dia-PASEF) to enable deep proteome coverage. In each duty cycle, one full MS scan was acquired, followed by PASEF MS/MS scans covering precursor ions across m/z 100–1700. Ion mobility separation was utilized in parallel (1/K₀ range ~0.6 to 1.6 V·s/cm²), and the collision energy was ramped linearly as a function of ion mobility (approximately 20 eV at low mobility to 59 eV at high mobility) to fragment ions in a wide range. The accumulation and ramp time for each PASEF scan was 100 ms, resulting in a total cycle time of ~1.1 s for 1 MS1 + 22 MS/MS frames. The instrument was run in high-sensitivity mode. This dia-PASEF method allows comprehensive and rapid acquisition of fragmentation spectra suitable for library-free data analysis.",
+  "softwares": [],
+  "submissionDate": "2025-10-22",
+  "submissionType": "PARTIAL",
+  "title": "Clone-by-Clone Therapy Guidance in Luminal Breast Cancer via Spatial Proteomics and Patient-Derived Tumoroid",
+  "totalFileDownloads": 0
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:08:27Z",
+ "source": "pride_v3"
+}

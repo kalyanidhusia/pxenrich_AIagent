@@ -1,0 +1,465 @@
+accession	repository	field	rule_version	seed_state	seed_value	full_state	full_value	full_scope	full_source_type	change	description_chars
+PXD007721	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	2518
+PXD007721	PRIDE	organism_context	rule:v0.1	asserted	animal model (mouse)	asserted	animal model (mouse)	dataset	species_field	same	2518
+PXD007721	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro (extracellular-vesicle fraction)	asserted	plasma; cell line / in vitro (extracellular-vesicle fraction)	dataset	description	value_changed	2518
+PXD007721	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	2518
+PXD007721	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	2518
+PXD007721	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	2518
+PXD007721	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	2518
+PXD007721	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	2518
+PXD023666	PRIDE	disease_context	rule:v0.1	abstained		asserted	breast cancer	dataset	title	newly_asserted	367
+PXD023666	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human (sample source not detailed)	dataset	species_field	same	367
+PXD023666	PRIDE	sample_type	rule:v0.1	unknown		unknown		dataset		same	367
+PXD023666	PRIDE	subtype	rule:v0.1	unknown		asserted	triple-negative (TNBC)	dataset	description	newly_asserted	367
+PXD023666	PRIDE	er_status	rule:v0.1	unknown		asserted	negative	dataset	description	newly_asserted	367
+PXD023666	PRIDE	pr_status	rule:v0.1	unknown		asserted	negative	dataset	description	newly_asserted	367
+PXD023666	PRIDE	her2_status	rule:v0.1	unknown		asserted	negative	dataset	description	newly_asserted	367
+PXD023666	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	367
+PXD024190	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1169
+PXD024190	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human (sample source not detailed)	dataset	species_field	same	1169
+PXD024190	PRIDE	sample_type	rule:v0.1	unknown		unknown		dataset		same	1169
+PXD024190	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1169
+PXD024190	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	1169
+PXD024190	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1169
+PXD024190	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1169
+PXD024190	PRIDE	treatment_context	rule:v0.1	unknown		asserted	therapy resistance / persistence	dataset	description	newly_asserted	1169
+PXD030965	jPOST	disease_context	rule:v0.1	abstained		asserted	breast cancer	dataset	title	newly_asserted	236
+PXD030965	jPOST	organism_context	rule:v0.1	asserted	human cell line (in vitro)	asserted	human — patient-derived and cell-line components	dataset	species_field	value_changed	236
+PXD030965	jPOST	sample_type	rule:v0.1	asserted	cell line / in vitro	asserted	tumor / clinical tissue; cell line / in vitro	dataset	description	value_changed	236
+PXD030965	jPOST	subtype	rule:v0.1	unknown		unknown		dataset		same	236
+PXD030965	jPOST	er_status	rule:v0.1	unknown		unknown		dataset		same	236
+PXD030965	jPOST	pr_status	rule:v0.1	unknown		unknown		dataset		same	236
+PXD030965	jPOST	her2_status	rule:v0.1	unknown		unknown		dataset		same	236
+PXD030965	jPOST	treatment_context	rule:v0.1	unknown		unknown		dataset		same	236
+PXD033361	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1520
+PXD033361	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human — patient-derived samples	dataset	species_field	value_changed	1520
+PXD033361	PRIDE	sample_type	rule:v0.1	asserted	extracellular vesicles (extracellular-vesicle fraction)	asserted	cell line / in vitro (extracellular-vesicle fraction)	dataset	description	value_changed	1520
+PXD033361	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1520
+PXD033361	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	1520
+PXD033361	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1520
+PXD033361	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1520
+PXD033361	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	1520
+PXD037256	PRIDE	disease_context	rule:v0.1	abstained		abstained		study_focus	keywords	same	590
+PXD037256	PRIDE	organism_context	rule:v0.1	asserted	human cell line (in vitro)	asserted	human cell line (in vitro)	dataset	species_field	same	590
+PXD037256	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro	asserted	cell line / in vitro; serum	dataset	title	value_changed	590
+PXD037256	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	590
+PXD037256	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	590
+PXD037256	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	590
+PXD037256	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	590
+PXD037256	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	590
+PXD040482	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	171
+PXD040482	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human cell line (in vitro)	dataset	species_field	value_changed	171
+PXD040482	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro	asserted	cell line / in vitro	dataset	title	same	171
+PXD040482	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	171
+PXD040482	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	171
+PXD040482	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	171
+PXD040482	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	171
+PXD040482	PRIDE	treatment_context	rule:v0.1	unknown		asserted	drug / treatment exposure	dataset	description	newly_asserted	171
+PXD042941	PRIDE	disease_context	rule:v0.1	abstained		abstained		study_focus	keywords	same	1159
+PXD042941	PRIDE	organism_context	rule:v0.1	asserted	human — patient-derived samples	asserted	human — patient-derived samples	dataset	species_field	same	1159
+PXD042941	PRIDE	sample_type	rule:v0.1	asserted	patient-derived xenograft (PDX); organoid / tumoroid	asserted	patient-derived xenograft (PDX); organoid / tumoroid	dataset	description	same	1159
+PXD042941	PRIDE	subtype	rule:v0.1	asserted	triple-negative (TNBC)	asserted	triple-negative (TNBC)	dataset	keywords	same	1159
+PXD042941	PRIDE	er_status	rule:v0.1	asserted	negative	asserted	negative	dataset	description	same	1159
+PXD042941	PRIDE	pr_status	rule:v0.1	asserted	negative	asserted	negative	dataset	description	same	1159
+PXD042941	PRIDE	her2_status	rule:v0.1	asserted	negative	asserted	negative	dataset	description	same	1159
+PXD042941	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	1159
+PXD042971	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1150
+PXD042971	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human (sample source not detailed)	dataset	species_field	same	1150
+PXD042971	PRIDE	sample_type	rule:v0.1	unknown		unknown		dataset		same	1150
+PXD042971	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1150
+PXD042971	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	1150
+PXD042971	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1150
+PXD042971	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1150
+PXD042971	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	1150
+PXD045048	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1399
+PXD045048	PRIDE	organism_context	rule:v0.1	asserted	animal model (mouse)	asserted	animal model (mouse)	dataset	species_field	same	1399
+PXD045048	PRIDE	sample_type	rule:v0.1	unknown		asserted	cell line / in vitro	dataset	description	newly_asserted	1399
+PXD045048	PRIDE	subtype	rule:v0.1	unknown		asserted	triple-negative (TNBC)	dataset	description	newly_asserted	1399
+PXD045048	PRIDE	er_status	rule:v0.1	unknown		asserted	negative	dataset	description	newly_asserted	1399
+PXD045048	PRIDE	pr_status	rule:v0.1	unknown		asserted	negative	dataset	description	newly_asserted	1399
+PXD045048	PRIDE	her2_status	rule:v0.1	unknown		asserted	negative	dataset	description	newly_asserted	1399
+PXD045048	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	1399
+PXD045257	PRIDE	disease_context	rule:v0.1	abstained		abstained		study_focus	keywords	same	1042
+PXD045257	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human (sample source not detailed)	dataset	species_field	same	1042
+PXD045257	PRIDE	sample_type	rule:v0.1	unknown		unknown		dataset		same	1042
+PXD045257	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1042
+PXD045257	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	1042
+PXD045257	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1042
+PXD045257	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1042
+PXD045257	PRIDE	treatment_context	rule:v0.1	asserted	drug / treatment exposure	asserted	drug / treatment exposure	dataset	description	same	1042
+PXD046327	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	945
+PXD046327	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human cell line (in vitro)	dataset	species_field	value_changed	945
+PXD046327	PRIDE	sample_type	rule:v0.1	unknown		asserted	cell line / in vitro	dataset	description	newly_asserted	945
+PXD046327	PRIDE	subtype	rule:v0.1	asserted	triple-negative (TNBC)	asserted	triple-negative (TNBC)	dataset	title	same	945
+PXD046327	PRIDE	er_status	rule:v0.1	abstained		abstained		study_focus	description	same	945
+PXD046327	PRIDE	pr_status	rule:v0.1	asserted	negative	asserted	negative	dataset	description	same	945
+PXD046327	PRIDE	her2_status	rule:v0.1	asserted	negative	asserted	negative	dataset	description	same	945
+PXD046327	PRIDE	treatment_context	rule:v0.1	unknown		asserted	drug / treatment exposure	dataset	description	newly_asserted	945
+PXD046353	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1015
+PXD046353	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human cell line (in vitro)	dataset	species_field	value_changed	1015
+PXD046353	PRIDE	sample_type	rule:v0.1	unknown		asserted	cell line / in vitro	dataset	description	newly_asserted	1015
+PXD046353	PRIDE	subtype	rule:v0.1	asserted	triple-negative (TNBC)	asserted	triple-negative (TNBC)	dataset	title	same	1015
+PXD046353	PRIDE	er_status	rule:v0.1	abstained		abstained		study_focus	description	same	1015
+PXD046353	PRIDE	pr_status	rule:v0.1	asserted	negative	asserted	negative	dataset	description	same	1015
+PXD046353	PRIDE	her2_status	rule:v0.1	asserted	negative	asserted	negative	dataset	description	same	1015
+PXD046353	PRIDE	treatment_context	rule:v0.1	unknown		asserted	drug / treatment exposure	dataset	description	newly_asserted	1015
+PXD046652	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	2074
+PXD046652	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human — patient-derived and cell-line components	dataset	species_field	value_changed	2074
+PXD046652	PRIDE	sample_type	rule:v0.1	unknown		asserted	cell line / in vitro	dataset	description	newly_asserted	2074
+PXD046652	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	2074
+PXD046652	PRIDE	er_status	rule:v0.1	asserted	positive	asserted	positive	dataset	title	same	2074
+PXD046652	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	2074
+PXD046652	PRIDE	her2_status	rule:v0.1	unknown		abstained		study_focus	description	state_changed	2074
+PXD046652	PRIDE	treatment_context	rule:v0.1	unknown		asserted	therapy resistance / persistence	dataset	description	newly_asserted	2074
+PXD046841	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	699
+PXD046841	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human cell line (in vitro)	dataset	species_field	value_changed	699
+PXD046841	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro	asserted	cell line / in vitro	dataset	title	same	699
+PXD046841	PRIDE	subtype	rule:v0.1	unknown		mixed		dataset	description	newly_asserted	699
+PXD046841	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	699
+PXD046841	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	699
+PXD046841	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	699
+PXD046841	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	699
+PXD047189	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1235
+PXD047189	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human — patient-derived samples	dataset	species_field	value_changed	1235
+PXD047189	PRIDE	sample_type	rule:v0.1	unknown		asserted	tumor / clinical tissue; cell line / in vitro	dataset	description	newly_asserted	1235
+PXD047189	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1235
+PXD047189	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	1235
+PXD047189	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1235
+PXD047189	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1235
+PXD047189	PRIDE	treatment_context	rule:v0.1	unknown		asserted	therapy resistance / persistence	dataset	description	newly_asserted	1235
+PXD047557	PRIDE	disease_context	rule:v0.1	abstained		asserted	breast cancer	dataset	title	newly_asserted	275
+PXD047557	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human (sample source not detailed)	dataset	species_field	same	275
+PXD047557	PRIDE	sample_type	rule:v0.1	unknown		unknown		dataset		same	275
+PXD047557	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	275
+PXD047557	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	275
+PXD047557	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	275
+PXD047557	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	275
+PXD047557	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	275
+PXD048125	iProX	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	105
+PXD048125	iProX	organism_context	rule:v0.1	asserted	animal model (mouse)	asserted	animal model (mouse)	dataset	species_field	same	105
+PXD048125	iProX	sample_type	rule:v0.1	asserted	extracellular vesicles (extracellular-vesicle fraction)	asserted	cell line / in vitro (extracellular-vesicle fraction)	dataset	title	value_changed	105
+PXD048125	iProX	subtype	rule:v0.1	unknown		unknown		dataset		same	105
+PXD048125	iProX	er_status	rule:v0.1	unknown		unknown		dataset		same	105
+PXD048125	iProX	pr_status	rule:v0.1	unknown		unknown		dataset		same	105
+PXD048125	iProX	her2_status	rule:v0.1	unknown		unknown		dataset		same	105
+PXD048125	iProX	treatment_context	rule:v0.1	unknown		unknown		dataset		same	105
+PXD048700	MassIVE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1188
+PXD048700	MassIVE	organism_context	rule:v0.1	asserted	human — patient-derived samples	asserted	human — patient-derived samples	dataset	species_field	same	1188
+PXD048700	MassIVE	sample_type	rule:v0.1	asserted	patient-derived xenograft (PDX)	asserted	patient-derived xenograft (PDX)	dataset	description	same	1188
+PXD048700	MassIVE	subtype	rule:v0.1	unknown		unknown		dataset		same	1188
+PXD048700	MassIVE	er_status	rule:v0.1	asserted	positive	asserted	positive	dataset	title	same	1188
+PXD048700	MassIVE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1188
+PXD048700	MassIVE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1188
+PXD048700	MassIVE	treatment_context	rule:v0.1	asserted	pre/post treatment comparison	asserted	pre/post treatment comparison	dataset	description	same	1188
+PXD050584	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1307
+PXD050584	PRIDE	organism_context	rule:v0.1	mixed	mixed: human and animal model	mixed	mixed: human and animal model	dataset	species_field	same	1307
+PXD050584	PRIDE	sample_type	rule:v0.1	unknown		unknown		dataset		same	1307
+PXD050584	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1307
+PXD050584	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	1307
+PXD050584	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1307
+PXD050584	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1307
+PXD050584	PRIDE	treatment_context	rule:v0.1	unknown		asserted	therapy resistance / persistence	dataset	description	newly_asserted	1307
+PXD051176	PRIDE	disease_context	rule:v0.1	abstained		asserted	breast cancer	dataset	title	newly_asserted	1471
+PXD051176	PRIDE	organism_context	rule:v0.1	asserted	animal model (mouse)	asserted	animal model (mouse)	dataset	species_field	same	1471
+PXD051176	PRIDE	sample_type	rule:v0.1	unknown		unknown		dataset		same	1471
+PXD051176	PRIDE	subtype	rule:v0.1	unknown		asserted	triple-negative (TNBC)	dataset	description	newly_asserted	1471
+PXD051176	PRIDE	er_status	rule:v0.1	unknown		asserted	negative	dataset	description	newly_asserted	1471
+PXD051176	PRIDE	pr_status	rule:v0.1	unknown		asserted	negative	dataset	description	newly_asserted	1471
+PXD051176	PRIDE	her2_status	rule:v0.1	unknown		asserted	negative	dataset	description	newly_asserted	1471
+PXD051176	PRIDE	treatment_context	rule:v0.1	unknown		asserted	pre/post treatment comparison	dataset	description	newly_asserted	1471
+PXD052819	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1081
+PXD052819	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human — patient-derived samples	dataset	species_field	value_changed	1081
+PXD052819	PRIDE	sample_type	rule:v0.1	unknown		asserted	plasma	dataset	description	newly_asserted	1081
+PXD052819	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1081
+PXD052819	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	1081
+PXD052819	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1081
+PXD052819	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1081
+PXD052819	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	1081
+PXD053158	iProX	disease_context	rule:v0.1	abstained		asserted	breast cancer	dataset	title	newly_asserted	1084
+PXD053158	iProX	organism_context	rule:v0.1	mixed	mixed: human and animal model	mixed	mixed: human and animal model	dataset	species_field	same	1084
+PXD053158	iProX	sample_type	rule:v0.1	asserted	extracellular vesicles (extracellular-vesicle fraction)	asserted	extracellular vesicles (extracellular-vesicle fraction)	dataset	description	same	1084
+PXD053158	iProX	subtype	rule:v0.1	unknown		unknown		dataset		same	1084
+PXD053158	iProX	er_status	rule:v0.1	unknown		unknown		dataset		same	1084
+PXD053158	iProX	pr_status	rule:v0.1	unknown		unknown		dataset		same	1084
+PXD053158	iProX	her2_status	rule:v0.1	unknown		unknown		dataset		same	1084
+PXD053158	iProX	treatment_context	rule:v0.1	unknown		unknown		dataset		same	1084
+PXD053369	MassIVE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	812
+PXD053369	MassIVE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human cell line (in vitro)	dataset	species_field	value_changed	812
+PXD053369	MassIVE	sample_type	rule:v0.1	asserted	cell line / in vitro	asserted	cell line / in vitro	dataset	title	same	812
+PXD053369	MassIVE	subtype	rule:v0.1	unknown		asserted	triple-negative (TNBC)	dataset	description	newly_asserted	812
+PXD053369	MassIVE	er_status	rule:v0.1	unknown		asserted	positive	dataset	description	newly_asserted	812
+PXD053369	MassIVE	pr_status	rule:v0.1	unknown		asserted	negative	dataset	description	newly_asserted	812
+PXD053369	MassIVE	her2_status	rule:v0.1	unknown		asserted	negative	dataset	description	newly_asserted	812
+PXD053369	MassIVE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	812
+PXD053436	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	849
+PXD053436	PRIDE	organism_context	rule:v0.1	asserted	animal model (mouse)	asserted	animal model (mouse)	dataset	species_field	same	849
+PXD053436	PRIDE	sample_type	rule:v0.1	asserted	blood / immune cells (extracellular-vesicle fraction)	asserted	blood / immune cells; cell line / in vitro (extracellular-vesicle fraction)	dataset	title	value_changed	849
+PXD053436	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	849
+PXD053436	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	849
+PXD053436	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	849
+PXD053436	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	849
+PXD053436	PRIDE	treatment_context	rule:v0.1	unknown		asserted	drug / treatment exposure	dataset	description	newly_asserted	849
+PXD053787	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1908
+PXD053787	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human — patient-derived samples	dataset	species_field	value_changed	1908
+PXD053787	PRIDE	sample_type	rule:v0.1	asserted	blood / immune cells	asserted	blood / immune cells; tumor / clinical tissue; cell line / in vitro	dataset	title	value_changed	1908
+PXD053787	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1908
+PXD053787	PRIDE	er_status	rule:v0.1	unknown		asserted	negative	dataset	description	newly_asserted	1908
+PXD053787	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1908
+PXD053787	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1908
+PXD053787	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	1908
+PXD054085	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1843
+PXD054085	PRIDE	organism_context	rule:v0.1	asserted	animal model (mouse)	asserted	animal model (mouse)	dataset	species_field	same	1843
+PXD054085	PRIDE	sample_type	rule:v0.1	unknown		unknown		dataset		same	1843
+PXD054085	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1843
+PXD054085	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	1843
+PXD054085	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1843
+PXD054085	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1843
+PXD054085	PRIDE	treatment_context	rule:v0.1	asserted	drug / treatment exposure	asserted	drug / treatment exposure	dataset	description	same	1843
+PXD054102	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1476
+PXD054102	PRIDE	organism_context	rule:v0.1	asserted	animal model (mouse)	asserted	animal model (mouse)	dataset	species_field	same	1476
+PXD054102	PRIDE	sample_type	rule:v0.1	unknown		asserted	cell line / in vitro	dataset	description	newly_asserted	1476
+PXD054102	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1476
+PXD054102	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	1476
+PXD054102	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1476
+PXD054102	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1476
+PXD054102	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	1476
+PXD055422	iProX	disease_context	rule:v0.1	abstained		asserted	breast cancer	dataset	title	newly_asserted	163
+PXD055422	iProX	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human (sample source not detailed)	dataset	species_field	same	163
+PXD055422	iProX	sample_type	rule:v0.1	unknown		unknown		dataset		same	163
+PXD055422	iProX	subtype	rule:v0.1	unknown		unknown		dataset		same	163
+PXD055422	iProX	er_status	rule:v0.1	unknown		unknown		dataset		same	163
+PXD055422	iProX	pr_status	rule:v0.1	unknown		unknown		dataset		same	163
+PXD055422	iProX	her2_status	rule:v0.1	unknown		unknown		dataset		same	163
+PXD055422	iProX	treatment_context	rule:v0.1	unknown		unknown		dataset		same	163
+PXD056499	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1078
+PXD056499	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human — patient-derived samples	dataset	species_field	value_changed	1078
+PXD056499	PRIDE	sample_type	rule:v0.1	unknown		unknown		dataset		same	1078
+PXD056499	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1078
+PXD056499	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	1078
+PXD056499	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1078
+PXD056499	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1078
+PXD056499	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	1078
+PXD058365	jPOST	disease_context	rule:v0.1	abstained		abstained		study_focus	keywords	same	134
+PXD058365	jPOST	organism_context	rule:v0.1	asserted	human cell line (in vitro)	asserted	human cell line (in vitro)	dataset	species_field	same	134
+PXD058365	jPOST	sample_type	rule:v0.1	asserted	cell line / in vitro	asserted	cell line / in vitro	dataset	title	same	134
+PXD058365	jPOST	subtype	rule:v0.1	unknown		unknown		dataset		same	134
+PXD058365	jPOST	er_status	rule:v0.1	unknown		unknown		dataset		same	134
+PXD058365	jPOST	pr_status	rule:v0.1	unknown		unknown		dataset		same	134
+PXD058365	jPOST	her2_status	rule:v0.1	abstained		abstained		study_focus	description	same	134
+PXD058365	jPOST	treatment_context	rule:v0.1	unknown		unknown		dataset		same	134
+PXD059147	PRIDE	disease_context	rule:v0.1	abstained		asserted	breast cancer	dataset	title	newly_asserted	1416
+PXD059147	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human (sample source not detailed)	dataset	species_field	same	1416
+PXD059147	PRIDE	sample_type	rule:v0.1	unknown		unknown		dataset		same	1416
+PXD059147	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1416
+PXD059147	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	1416
+PXD059147	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1416
+PXD059147	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1416
+PXD059147	PRIDE	treatment_context	rule:v0.1	unknown		asserted	drug / treatment exposure	dataset	description	newly_asserted	1416
+PXD059164	PRIDE	disease_context	rule:v0.1	abstained		asserted	breast cancer	dataset	title	newly_asserted	237
+PXD059164	PRIDE	organism_context	rule:v0.1	asserted	animal model (mouse)	asserted	animal model (mouse)	dataset	species_field	same	237
+PXD059164	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro	asserted	tumor / clinical tissue; cell line / in vitro	dataset	description	value_changed	237
+PXD059164	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	237
+PXD059164	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	237
+PXD059164	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	237
+PXD059164	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	237
+PXD059164	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	237
+PXD059789	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	238
+PXD059789	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human (sample source not detailed)	dataset	species_field	same	238
+PXD059789	PRIDE	sample_type	rule:v0.1	asserted	extracellular vesicles (extracellular-vesicle fraction)	asserted	extracellular vesicles (extracellular-vesicle fraction)	dataset	title	same	238
+PXD059789	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	238
+PXD059789	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	238
+PXD059789	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	238
+PXD059789	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	238
+PXD059789	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	238
+PXD059920	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	179
+PXD059920	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human (sample source not detailed)	dataset	species_field	same	179
+PXD059920	PRIDE	sample_type	rule:v0.1	asserted	tumor / clinical tissue	unknown		dataset		withdrawn	179
+PXD059920	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	179
+PXD059920	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	179
+PXD059920	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	179
+PXD059920	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	179
+PXD059920	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	179
+PXD060185	iProX	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	220
+PXD060185	iProX	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human cell line (in vitro)	dataset	species_field	value_changed	220
+PXD060185	iProX	sample_type	rule:v0.1	unknown		asserted	cell line / in vitro	dataset	description	newly_asserted	220
+PXD060185	iProX	subtype	rule:v0.1	unknown		unknown		dataset		same	220
+PXD060185	iProX	er_status	rule:v0.1	unknown		unknown		dataset		same	220
+PXD060185	iProX	pr_status	rule:v0.1	unknown		unknown		dataset		same	220
+PXD060185	iProX	her2_status	rule:v0.1	unknown		unknown		dataset		same	220
+PXD060185	iProX	treatment_context	rule:v0.1	unknown		unknown		dataset		same	220
+PXD060651	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	483
+PXD060651	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human (sample source not detailed)	dataset	species_field	same	483
+PXD060651	PRIDE	sample_type	rule:v0.1	unknown		unknown		dataset		same	483
+PXD060651	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	483
+PXD060651	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	483
+PXD060651	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	483
+PXD060651	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	483
+PXD060651	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	483
+PXD060684	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1150
+PXD060684	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human (sample source not detailed)	dataset	species_field	same	1150
+PXD060684	PRIDE	sample_type	rule:v0.1	unknown		unknown		dataset		same	1150
+PXD060684	PRIDE	subtype	rule:v0.1	unknown		mixed		dataset	description	newly_asserted	1150
+PXD060684	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	1150
+PXD060684	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1150
+PXD060684	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1150
+PXD060684	PRIDE	treatment_context	rule:v0.1	unknown		asserted	drug / treatment exposure	dataset	description	newly_asserted	1150
+PXD060831	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1377
+PXD060831	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human (sample source not detailed)	dataset	species_field	same	1377
+PXD060831	PRIDE	sample_type	rule:v0.1	unknown		asserted	cell line / in vitro	dataset	description	newly_asserted	1377
+PXD060831	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1377
+PXD060831	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	1377
+PXD060831	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1377
+PXD060831	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1377
+PXD060831	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	1377
+PXD061628	iProX	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1152
+PXD061628	iProX	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human — patient-derived samples	dataset	species_field	value_changed	1152
+PXD061628	iProX	sample_type	rule:v0.1	unknown		asserted	tumor / clinical tissue	dataset	description	newly_asserted	1152
+PXD061628	iProX	subtype	rule:v0.1	asserted	triple-negative (TNBC)	asserted	triple-negative (TNBC)	dataset	title	same	1152
+PXD061628	iProX	er_status	rule:v0.1	asserted	negative	asserted	negative	dataset	description	same	1152
+PXD061628	iProX	pr_status	rule:v0.1	asserted	negative	asserted	negative	dataset	description	same	1152
+PXD061628	iProX	her2_status	rule:v0.1	asserted	negative	asserted	negative	dataset	description	same	1152
+PXD061628	iProX	treatment_context	rule:v0.1	unknown		asserted	drug / treatment exposure	dataset	description	newly_asserted	1152
+PXD062004	iProX	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	229
+PXD062004	iProX	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human — patient-derived samples	dataset	species_field	value_changed	229
+PXD062004	iProX	sample_type	rule:v0.1	unknown		asserted	tumor / clinical tissue	dataset	description	newly_asserted	229
+PXD062004	iProX	subtype	rule:v0.1	unknown		unknown		dataset		same	229
+PXD062004	iProX	er_status	rule:v0.1	unknown		unknown		dataset		same	229
+PXD062004	iProX	pr_status	rule:v0.1	unknown		unknown		dataset		same	229
+PXD062004	iProX	her2_status	rule:v0.1	unknown		unknown		dataset		same	229
+PXD062004	iProX	treatment_context	rule:v0.1	unknown		unknown		dataset		same	229
+PXD062164	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1617
+PXD062164	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human — patient-derived samples	dataset	species_field	value_changed	1617
+PXD062164	PRIDE	sample_type	rule:v0.1	unknown		asserted	plasma (extracellular-vesicle fraction)	dataset	description	newly_asserted	1617
+PXD062164	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1617
+PXD062164	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	1617
+PXD062164	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1617
+PXD062164	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1617
+PXD062164	PRIDE	treatment_context	rule:v0.1	unknown		asserted	drug / treatment exposure	dataset	description	newly_asserted	1617
+PXD062508	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	169
+PXD062508	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human (sample source not detailed)	dataset	species_field	same	169
+PXD062508	PRIDE	sample_type	rule:v0.1	unknown		asserted	cell line / in vitro	dataset	description	newly_asserted	169
+PXD062508	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	169
+PXD062508	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	169
+PXD062508	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	169
+PXD062508	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	169
+PXD062508	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	169
+PXD062859	PRIDE	disease_context	rule:v0.1	abstained		abstained		study_focus	keywords	same	1610
+PXD062859	PRIDE	organism_context	rule:v0.1	asserted	human cell line (in vitro)	asserted	human cell line (in vitro)	dataset	species_field	same	1610
+PXD062859	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro	asserted	cell line / in vitro	dataset	title	same	1610
+PXD062859	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1610
+PXD062859	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	1610
+PXD062859	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1610
+PXD062859	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1610
+PXD062859	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	1610
+PXD063930	MassIVE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	96
+PXD063930	MassIVE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human (sample source not detailed)	dataset	species_field	same	96
+PXD063930	MassIVE	sample_type	rule:v0.1	unknown		asserted	tumor / clinical tissue	dataset	description	newly_asserted	96
+PXD063930	MassIVE	subtype	rule:v0.1	unknown		unknown		dataset		same	96
+PXD063930	MassIVE	er_status	rule:v0.1	unknown		unknown		dataset		same	96
+PXD063930	MassIVE	pr_status	rule:v0.1	unknown		unknown		dataset		same	96
+PXD063930	MassIVE	her2_status	rule:v0.1	unknown		unknown		dataset		same	96
+PXD063930	MassIVE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	96
+PXD064572	PRIDE	disease_context	rule:v0.1	abstained		asserted	breast cancer	dataset	title	newly_asserted	1635
+PXD064572	PRIDE	organism_context	rule:v0.1	asserted	human cell line (in vitro)	asserted	human — patient-derived and cell-line components	dataset	species_field	value_changed	1635
+PXD064572	PRIDE	sample_type	rule:v0.1	asserted	cell line / in vitro	asserted	cell line / in vitro	dataset	title	same	1635
+PXD064572	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1635
+PXD064572	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	1635
+PXD064572	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1635
+PXD064572	PRIDE	her2_status	rule:v0.1	unknown		asserted	negative	dataset	description	newly_asserted	1635
+PXD064572	PRIDE	treatment_context	rule:v0.1	asserted	drug / treatment exposure	asserted	therapy resistance / persistence	dataset	description	value_changed	1635
+PXD065221	PRIDE	disease_context	rule:v0.1	abstained		abstained		study_focus	keywords	same	1388
+PXD065221	PRIDE	organism_context	rule:v0.1	asserted	animal model (mouse)	asserted	animal model (mouse)	dataset	species_field	same	1388
+PXD065221	PRIDE	sample_type	rule:v0.1	unknown		unknown		dataset		same	1388
+PXD065221	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1388
+PXD065221	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	1388
+PXD065221	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1388
+PXD065221	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1388
+PXD065221	PRIDE	treatment_context	rule:v0.1	unknown		unknown		dataset		same	1388
+PXD065898	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1042
+PXD065898	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human — patient-derived samples	dataset	species_field	value_changed	1042
+PXD065898	PRIDE	sample_type	rule:v0.1	unknown		unknown		dataset		same	1042
+PXD065898	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1042
+PXD065898	PRIDE	er_status	rule:v0.1	asserted	positive	asserted	positive	dataset	description	same	1042
+PXD065898	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1042
+PXD065898	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1042
+PXD065898	PRIDE	treatment_context	rule:v0.1	asserted	therapy resistance / persistence	asserted	therapy resistance / persistence	dataset	description	same	1042
+PXD066045	PRIDE	disease_context	rule:v0.1	abstained		asserted	breast cancer	dataset	title	newly_asserted	1330
+PXD066045	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human — patient-derived samples	dataset	species_field	value_changed	1330
+PXD066045	PRIDE	sample_type	rule:v0.1	unknown		unknown		dataset		same	1330
+PXD066045	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	1330
+PXD066045	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	1330
+PXD066045	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1330
+PXD066045	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1330
+PXD066045	PRIDE	treatment_context	rule:v0.1	unknown		asserted	drug / treatment exposure	dataset	description	newly_asserted	1330
+PXD066103	jPOST	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	129
+PXD066103	jPOST	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human (sample source not detailed)	dataset	species_field	same	129
+PXD066103	jPOST	sample_type	rule:v0.1	unknown		unknown		dataset		same	129
+PXD066103	jPOST	subtype	rule:v0.1	unknown		unknown		dataset		same	129
+PXD066103	jPOST	er_status	rule:v0.1	unknown		unknown		dataset		same	129
+PXD066103	jPOST	pr_status	rule:v0.1	unknown		unknown		dataset		same	129
+PXD066103	jPOST	her2_status	rule:v0.1	abstained		abstained		study_focus	description	same	129
+PXD066103	jPOST	treatment_context	rule:v0.1	unknown		unknown		dataset		same	129
+PXD066377	iProX	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1166
+PXD066377	iProX	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human (sample source not detailed)	dataset	species_field	same	1166
+PXD066377	iProX	sample_type	rule:v0.1	unknown		unknown		dataset		same	1166
+PXD066377	iProX	subtype	rule:v0.1	unknown		unknown		dataset		same	1166
+PXD066377	iProX	er_status	rule:v0.1	unknown		unknown		dataset		same	1166
+PXD066377	iProX	pr_status	rule:v0.1	unknown		unknown		dataset		same	1166
+PXD066377	iProX	her2_status	rule:v0.1	unknown		unknown		dataset		same	1166
+PXD066377	iProX	treatment_context	rule:v0.1	unknown		asserted	drug / treatment exposure	dataset	description	newly_asserted	1166
+PXD067744	MassIVE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1513
+PXD067744	MassIVE	organism_context	rule:v0.1	asserted	animal model (mouse)	asserted	animal model (mouse)	dataset	species_field	same	1513
+PXD067744	MassIVE	sample_type	rule:v0.1	unknown		asserted	cell line / in vitro	dataset	title	newly_asserted	1513
+PXD067744	MassIVE	subtype	rule:v0.1	unknown		unknown		dataset		same	1513
+PXD067744	MassIVE	er_status	rule:v0.1	unknown		unknown		dataset		same	1513
+PXD067744	MassIVE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1513
+PXD067744	MassIVE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1513
+PXD067744	MassIVE	treatment_context	rule:v0.1	unknown		asserted	drug / treatment exposure	dataset	description	newly_asserted	1513
+PXD067936	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1432
+PXD067936	PRIDE	organism_context	rule:v0.1	asserted	human — patient-derived samples	asserted	human — patient-derived samples	dataset	species_field	same	1432
+PXD067936	PRIDE	sample_type	rule:v0.1	unknown		unknown		dataset		same	1432
+PXD067936	PRIDE	subtype	rule:v0.1	asserted	luminal A	asserted	luminal A	dataset	title	same	1432
+PXD067936	PRIDE	er_status	rule:v0.1	abstained		asserted	positive	dataset	description	newly_asserted	1432
+PXD067936	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	1432
+PXD067936	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	1432
+PXD067936	PRIDE	treatment_context	rule:v0.1	asserted	therapy resistance / persistence	asserted	therapy resistance / persistence	dataset	description	same	1432
+PXD068299	iProX	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	173
+PXD068299	iProX	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human cell line (in vitro)	dataset	species_field	value_changed	173
+PXD068299	iProX	sample_type	rule:v0.1	unknown		asserted	cell line / in vitro	dataset	title	newly_asserted	173
+PXD068299	iProX	subtype	rule:v0.1	unknown		unknown		dataset		same	173
+PXD068299	iProX	er_status	rule:v0.1	unknown		unknown		dataset		same	173
+PXD068299	iProX	pr_status	rule:v0.1	unknown		unknown		dataset		same	173
+PXD068299	iProX	her2_status	rule:v0.1	unknown		unknown		dataset		same	173
+PXD068299	iProX	treatment_context	rule:v0.1	asserted	drug / treatment exposure	asserted	drug / treatment exposure	dataset	description	same	173
+PXD069792	PRIDE	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	2032
+PXD069792	PRIDE	organism_context	rule:v0.1	asserted	human — patient-derived samples	asserted	human — patient-derived samples	dataset	species_field	same	2032
+PXD069792	PRIDE	sample_type	rule:v0.1	asserted	organoid / tumoroid; tumor / clinical tissue	asserted	organoid / tumoroid; tumor / clinical tissue	dataset	title	same	2032
+PXD069792	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	2032
+PXD069792	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	2032
+PXD069792	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	2032
+PXD069792	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	2032
+PXD069792	PRIDE	treatment_context	rule:v0.1	asserted	therapy resistance / persistence	asserted	therapy resistance / persistence	dataset	description	same	2032
+PXD073739	iProX	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	1101
+PXD073739	iProX	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human — patient-derived samples	dataset	species_field	value_changed	1101
+PXD073739	iProX	sample_type	rule:v0.1	unknown		unknown		dataset		same	1101
+PXD073739	iProX	subtype	rule:v0.1	unknown		unknown		dataset		same	1101
+PXD073739	iProX	er_status	rule:v0.1	asserted	positive	asserted	positive	dataset	title	same	1101
+PXD073739	iProX	pr_status	rule:v0.1	unknown		unknown		dataset		same	1101
+PXD073739	iProX	her2_status	rule:v0.1	unknown		unknown		dataset		same	1101
+PXD073739	iProX	treatment_context	rule:v0.1	asserted	therapy resistance / persistence	asserted	therapy resistance / persistence	dataset	description	same	1101
+PXD073763	PRIDE	disease_context	rule:v0.1	abstained		abstained		study_focus	keywords	same	456
+PXD073763	PRIDE	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human cell line (in vitro)	dataset	species_field	value_changed	456
+PXD073763	PRIDE	sample_type	rule:v0.1	unknown		asserted	cell line / in vitro	dataset	description	newly_asserted	456
+PXD073763	PRIDE	subtype	rule:v0.1	unknown		unknown		dataset		same	456
+PXD073763	PRIDE	er_status	rule:v0.1	unknown		unknown		dataset		same	456
+PXD073763	PRIDE	pr_status	rule:v0.1	unknown		unknown		dataset		same	456
+PXD073763	PRIDE	her2_status	rule:v0.1	unknown		unknown		dataset		same	456
+PXD073763	PRIDE	treatment_context	rule:v0.1	asserted	therapy resistance / persistence	asserted	therapy resistance / persistence	dataset	description	same	456
+PXD074021	iProX	disease_context	rule:v0.1	asserted	breast cancer	asserted	breast cancer	dataset	title	same	641
+PXD074021	iProX	organism_context	rule:v0.1	asserted	human (sample source not detailed)	asserted	human cell line (in vitro)	dataset	species_field	value_changed	641
+PXD074021	iProX	sample_type	rule:v0.1	unknown		asserted	cell line / in vitro	dataset	description	newly_asserted	641
+PXD074021	iProX	subtype	rule:v0.1	unknown		unknown		dataset		same	641
+PXD074021	iProX	er_status	rule:v0.1	unknown		unknown		dataset		same	641
+PXD074021	iProX	pr_status	rule:v0.1	unknown		unknown		dataset		same	641
+PXD074021	iProX	her2_status	rule:v0.1	unknown		unknown		dataset		same	641
+PXD074021	iProX	treatment_context	rule:v0.1	asserted	therapy resistance / persistence	asserted	therapy resistance / persistence	dataset	description	same	641

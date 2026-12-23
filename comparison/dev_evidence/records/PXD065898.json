@@ -1,0 +1,164 @@
+{
+ "accession": "PXD065898",
+ "record": {
+  "accession": "PXD065898",
+  "additionalAttributes": [],
+  "countries": [
+   "Netherlands"
+  ],
+  "dataProcessingProtocol": "Raw data were analyzed by MaxQuant (version 2.2.0.0) [02] using standard settings for label-free quantitation (LFQ). MS/MS data were searched against the Swissprot Human database (20,398 entries, release 2022_08) complemented with a list of common contaminants and concatenated with the reversed version of all sequences. The maximum allowed mass tolerance was 4.5ppm in the main search and 0.5Da for fragment ion masses. False discovery rates for peptide and protein identification were set to 1%. Trypsin/P was chosen as cleavage specificity allowing two missed cleavages. Carbamidomethylation was set as a fixed modification, while oxidation and deamidation were used as variable modifications. LFQ intensities were Log2-transformed in Perseus (version 2.0.7.0), after which proteins were filtered for at least 75% valid values in at least one sample group. Missing values were replaced by imputation based on a normal distribution (width: 0.3 and downshift: 1.8). Differentially expressed proteins were determined using a Student's t-test (minimal threshold: FDR: 5% and S0: 0.8 ).",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000627",
+    "cvLabel": "PRIDE",
+    "name": "Data-dependent acquisition"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00425",
+    "cvLabel": "MOD",
+    "name": "monohydroxylated residue"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00400",
+    "cvLabel": "MOD",
+    "name": "deamidated residue"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00397",
+    "cvLabel": "MOD",
+    "name": "iodoacetamide derivatized residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1003028",
+    "cvLabel": "MS",
+    "name": "Orbitrap Exploris 480"
+   }
+  ],
+  "keywords": [
+   "Stemness; luminal breast cancer",
+   "Lc-msms",
+   "Er+",
+   "Breast cancer; p53",
+   "Exploris 480"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "CL:0002327",
+    "cvLabel": "CL",
+    "name": "Mammary gland epithelial cell"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "otherOmicsLinks": [
+   "geo:GSE292364"
+  ],
+  "projectDescription": "Breast cancer is one of the most commonly diagnosed cancers among women and the leading cause of death in women under 50. The majority of breast cancers are estrogen receptor α-positive (ER+) and are most commonly treated with hormonal therapy that inhibits ER activity, such as tamoxifen. The TP53 tumor suppressor gene, encoding the p53 protein, is the most frequently mutated gene in breast cancer, and TP53 mutations are associated with diminished tamoxifen response and worse prognosis for breast cancer patients. Here, we report that in breast cancer cells p53 and ER cooperate to regulate the expression of a set of genes encoding chromatin modifiers. The net result is a global increase in H3K4me3 and decrease in H3K9me3 chromatin marks. The resultant “open” chromatin is associated with increased transcription of luminal cell identity genes and enhanced tamoxifen sensitivity. Conversely, diminished p53 control of these chromatin modulators is associated with the evolution of tamoxifen resistance and cancer stem cell properties.",
+  "projectTags": [],
+  "publicationDate": "2025-10-14",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000312",
+    "cvLabel": "PRIDE",
+    "name": "Label free"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1073/pnas.2522646122",
+    "pubmedID": 41160600,
+    "referenceLine": "Aylon Y, Furth N, Pirona AC, Lavie A, Fedorova O, Hassin O, Padrão N, Steinmetz M, Sarusi-Potuguez A, Fellus-Alyagor L, Shimoni I, Dassa B, Zwart W, Shema E, Oren M. p53 regulates the expression of histone modifiers to restrict stemness and maintain differentiated luminal identity in breast cancer. Proc Natl Acad Sci U S A. 2025 122(44):e2522646122"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "CL:0002327",
+      "cvLabel": "CL",
+      "name": "mammary gland epithelial cell"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "For mass spectrometry, peptide mixtures were prepared and measured as previously described [01], with the following exceptions. For #717, the peptides were reconstituted in 0.1% formic acid and 10% of total digest was loaded on the Evotip Pure™ (Evosep). Peptide mixtures were analyzed by nanoLC-MS/MS on an Orbitrap Exploris 480 Mass Spectrometer equipped with an Evosep One LC system. Peptides were separated using the pre-programmed gradient (Extended method, 88 min gradient) on an EV1137 (Evosep) column with an EV1086 (Evosep) emitter.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001583",
+    "cvLabel": "MS",
+    "name": "MaxQuant"
+   }
+  ],
+  "submissionDate": "2025-07-08",
+  "submissionType": "PARTIAL",
+  "title": "P53 orchestrates an epigenetic program that restricts stemness and maintains differentiated luminal identity in breast cancer",
+  "totalFileDownloads": 107
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:08:16Z",
+ "source": "pride_v3"
+}

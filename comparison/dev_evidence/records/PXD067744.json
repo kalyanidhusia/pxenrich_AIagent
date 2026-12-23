@@ -1,0 +1,205 @@
+{
+ "accession": "PXD067744",
+ "record": {
+  "datasetFiles": [],
+  "datasetHistory": [
+   {
+    "PXPartner": "MassIVE",
+    "announcementXML": null,
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD067744",
+    "dataset_id": 67744,
+    "identifierDate": "2025-08-26T06:44:05Z",
+    "instrument": null,
+    "isLatestRevision": "N",
+    "keywordList": null,
+    "primarySubmitter": null,
+    "publication": null,
+    "reanalysisNumber": null,
+    "revisionDate": null,
+    "revisionNumber": 0,
+    "species": null,
+    "status": "ID requested",
+    "submissionDate": null,
+    "title": null
+   },
+   {
+    "PXPartner": null,
+    "announcementXML": "Submission_2026-06-29_08:28:27.876.xml",
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD067744",
+    "dataset_id": 67744,
+    "identifierDate": null,
+    "instrument": "Orbitrap Eclipse",
+    "isLatestRevision": "Y",
+    "isReturnedVersion": "Y",
+    "keywordList": "submitter keyword: core-fucosylation, metastatic, breast cancer, complex core-fucosylated N-glycans, glycopeptide LC-MS/MS, DatasetType:Proteomics; ",
+    "primarySubmitter": "Emma Doud",
+    "publication": "no publication",
+    "reanalysisNumber": 0,
+    "revisionDate": null,
+    "revisionNumber": 1,
+    "species": "Mus musculus",
+    "status": "announced",
+    "submissionDate": "2026-06-29T08:28:28Z",
+    "title": "Identification of complex core-fucosylated glycans on proteins associated with metastatic progression in breast cancer    "
+   }
+  ],
+  "datasetOrigins": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002868",
+      "name": "Original data"
+     }
+    ]
+   }
+  ],
+  "datasetSummary": {
+   "announceDate": "2026-06-29",
+   "hostingRepository": "MassIVE",
+   "terms": [
+    {
+     "accession": "MS:1002855",
+     "name": "Non peer-reviewed dataset"
+    },
+    {
+     "accession": "MS:1002856",
+     "name": "Supported dataset by repository"
+    }
+   ]
+  },
+  "description": "Evidence suggests that cancer cells, including breast cancer, have perturbed metabolisms and modified the use of sugars leading to unique expression patterns of N-glycans. In particular, core-fucosylation, a fucose residue added to the core N-glycan structural sugar ,is a major N-glycan modification that is added to proteins and it is significantly upregulated in breast cancer.  Analysis of human tumor microarray (TMA) samples by imaging mass spectrometry (iMS) identified core-fucosylated N-glycans (ie. the product of having high FUT8) that are strongly associated with breast cancer metastasis8. Inhibition of core-fucosylation in metastatic breast cancer cells inhibits cell migration, invasion, and metastatic signaling. ere, we report methods to use the the lectin rAALN224Q, which was previously characterized to bind specifically to complex core-fucosylated N-glycans, and show that we can successfully use rAALN224Q  (heretofore referred to as N244Q) to enrich proteins and identify glycopeptides using high resolution LC-MS/MS .  Initial N244Q enrichment and glycoproteomic analysis using 4T1 cells in the presence or absence of 2FF resulted in identification of core-fucosylated proteins with significant relationship to metastasis related pathways. Further analysis identifies complex core-fucosylated N-glycans on specific proteins including LRP1, THBS1, and cMet. Blockade of fucosylation alters the interactome of these core-fucosylated proteins leading to changes in their signaling capacity. ",
+  "fullDatasetLinks": [
+   {
+    "accession": "MS:1002488",
+    "name": "MassIVE dataset URI",
+    "value": "http://massive.ucsd.edu/ProteoSAFe/dataset.jsp?task=3858a1f77eb44e6ab89b323d5bbe12f4"
+   },
+   {
+    "accession": "MS:1002852",
+    "name": "Dataset FTP location",
+    "value": "ftp://massive-ftp.ucsd.edu/v10/MSV000098938/"
+   }
+  ],
+  "identifiers": [
+   {
+    "accession": "MS:1002487",
+    "name": "MassIVE dataset identifier",
+    "value": "MSV000098938"
+   },
+   {
+    "accession": "MS:1001919",
+    "name": "ProteomeXchange accession number",
+    "value": "PXD067744"
+   },
+   {
+    "accession": "MS:1001921",
+    "name": "ProteomeXchange accession number version number",
+    "value": "1"
+   }
+  ],
+  "instruments": [
+   {
+    "accession": "MS:1003029",
+    "name": "Orbitrap Eclipse"
+   }
+  ],
+  "keywords": [
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "core-fucosylation"
+   },
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "metastatic"
+   },
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "breast cancer"
+   },
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "complex core-fucosylated N-glycans"
+   },
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "glycopeptide LC-MS/MS"
+   },
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "DatasetType:Proteomics"
+   }
+  ],
+  "modifications": [
+   {
+    "accession": "MS:1001460",
+    "name": "unknown modification"
+   }
+  ],
+  "publications": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002853",
+      "name": "Dataset with no associated published manuscript"
+     }
+    ]
+   }
+  ],
+  "sdrf_metadata": {
+   "external_sdrf_data_url": null,
+   "external_sdrf_ui_url": null,
+   "sdrf_best_source": null,
+   "sdrf_data": null,
+   "sdrf_source": {
+    "agentic": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "curated": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "repository": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    }
+   }
+  },
+  "species": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1001469",
+      "name": "taxonomy: scientific name",
+      "value": "Mus musculus"
+     },
+     {
+      "accession": "MS:1001468",
+      "name": "taxonomy: common name",
+      "value": "house mouse"
+     },
+     {
+      "accession": "MS:1001467",
+      "name": "taxonomy: NCBI TaxID",
+      "value": "10090"
+     }
+    ]
+   }
+  ],
+  "title": "Identification of complex core-fucosylated glycans on proteins associated with metastatic progression in breast cancer    "
+ },
+ "repository": "MassIVE",
+ "retrieved_utc": "2026-12-23T03:08:22Z",
+ "source": "proxi_v0.1"
+}

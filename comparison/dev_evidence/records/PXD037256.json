@@ -1,0 +1,174 @@
+{
+ "accession": "PXD037256",
+ "record": {
+  "accession": "PXD037256",
+  "additionalAttributes": [],
+  "botCount": 502,
+  "countries": [
+   "Italy"
+  ],
+  "dataProcessingProtocol": "Library generation was achieved in Spectronaut Pulsar (Biognosys, v.13) using default parameters. MS/MS spectra were searched against the Uniprot human protein database accessed on May 20th, 2020 (74,823 sequences). DIA data analysis was performed on the same platform (Spectronaut) using default parameters. The number of peptides used for quantification was between 1 and 10 (unique peptides), data filtering was based on qvalue and no normalization factor was adopted in Spectronaut.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1324",
+    "cvLabel": "DOID",
+    "name": "Lung cancer"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000447",
+    "cvLabel": "PRIDE",
+    "name": "SWATH MS"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000429",
+    "cvLabel": "PRIDE",
+    "name": "Shotgun proteomics"
+   }
+  ],
+  "hubCount": 1308,
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00425",
+    "cvLabel": "MOD",
+    "name": "monohydroxylated residue"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00397",
+    "cvLabel": "MOD",
+    "name": "iodoacetamide derivatized residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001911",
+    "cvLabel": "MS",
+    "name": "Q Exactive"
+   }
+  ],
+  "keywords": [
+   "Lung cancer",
+   "Breast cancer",
+   "Tumor spheroids",
+   "Glucose metabolism",
+   "Metastasis"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organicCount": 36,
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "CL:0000002",
+    "cvLabel": "CL",
+    "name": "Permanent cell line cell"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "projectDescription": "In this study we analyzed the proteomic profiles of H460, and MCF7 3D tumor spheroids grown either in standard medium (3D_SM), or in FBSlow conditions (3D_FBSlow) and compared them to their relative 2D cultures (2D). Standard medium consisted of DMEM/F-12 supplemented with 0.5% Glucose, 2.5mM L-Glutamine, 2% B-27, 5μg/ml Heparin, 20μg/ml Insulin, 20ng/ml EGF, 20ng/ml Recombinant Human bFGF, 0.1% Bovine Serum Albumin (BSA) and 1% (v/v) of penicillin/streptomycin 100U/ml. FBSlow medium consisted of customized nutrient-restricted RPMI or DMEM culture media supplemented with only 2% FBS.",
+  "projectTags": [],
+  "publicationDate": "2025-01-20",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000447",
+    "cvLabel": "PRIDE",
+    "name": "SWATH MS"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1186/S13046-023-02641-0",
+    "pubmedID": 0
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "CL:0000002",
+      "cvLabel": "CL",
+      "name": "permanent cell line cell"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1324",
+      "cvLabel": "DOID",
+      "name": "lung cancer"
+     },
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Cells (H460, HCC827, MCF7, and T47D) were seeded onto ultra-low attachment plates to form 3D structures. After 4 days, Tumor spheroids were resuspended in culture medium and counted.  Protein digestion was performed by filter-aided sample preparation (FASP). An aliquot of the digest was purified by SCX StageTips (Rappsilber et al, Nature Protocols 2007). Peptides were eluted from StageTips using 7 L of 500 mM ammonium acetate, 20% acetonitrile (v/v). The eluate was mixed with 45 L of 0.5% formic acid to lower the organic content below 3% before nanoLC-MS/MS analysis. For generating the spectral library, SCX StageTip fractionation (n=8) was performed before NanoLC-MS/MS analysis in data-dependent mode (DDA).  NanoLC-MS/MS analysis was performed on EASY1000 LC system coupled to Q-Exactive “classic” mass spectrometer (Thermo Fisher Scientiﬁc, Waltham, MA, USA). Peptides were separated using an in-house made analytical column packed with 3 μm-C18 silica particles. Samples were analysed in data-independent mode (DIA). Gradient elution of peptides was achieved at 300 nL/min using a 120 min gradient (from 4% B to 28% B in 90 min, then from 28% B to 50% B in 30 min). Mobile phase A was 2% acetonitrile, 0.1% formic acid, whereas mobile phase B was 80% acetonitrile, and 0.1% formic acid. The mass spectrometer operated in positive mode, using 26 sequential acquisition windows covering an m/z range of 350-1200 (DIA analysis). For library generation, the 8 fractions obtained by StageTip fractionation were analysed using identical chromatographic conditions and operating the mass spectrometer in data-dependent mode using a TOP12 method: a full MS scan at resolution of 70,000, with AGC value at 1.0 × 106 and m/z range of 350–1800, followed by 12 MS/MS scans acquired at 35,000 resolutions using AGC value of 1.0 × 105. Normalized collision energy was set at 25%, isolation window was 1.6 m/z and maximum injection time was 120ms for MS/MS scans.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001327",
+    "cvLabel": "MS",
+    "name": "Spectronaut"
+   }
+  ],
+  "submissionDate": "2022-10-10",
+  "submissionType": "PARTIAL",
+  "title": "Proteomic analysis of H460 and MCF7 cell lines grown in 2D and 3D culture conditions",
+  "totalFileDownloads": 1846
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:05Z",
+ "source": "pride_v3"
+}

@@ -1,0 +1,115 @@
+{
+ "accession": "PXD047557",
+ "record": {
+  "accession": "PXD047557",
+  "additionalAttributes": [],
+  "botCount": 135,
+  "countries": [
+   "United States"
+  ],
+  "dataProcessingProtocol": "Analysis of the mass spectrometry data was done using MaxQuant, with “Type” set to “Reporter Ion MS2” and selecting “TMT10plex”. The raw data was searched against the human proteome (Uniprot). These identified list of protein groups were then median normalized and statistical analysis (two-sample two-sided T-test) was performed in Perseus.",
+  "diseases": [],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000433",
+    "cvLabel": "PRIDE",
+    "name": "Affinity purification coupled with mass spectrometry proteomics"
+   }
+  ],
+  "hubCount": 275,
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000398",
+    "cvLabel": "PRIDE",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001911",
+    "cvLabel": "MS",
+    "name": "Q Exactive"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Autophagy",
+   "Metastasis"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organicCount": 13,
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "projectDescription": "Autophagy deficiency in breast cancer promotes metastasis through the accumulation of the autophagy cargo receptor NBR1. Here we performed tandem mass-tagged mass spectrometry analysis of immunoprecipitated NBR1 from HEK293T cell to identify proteins that interact with NBR1.",
+  "projectTags": [],
+  "publicationDate": "2025-05-07",
+  "quantificationMethods": [],
+  "references": [],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "For proteomic identification of NBR1 interacting proteins, HEK-293T cells were transduced with 3XFLAG constructs (control, WT-NBR1 or D50R-NBR1) followed by immunoprecipitation. Following the last lysis buffer wash, anti-FLAG affinity purification beads (Sigma) were washed twice on ice with 1 mL of ice-cold buffer (20mM TrisHCl pH8 + 2mM CaCl2) without any protease inhibitors. To elute the 3XFLAG tagged proteins, beads were first washed twice in washing buffer (0.05M Tris-HCl pH 7.5 + 0.15M NaCl + 0.001M EDTA + 0.05% NP40) followed by twice in the same wash buffer without NP40. Next, beads were eluted with 20uL of 100 mg/ml FLAG-peptide (Sigma) dissolved in elution buffer (0.05M Tris-HCl pH 7.5 + 0.15M NaCl + 0.001M EDTA+ 0.05% Rapigest, Waters). The elution step was repeated twice and all the eluted proteins were combined. Next, 9.5 μL of 20 mM Tris-HCl, pH 8.0 and 0.5 μL of 100 mM DTT was added to the eluted volume and incubated at room temperature for 30 min with gentle agitation. Following the reduction step, samples were alkylated with 3mM Iodoacetamide at 30 C with gentle agitation for 45 minutes in the dark. The alkylation reaction was quenched by adding 3mM DTT before proceeding to the digestion step. To perform digestion of the isolated proteins, 0.4 μg of MS grade trypsin and 0.4 μg of MS grade trypsin/Lys-C protease mixture (Thermo Fisher) was incubated overnight at 37o 1148 C at 600 rpm on a shaker. To ensure efficient digestion, an additional volume (0.2 μg of MS grade trypsin and 0. μg of MS grade trypsin/Lys-C) of protease mixture was added in the morning and incubated further for two hours at 37o 1150 C at 600 rpm on thermo-shaker. Digestion was stopped by adding formic acid to a final concentration of 2%. The resulting digested peptide samples were desalted using PreOmics iST desalting columns and associated wash buffers. The desalted peptides were then dried overnight in a Labconco CentriVap Benchtop Concentrator. For TMT labelling, the dried peptide samples were resuspended in 15 μl of 50mM HEPES buffer (pH 8.5). 5 μl of 20 μg/μl TMT label (0.8 mg resuspended in 40 μl of acetonitrile) was then added to each sample. Samples were incubated with TMT label at room temperature for 1 hour at 750 rpm. Unreacted TMT label was then quenched by adding 2.5 μl of 5% hydroxylamine solution diluted in 50 mM HEPES buffer to each sample. Labelled sampled were then dried overnight to acetonitrile prior to high-pH fractionation. Labelled peptides were then resuspended and fractionated using Pierce High pH Reverse Phase Fractionation Kit (Pierce 84868) according to manufacturer instruction. The resulting fractions were then dried overnight. The fractions were then resuspended in 0.1% Formic Acid/3% Acetonitrile solution for analysis on the LC-MS. The peptide concentration in each fraction was quantified using the Pierce Quantitative Colorimetric Peptide Assay (Pierce 23275) and the concentration of the peptides was adjusted to 200 ng/μl. For LC-MS/MS analysis, 5 μl of each fraction (1 μg of peptides) was injected into a Dionex Ultimate 3000 NanoRSLC instrument with 15-cm Acclaim PEPMAP C18 (Thermo) reverse phase column coupled to a Thermo Q Exactive Plus mass spectrometer. Samples were run using a non-liner, multi-step gradient from 3% CAN, 0.1% FA to 56% ACN. MS analysis of all samples was performed using a data dependent method with a parent ion scan at a resolving power of 70,000 and a top 15 method that selected the 15 most intense peaks for MS/MS analysis using HCD fragmentation with a normalized collision energy of 32. MS/MS analysis was performed with a resolving power of 35,000 and an isolation window of 0.7 m/z. Dynamix exclusion was activated to exclude parent ions from MS/MS fragmentation for 30s.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001583",
+    "cvLabel": "MS",
+    "name": "MaxQuant"
+   }
+  ],
+  "submissionDate": "2023-12-06",
+  "submissionType": "PARTIAL",
+  "title": "Identification of NBR1 Interacting Proteins",
+  "totalFileDownloads": 423
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:24Z",
+ "source": "pride_v3"
+}

@@ -1,0 +1,159 @@
+{
+ "accession": "PXD062508",
+ "record": {
+  "accession": "PXD062508",
+  "additionalAttributes": [],
+  "countries": [
+   "Italy"
+  ],
+  "dataProcessingProtocol": "Mass Spectrometry data analysis For identification and quantitation, .raw files were processed with MaxQuant (v. 2.0.3.0) searching against the database uniprot_cp_human_2020, setting as SILAC labels Arg10 with Lys8 and Arg6 with Lys4, trypsin specificity and up to two missed cleavages. Cysteine carbamidomethyl was used as fixed modification, methionine oxidation and protein N-terminal acetylation as variable modifications. Mass deviation for MS1 and MS2 peaks were set at 10 ppm and 20 ppm, respectively. The peptides and protein FDR were set to 0.01; the minimal length required for a peptide identification was seven amino acids; a minimum of two peptides and at least one unique peptide were required for high-confidence protein identification.  Subsequent data processing and statistical analysis was performed with Perseus (v. 1.6.2.3) [DOI: 10.1038/nmeth.3901] using SILAC ratios H/M Normalized and log2 transformed of Control/RAB5A conditions. Differential proteins were calculated applying Significance B feature and p-value 0,05; statistically significant proteins are represented in the scatter plot.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000627",
+    "cvLabel": "PRIDE",
+    "name": "Data-dependent acquisition"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00425",
+    "cvLabel": "MOD",
+    "name": "monohydroxylated residue"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00394",
+    "cvLabel": "MOD",
+    "name": "acetylated residue"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00397",
+    "cvLabel": "MOD",
+    "name": "iodoacetamide derivatized residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1003028",
+    "cvLabel": "MS",
+    "name": "Orbitrap Exploris 480"
+   }
+  ],
+  "keywords": [
+   "Collective motility",
+   "Breast cancer",
+   "Mechanobiology"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "projectDescription": "Secretome analysis through SILAC mass-spectrometry was performed to test how the expression of RAB5A affects protein secretion in MCF10DCIS.com breast cancer cell lines.",
+  "projectTags": [],
+  "publicationDate": "2026-06-18",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000315",
+    "cvLabel": "PRIDE",
+    "name": "SILAC"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1038/s41467-026-77357-8",
+    "pubmedID": 42850248,
+    "referenceLine": "Barzaghi L, Mazzella C, Guidolin C, Ackermann J, Bellini E, Massey AE, Villa S, Frittoli E, Green BJ, Palamidessi A, Cattaneo A, Bachi A, Cancila V, Tripodo C, Polo S, Cerbino R, Cartagena-Rivera AX, Voituriez R, Giavazzi F, Scita G. Contact percolation governs collective motility via mechano-chemical feedback in heterogeneous breast cancer. Nat Commun. 2026 17(1):10622"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Protein digestion and peptides purification Samples were prepared following the Secret3D protocol (ref doi: 10.1016/j.xpro.2020.100162).  Cell culture media containing 50 ug of proteins, measured by BCA  for each sample were processed applying the in-solution digestion FASP protocol (ref.  DOI: 10.1007/978-1-4939-8695-8_1). Briefly, in an AMICON Ultra 0,5 ml 10K filter, proteins were reduced by Tris(2-carboxyethyl)phosphine TCEP (Thermo scientific) and alkylated by chloroacetamide CAM (Sigma-Aldrich) at 10mM and 40mM respectively as final concentration, then deglycosylated by PNGase-F (New England Biolabs) and then overnight digested by Lys-C (Wako, FUJIFILM) and Trypsin (ROCHE) ref secret 3D. The resulting peptides were desalted on a home-made StageTip C18 (ref  DOI: 10.1038/nprot.2007.261), eluted peptides were dried, resuspended in 5% formic acid and injected on the LC-MS.     Mass Spectrometry data acquisition Each digested sample was analyzed as technical replicate on the chromatographic system EASY-nLC1200 coupled with a Quadrupole Orbitrap Exploris 480 mass spectrometer equipped with a Nano Flex ESI-source and the FAIMS Pro interface operating at CV -50/-70 (Thermo Fisher Scientific, Bremen, Germany). Peptides were separated on a 25 cm, 75 μm ID, nano-column packed in house with ReproSil-Pur C18-AQ 1.9 μm beads (Dr. Maisch), at a flow rate of 200 nL/min, on a linear gradient of 80 min, starting from 2 min at 93% of solvent A (0.1% formic acid, 2% acetonitrile) and ramping to 30% solvent B (0.1% formic acid, 80% acetonitrile) in 60 min, then to 60% of Solvent B in 5 min. This was followed by a washout step of 2 min increase to 100% of B which was held for 11 min. The ion source parameters were: Spray Voltage 2200 V, funnel RF lens at 40%, Ion Transfer Tube Temp 300°C and total carrier gas flow 3,7 L/min.  MS data were acquired in positive data-dependent acquisition mode (DDA) top 28 method for HCD fragmentation. Survey full scan MS spectra (300–1500 Th) were acquired in the Orbitrap with 60,000 resolution, Normalized AGC Target 100%, IT 100 ms, Microscan 1.  Precursors for data-dependent scan should have 2-6 as charge state and a minimum precursor signal intensity threshold of 5.0e3.  For HCD fragment spectra the resolution was set to 15,000, Normalized AGC Target 100%, maximum IT mode Auto, Microscan 1, Normalized Collision Energy 28%, Isolation Window 1.6 m/z with Exclusion duration of 20 s and Mass Tolerance of +/- 10 ppm.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001583",
+    "cvLabel": "MS",
+    "name": "MaxQuant"
+   }
+  ],
+  "submissionDate": "2025-04-02",
+  "submissionType": "PARTIAL",
+  "title": "Contact percolation governs collective motility via mechano-chemical feedback in heterogeneous breast cancer",
+  "totalFileDownloads": 0
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:08:08Z",
+ "source": "pride_v3"
+}

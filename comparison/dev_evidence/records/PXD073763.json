@@ -1,0 +1,181 @@
+{
+ "accession": "PXD073763",
+ "record": {
+  "accession": "PXD073763",
+  "additionalAttributes": [],
+  "countries": [
+   "United States"
+  ],
+  "dataProcessingProtocol": "All database searches were performed in Proteome Discoverer v3.1 with Chimerys using the Inferys v3.0 prediction model. For TMT analysis, all fractions were searched together against a human UniProt FASTA database (proteome accession UP000005640, 98758 entries) and a custom database containing common contaminants (e.g., human keratin;  438 entries). Search criteria were tryptic cleavage (maximum 2 missed), peptide length 7-30, peptide charge 2-6, 10 ppm fragment ion mass tolerance, Cys carbamidomethylation, Lys TMTpro labeling, and N-terminal TMTpro labeling as fixed modifications, and Met oxidation as a variable modification (max 3/peptide). Peptide identifications were validated by Chimerys at 1% false discovery rate (FDR) based on an auto-concatenated decoy database search. Peptide spectral matches (PSMs) were filtered for isolation interference ≤30% and a normalized Chimerys coefficient of 0.8. Only proteotypically unique peptides were used for relative quantitation. TMT reporter ions were normalized to total peptide amount per channel and quantification on reporter ion signal-to-noise values.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "DOID:2526",
+    "cvLabel": "DOID",
+    "name": "Prostate adenocarcinoma"
+   }
+  ],
+  "doi": "10.6019/PXD073763",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000428",
+    "cvLabel": "PRIDE",
+    "name": "Bottom-up proteomics"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000627",
+    "cvLabel": "PRIDE",
+    "name": "Data-dependent acquisition"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00425",
+    "cvLabel": "MOD",
+    "name": "monohydroxylated residue"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00397",
+    "cvLabel": "MOD",
+    "name": "iodoacetamide derivatized residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1003028",
+    "cvLabel": "MS",
+    "name": "Orbitrap Exploris 480"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Therapy resistance",
+   "Prostate cancer"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "CL:0000010",
+    "cvLabel": "CL",
+    "name": "Cell line cell"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "projectDescription": "The goal of this project was to observe proteomic differences between cancer cells surviving chemotherapy (1-, 5-, and 10-Days post-treatment removal) and untreated parental cells. This provides us with a top-down view of pathways that could be enriched/down-regulated throughout those timepoints when compared to untreated parental cells and allow us to generate hypotheses to start new projects. The PC3 and MDA-MB-231 cell lines were used in this study.",
+  "projectTags": [],
+  "publicationDate": "2026-06-07",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000314",
+    "cvLabel": "PRIDE",
+    "name": "TMT"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1016/j.molmet.2026.102370",
+    "pubmedID": 42009164,
+    "referenceLine": "Li M, Priem B, Loftus LV, Betenbaugh MJ, Pienta KJ, Amend SR. Polyploid cancer cells surviving cisplatin reallocate central carbon sources to fuel antioxidant metabolism for survival. Mol Metab. 2026 108:102370"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture"
+     },
+     {
+      "accession": "CL:0000010",
+      "cvLabel": "CL",
+      "name": "cell line cell"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     },
+     {
+      "accession": "DOID:2526",
+      "cvLabel": "DOID",
+      "name": "prostate adenocarcinoma"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "PC3 cells and MDA-MB-231 cells are treated with cisplatin or docetaxel for 72 hours. Treatment is then removed, and the groups we characterize are cells 1, 5, and 10-days post-treatment removal and the untreated cells. At each timepoint, cells are lifted and pelleted. The cell pellets are flash frozen with liquid nitrogen and stored at the -80C freezer. Pellets are lysed with a mixture of RIPA buffer with 1X Protease and Phosphatase inhibitors and then sonicated for 10 minutes. The samples are spun down at 21,000g for 15 minutes and the supernatant is transferred into a new tube.   For each sample, 10 µg of protein extract was buffer exchanged using SP3 paramagnetic beads and digested with trypsin. Peptides were labeled with TMTpro reagents and the labeled peptide samples were pooled and subsequently fractionated. Nanoflow liquid chromatography-tandem mass spectrometry was performed on the fractions using a Neo Vanquish UHPLC interfaced with an Orbitrap Exploris 480 mass spectrometer. Precursors were fragmented by HCD with a 36% normalized collision energy and MS/MS spectra were acquired at 30,000 resolution, AGC set to Standard and maximum injection time set to Auto.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1000650",
+    "cvLabel": "MS",
+    "name": "Proteome Discoverer"
+   }
+  ],
+  "submissionDate": "2026-01-29",
+  "submissionType": "COMPLETE",
+  "title": "Assessing the temporal proteomic changes in cancer cells surviving cisplatin or docetaxel treatment",
+  "totalFileDownloads": 0
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:08:33Z",
+ "source": "pride_v3"
+}

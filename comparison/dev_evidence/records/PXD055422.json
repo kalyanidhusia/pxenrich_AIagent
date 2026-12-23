@@ -1,0 +1,351 @@
+{
+ "accession": "PXD055422",
+ "record": {
+  "datasetFiles": [
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/CON1-neg-LZH-LWH-202304178.wiff"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/CON3-neg-LZH-LWH-202304178.wiff.scan"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/CON3-pos-LZH-LWH-202304178.wiff"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/CON3-pos-LZH-LWH-202304178.wiff.scan"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/CON1-neg-LZH-LWH-202304178.wiff.scan"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/CON1-pos-LZH-LWH-202304178.wiff"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/CON1-pos-LZH-LWH-202304178.wiff.scan"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/CON2-neg-LZH-LWH-202304178.wiff"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/CON2-neg-LZH-LWH-202304178.wiff.scan"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/CON2-pos-LZH-LWH-202304178.wiff"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/CON2-pos-LZH-LWH-202304178.wiff.scan"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/CON3-neg-LZH-LWH-202304178.wiff"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S101-neg-LZH-LWH-2023041711.wiff"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S101-neg-LZH-LWH-2023041711.wiff.scan"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S101-pos-LZH-LWH-2023041711.wiff"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S101-pos-LZH-LWH-2023041711.wiff.scan"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S102-neg-LZH-LWH-2023041711.wiff"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S102-neg-LZH-LWH-2023041711.wiff.scan"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S102-pos-LZH-LWH-2023041711.wiff"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S102-pos-LZH-LWH-2023041711.wiff.scan"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S103-neg-LZH-LWH-2023041711.wiff"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S103-neg-LZH-LWH-2023041711.wiff.scan"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S103-pos-LZH-LWH-2023041711.wiff"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S103-pos-LZH-LWH-2023041711.wiff.scan"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S201-neg-LZH-LWH-2023041714.wiff"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S201-neg-LZH-LWH-2023041714.wiff.scan"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S201-pos-LZH-LWH-2023041714.wiff"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S201-pos-LZH-LWH-2023041714.wiff.scan"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S202-neg-LZH-LWH-2023041714.wiff"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S202-neg-LZH-LWH-2023041714.wiff.scan"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S202-pos-LZH-LWH-2023041714.wiff"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S202-pos-LZH-LWH-2023041714.wiff.scan"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S203-neg-LZH-LWH-2023041714.wiff"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S203-neg-LZH-LWH-2023041714.wiff.scan"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S203-pos-LZH-LWH-2023041714.wiff"
+   },
+   {
+    "accession": "MS:1002846",
+    "name": "Associated raw file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/S203-pos-LZH-LWH-2023041714.wiff.scan"
+   },
+   {
+    "accession": "MS:1002849",
+    "name": "Search engine output file URI",
+    "value": "http://download.iprox.org/IPX0009571000/IPX0009571001/metabolite_result.xlsx"
+   }
+  ],
+  "datasetHistory": [
+   {
+    "PXPartner": "iProX",
+    "announcementXML": null,
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD055422",
+    "dataset_id": 55422,
+    "identifierDate": "2024-09-01T19:17:02Z",
+    "instrument": null,
+    "isLatestRevision": "N",
+    "keywordList": null,
+    "primarySubmitter": null,
+    "publication": null,
+    "reanalysisNumber": null,
+    "revisionDate": null,
+    "revisionNumber": 0,
+    "species": null,
+    "status": "ID requested",
+    "submissionDate": null,
+    "title": null
+   },
+   {
+    "PXPartner": null,
+    "announcementXML": "Submission_2025-10-27_01:54:31.941.xml",
+    "changeLogEntry": null,
+    "datasetIdentifier": "PXD055422",
+    "dataset_id": 55422,
+    "identifierDate": null,
+    "instrument": "TripleTOF 5600",
+    "isLatestRevision": "Y",
+    "isReturnedVersion": "Y",
+    "keywordList": "submitter keyword: breast cancer, fibroblasts, LDHB; ",
+    "primarySubmitter": "Zhihong Luo",
+    "publication": "Dataset with its publication pending",
+    "reanalysisNumber": 0,
+    "revisionDate": null,
+    "revisionNumber": 1,
+    "species": "Homo sapiens",
+    "status": "announced",
+    "submissionDate": "2025-10-27T01:54:32Z",
+    "title": "Metabolomic data of LDHB knockout fibroblasts"
+   }
+  ],
+  "datasetOrigins": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002868",
+      "name": "Original data"
+     }
+    ]
+   }
+  ],
+  "datasetSummary": {
+   "announceDate": "2025-10-09",
+   "hostingRepository": "iProX",
+   "terms": [
+    {
+     "accession": "MS:1002854",
+     "name": "Peer-reviewed dataset"
+    },
+    {
+     "accession": "MS:1002857",
+     "name": "Unsupported dataset by repository"
+    }
+   ]
+  },
+  "description": "Fibroblasts isolated from breast cancer tissue were subjected to metabolomic analysis after LDHB knockout, with wild-type fibroblasts serving as the control group.",
+  "fullDatasetLinks": [
+   {
+    "accession": "MS:1002837",
+    "name": "iProX dataset URI",
+    "value": "http://www.iprox.org/page/project.html?id=IPX0009571000"
+   }
+  ],
+  "identifiers": [
+   {
+    "accession": "MS:1001919",
+    "name": "ProteomeXchange accession number",
+    "value": "PXD055422"
+   },
+   {
+    "accession": "MS:1002836",
+    "name": "iProX dataset identifier",
+    "value": "IPX0009571000"
+   }
+  ],
+  "instruments": [
+   {
+    "accession": "MS:1000932",
+    "name": "TripleTOF 5600"
+   }
+  ],
+  "keywords": [
+   {
+    "accession": "MS:1001925",
+    "name": "submitter keyword",
+    "value": "breast cancer, fibroblasts, LDHB"
+   }
+  ],
+  "modifications": [
+   {
+    "accession": "MS:1002864",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "publications": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1002858",
+      "name": "Dataset with its publication pending"
+     }
+    ]
+   }
+  ],
+  "sdrf_metadata": {
+   "external_sdrf_data_url": null,
+   "external_sdrf_ui_url": null,
+   "sdrf_best_source": null,
+   "sdrf_data": null,
+   "sdrf_source": {
+    "agentic": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "curated": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    },
+    "repository": {
+     "data_url": null,
+     "sdrf_data": null,
+     "ui_url": null
+    }
+   }
+  },
+  "species": [
+   {
+    "terms": [
+     {
+      "accession": "MS:1001469",
+      "name": "taxonomy: scientific name",
+      "value": "Homo sapiens"
+     },
+     {
+      "accession": "MS:1001467",
+      "name": "taxonomy: NCBI TaxID",
+      "value": "9606"
+     }
+    ]
+   }
+  ],
+  "title": "Metabolomic data of LDHB knockout fibroblasts"
+ },
+ "repository": "iProX",
+ "retrieved_utc": "2026-12-23T03:07:44Z",
+ "source": "proxi_v0.1"
+}

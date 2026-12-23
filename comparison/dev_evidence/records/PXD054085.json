@@ -1,0 +1,137 @@
+{
+ "accession": "PXD054085",
+ "record": {
+  "accession": "PXD054085",
+  "additionalAttributes": [],
+  "countries": [
+   "United States"
+  ],
+  "dataProcessingProtocol": "Spectra were searched against the Mus musculus swiss-prot database using Mascot (v2.8) and processed through Proteome Discoverer. Data were searched with two or fewer missed cleavages, precursor and fragment ion matched with 10 ppm and 20mmu mass tolerances, and fixed modifications of carbamidomethyl (Cys) and TMTpro (lysine and N-terminus) and dynamic modifications of oxidation (Met).",
+  "diseases": [],
+  "doi": "10.6019/PXD054085",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000428",
+    "cvLabel": "PRIDE",
+    "name": "Bottom-up proteomics"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00425",
+    "cvLabel": "MOD",
+    "name": "monohydroxylated residue"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00397",
+    "cvLabel": "MOD",
+    "name": "iodoacetamide derivatized residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1003028",
+    "cvLabel": "MS",
+    "name": "Orbitrap Exploris 480"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Secretory granules",
+   "Complex i inhibition",
+   "Tlr receptors",
+   "Nf-kb signaling",
+   "Oxidative stress",
+   "Neutrophils"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "CL:0000775",
+    "cvLabel": "CL",
+    "name": "Neutrophil"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:10090",
+    "cvLabel": "NEWT",
+    "name": "Mus musculus (mouse)"
+   }
+  ],
+  "otherOmicsLinks": [
+   "geo:GSE272923"
+  ],
+  "projectDescription": "Neutrophils have emerged as diverse regulators of tissue states, displaying functions in both the resolution and promotion of tissue inflammation. While neutrophils have widely been associated with tumor promotion, immune suppression, and poor patient outcome, we provide evidence to support direct tumor cytotoxic properties of neutrophils. Using various models of murine breast cancer; we establish that TLR-mediated engagement, combined with complex I inhibition, within the breast tumor microenvironment, acting either directly or indirectly on neutrophils, primes these innate immune cells to acquire direct tumor killing properties, both in vitro and in vivo, and independently of CD8+ T cell immunity. TLR engagement stimulates emergency granulopoiesis, increasing levels of neutrophils in the circulation and infiltrating into tumors without inducing the formation of a pro-metastatic niche. Mechanistically, we show that systemic administration of various TLR agonists, while increasing systemic inflammation, elevates NFB signalling in neutrophils, to contribute to their tumoricidal functions. Moreover, using bulk- and single-cell RNA sequencing, along with proteomics approaches, we show that neutrophils which are trained to acquire these anti-tumorigenic functions both enhance secretory granule production and increase expression NADPH-oxidase machinery. Concomitantly, these tumoricidal neutrophils increase production of toxic levels of reactive oxygen species, which can be overcome with myeloperoxidase inhibitors or overexpression of ROS scavengers. Taken together, we describe a new class of neutrophils that possess direct and intrinsic tumoricidal functions, which can be exploited to eradicate immune cold breast tumors which otherwise are refractory to standard immunotherapies, including immune checkpoint blockade.",
+  "projectTags": [],
+  "publicationDate": "2025-06-04",
+  "quantificationMethods": [],
+  "references": [
+   {
+    "doi": "10.1126/sciadv.adu5915",
+    "pubmedID": 40644540,
+    "referenceLine": "Heath J, Ahn R, Sabourin V, Im YK, Rezzara Richard S, Annett A, Mirabelli C, Worme S, Maritan SM, Mourcos C, Lazaratos AM, Maldonado E, Shen YY, White FM, Kleinman CL, Siegel PM, Ursini-Siegel J. Complex I inhibition combined with TLR activation in the breast tumor microenvironment educates cytotoxic neutrophils. Sci Adv. 2025 11(28):eadu5915"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "CL:0000775",
+      "cvLabel": "CL",
+      "name": "neutrophil"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:10090",
+      "cvLabel": "NEWT",
+      "name": "Mus musculus (Mouse)"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Neutrophils isolated by MACS were processed using s-trap protocol prior to high-pH reverse fractionation and analysis by LC-MS/MS",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001207",
+    "cvLabel": "MS",
+    "name": "Mascot"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MS:1000650",
+    "cvLabel": "MS",
+    "name": "Proteome Discoverer"
+   }
+  ],
+  "submissionDate": "2024-07-22",
+  "submissionType": "COMPLETE",
+  "title": "Complex I Inhibition combined with TLR Activation in the Breast Tumor Microenvironment Educates Cytotoxic Neutrophils",
+  "totalFileDownloads": 378
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:41Z",
+ "source": "pride_v3"
+}

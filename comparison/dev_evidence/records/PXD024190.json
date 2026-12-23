@@ -1,0 +1,156 @@
+{
+ "accession": "PXD024190",
+ "record": {
+  "accession": "PXD024190",
+  "additionalAttributes": [],
+  "countries": [
+   "Israel"
+  ],
+  "dataProcessingProtocol": "Raw MS files were analyzed with the MaxQuant software (version 1.6.2.6) and the Andromeda search engine (Cox and Mann, 2011). The Uniprot database (human, version from 2018 with 95057 entries) was used for searching MS/MS spectra. Modifications for 10plex TMT labels were defined in MaxQuant and included the label impurities as indicated for each label batch. A decoy database was used to determine a 1% false discovery rate for both protein identification and peptide spectrum matches. We included carbamidomethyl cysteine as a fixed modification and N-terminal acetylation and methionine oxidation as variable modifications with a maximum of five modifications per peptide. Maximum two missed cleavages were allowed.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer",
+    "value": ""
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000429",
+    "cvLabel": "PRIDE",
+    "name": "Shotgun proteomics"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002864",
+    "cvLabel": "MS",
+    "name": "No PTMs are included in the dataset",
+    "value": ""
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002523",
+    "cvLabel": "MS",
+    "name": "Q Exactive HF",
+    "value": ""
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Proteomics",
+   "Intratumor heterogeneity",
+   "Mass spectrometry"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000149",
+    "cvLabel": "BTO",
+    "name": "Breast",
+    "value": ""
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)",
+    "value": ""
+   }
+  ],
+  "projectDescription": "Breast cancer often presents with a high degree of intratumor heterogeneity, resulting in therapy resistance and tumor relapse. Here, we investigated spatial intratumor heterogeneity by integrating histopathological analyses and mass spectrometry-based proteomics. Using multilayered heterogeneity scoring, we identified the proteomic determinants of tumor heterogeneity and associated them with clinical and functional tumor characteristics. We found that molecular subtypes present lower heterogeneity with higher tumor grade, and demonstrate distinct subtype-specific profiles. However, even homogeneous tumors present high degrees of proteomic diversity, associated with proliferative and immune processes. Interestingly, tumor regions from molecularly-heterogeneous tumors, irrespective of their molecular subtype showed high proteomic similarity with enriched glutathione metabolism and proline biosynthesis pathways. Taken together the proteomic analyses revealed the association of internal tumor heterogeneity with cancer progression and immune selection, which can serve as a platform to decipher mechanisms underlying cancer evolution and therapy resistance.",
+  "projectTags": [],
+  "publicationDate": "2025-08-10",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000314",
+    "cvLabel": "PRIDE",
+    "name": "TMT"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1038/s41467-025-65477-6",
+    "pubmedID": 41290667,
+    "referenceLine": "Mardamshina M, Karagach S, Mohan V, Arad G, Necula D, Golani O, Fellus-Alyagor L, Shenoy A, Krol K, Pirak D, Itzhacky N, Marin I, Shalmon B, Addadi Y, Sharan R, Gal-Yam E, Barshack I, Geiger T. Integrated spatial proteomic analysis of breast cancer heterogeneity unravels cancer cell phenotypic plasticity. Nat Commun. 2025 16(1):10482"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000149",
+      "cvLabel": "BTO",
+      "name": "breast",
+      "value": ""
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)",
+      "value": ""
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer",
+      "value": ""
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Microdissected tumor sections were collected in Eppendorf LoBind microcentrifuge tubes, lysed and digested using two different protocols, using trifluoroethanol (TFE) or SDS in two sample batches. Protocol I included lysis with 50% 2,2,2- TFE in 50 mM ammonium bicarbonate buffer, the samples were boiled at 950C for 1 h, sonicated for 10 cycles in a Bioruptor sonicator (Diagenode), and then centrifuged at 17000 xG for 20 min to pellet tissue debris. Lysates were transferred to fresh LoBind tubes, reduced with 5 mM dithiothreitol (DTT), and alkylated with 15 mM iodoacetamide (IAA) for 30 minutes, followed by overnight “in-solution” digestion using LysC-trypsin mix as described (Shenoy et al., 2020). Protocol II included lysis in 4% Sodium dodecyl sulfate (SDS) in 25 mM HEPES (pH=8) lysis buffer, incubated for 1.5 h at 95oC, reduced, alkylated, and digested following the Single Pot Solid Phase Sample Preparation (SP3) protocol (Hughes et al., 2019). SeraMag Hydrophilic and Hydrophobic beads (GE Healthcare) mix was used at a concentration of 100 µg/µl for overnight “on-bead” digestion using LysC-trypsin mix (Promega) (Hughes et al., 2014; Hughes et al., 2019). Tryptic peptides from 363 regions were labeled using 10plex TMT system then combined with the internal standard (mix from different tumor subtypes from our cohort) and assembled into 41 TMT-labeled sample sets. Each set composed of nine channels for the different regions and one channel for the internal standard. The internal standard was always labeled with the 131-C reagent. Assembled TMT-samples were then fractionated offline into eight fractions using high pH reverse-phase chromatography (PierceTM High pH Reversed-Phase Peptide Fractionation kit), following the manufacturer instructions. Each fraction elution was composed of two elutions with the same buffer. Fractionation was followed by LC-MS analysis. LC-MS/MS analysis was performed using high-performance liquid chromatography (Easy nLC 1000 HPLC system) coupled on-line to a Q-Exactive HF mass spectrometer (Thermo Fisher Scientific) through the EASY-Spray ionization source.  Peptides were separated on 75 μm × 50 cm long EASY‐spray PepMap columns (Thermo Fisher Scientific) and loaded with Buffer A (0.1% formic acid).Peptides were eluted with a 140-minute gradient of water-acetonitrile, and each batch of samples, composed of eight factions, was analyzed in a total of 20 hours. We slightly modified the gradients for each fraction as follows: for fractions 1 and 2, 5-30% buffer B (80% acetonitrile/0.1% formic acid); for fraction 3, 5-31% buffer B; for fraction 4, 5-32% buffer B; for fraction 5, 5-34% buffer B; for fraction 6, 5-36% Buffer B; for fraction 7-8, 5-38% buffer B. All fractions were eluted at a flow rate of 200 nl/min at 40oC. MS data were acquired in a data-dependent mode and the acquisition method included a full scan event using a resolution of 120,000, followed by top 10 MS/MS scans at a resolution of 60,000.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001583",
+    "cvLabel": "MS",
+    "name": "MaxQuant"
+   }
+  ],
+  "submissionDate": "2021-02-16",
+  "submissionType": "PARTIAL",
+  "title": "Proteomic landscape of multi-layered breast cancer internal tumor heterogeneity",
+  "totalFileDownloads": 4581
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:06:59Z",
+ "source": "pride_v3"
+}

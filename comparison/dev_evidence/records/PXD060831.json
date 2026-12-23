@@ -1,0 +1,122 @@
+{
+ "accession": "PXD060831",
+ "record": {
+  "accession": "PXD060831",
+  "additionalAttributes": [],
+  "countries": [
+   "India"
+  ],
+  "dataProcessingProtocol": "Raw data is analysed using protein pilot software. Aligned with the human proteome database.",
+  "diseases": [],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000305",
+    "cvLabel": "PRIDE",
+    "name": "Gel-based experiment"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00394",
+    "cvLabel": "MOD",
+    "name": "acetylated residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1000932",
+    "cvLabel": "MS",
+    "name": "TripleTOF 5600"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Emt",
+   "Lamin a/c",
+   "Ezh2"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "otherOmicsLinks": [
+   "geo:GSE289750"
+  ],
+  "projectDescription": "Epithelial-to-mesenchymal transition (EMT) is a developmentally conserved cell biological program adopted by cancer cells to metastasize to different organs. In this process, compact, cobblestone-shaped epithelial cells transform into more slender-shaped mesenchymal cells. Throughout metastasis, cells reside at various stages along the E-M spectrum. Epithelial cells are not necessarily converted to mesenchymal cells, as cells in the E-M continuum exhibit greater survival advantages and better metastatic ability than complete mesenchymal forms. During metastasis, epithelial cells traverse through narrow capillaries, inducing nucleus rupture. The nucleus is protected by type V intermediate filament proteins, Lamins, in the inner nuclear membrane, providing structural integrity, facilitating genome organization, and acting as an impediment to cell migration. Therefore, Lamin expression is downregulated to facilitate nuclear compliance during EMT, serving as a precursor for metastasis. Here, we aim to address the mechanism of Lamin downmodulation and its role in genome organization during EMT. We have attempted to address these questions in three independent and well-established breast cancer cell lines representing cells at specific stages of the EM spectrum, providing a paradigm to elucidate the role of Lamins in genome organization and function during EMT.",
+  "projectTags": [],
+  "publicationDate": "2025-12-23",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000651",
+    "cvLabel": "PRIDE",
+    "name": "Absolute quantification"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1093/nar/gkaf1464",
+    "pubmedID": 41495912,
+    "referenceLine": "Ak B, Saha S, Sengupta K. Phosphorylation-dependent modulation of the Lamin A/C-EZH2 complex regulates epithelial-mesenchymal plasticity. Nucleic Acids Res. 2026 54(1):gkaf1464"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Pull down samples were run o 12.5% PAGE gel, followed by gel slicing,reduction using DTT and acetylation by IAA. THe samples are then trypsinized and tryptic digests are then eluted from the the gel slices by ACN in 2% formic acid. The samples are then desalted using C18 discs.",
+  "softwares": [],
+  "submissionDate": "2025-02-14",
+  "submissionType": "PARTIAL",
+  "title": "Lamin A/C-EZH2 interaction in breast cancer cells",
+  "totalFileDownloads": 218
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:08:00Z",
+ "source": "pride_v3"
+}

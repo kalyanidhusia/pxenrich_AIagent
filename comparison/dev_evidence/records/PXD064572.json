@@ -1,0 +1,120 @@
+{
+ "accession": "PXD064572",
+ "record": {
+  "accession": "PXD064572",
+  "additionalAttributes": [],
+  "countries": [
+   "United States"
+  ],
+  "dataProcessingProtocol": "Data analysis: Raw data files were processed using Spectronaut (v17; Biognosys) and searched against the Uniprot reviewed human database (UP000005640, containing 20,404 entries, downloaded January 2023) and the MaxQuant common contaminants database (246 entries). The following settings were used: enzyme specificity set to trypsin, up to two missed cleavages allowed, cysteine carbamidomethylation set as a fixed modification, methionine oxidation and N-terminal acetylation set as variable modifications. Precision iRT calibration was enabled. A false discovery rate (FDR) of 1% was used to filter all data. Imputation was disabled, and single hit proteins were excluded. Un-paired student’s t-tests were conducted and p-values, FDR-corrected p-values (q-values), along with log2 fold change ratios were calculated in Spectronaut.",
+  "diseases": [],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000450",
+    "cvLabel": "PRIDE",
+    "name": "Data-independent acquisition"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00425",
+    "cvLabel": "MOD",
+    "name": "monohydroxylated residue"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MOD:00397",
+    "cvLabel": "MOD",
+    "name": "iodoacetamide derivatized residue"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1003028",
+    "cvLabel": "MS",
+    "name": "Orbitrap Exploris 480"
+   }
+  ],
+  "keywords": [
+   "Breast cancer",
+   "Rb",
+   "Cell cycle",
+   "Cdk4/6",
+   "Palbociclib"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "otherOmicsLinks": [
+   "geo:GSE297939"
+  ],
+  "projectDescription": "CDK4/6 inhibitors have emerged in combination with hormone therapy as an effective treatment for HR+/HER2- breast cancer. Despite the clinical success of these drugs, challenges such as varied patient response and acquired resistance remain a significant treatment barrier. To better understand the mechanisms by which breast cancer cells respond to CDK4/6 inhibition, we conducted a multi-omics analysis in T-47D breast cancer cells profiling Palbociclib-induced changes at the gene expression, alternative splicing, and proteomic levels. We report that cell division and proliferation-related genes are often downregulated and also subject to alternative splicing changes. Additionally, we find an upregulation of estrogen response-related genes, suggesting negative feedback between CDK4/6 and upstream hormone signaling. Intriguingly, we observe an upregulation of Cyclin D1 (consistent with previous literature) but not Cyclin D3, indicating distinct and specific roles for these cyclins in the Palbociclib response. Finally, we observe that Palbociclib broadly downregulates genes essential for cell proliferation and survival, and that co-targeting CDK7 in combination additively affects proliferation, suggesting combination strategies which might be used to achieve improved therapeutic benefit.  Our findings reveal both the broad patterns and specific gene- and protein-level changes that result from Palbociclib treatment, providing a key resource in understanding the response to CDK4/6 inhibitors for researchers and clinicians to improve breast cancer treatments and expand the use of CDK4/6 inhibitors to other cancers.",
+  "projectTags": [],
+  "publicationDate": "2026-02-23",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "EFO:0030054",
+    "cvLabel": "PRIDE",
+    "name": "label-free quantification"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1093/narcan/zcag003",
+    "pubmedID": 41710088,
+    "referenceLine": "Kavalipati A, Aponte A, Sullivan ME, Whittington SL, Martínez JC, Goda GA, Aleman MM, Emanuele MJ, Dominguez D. Charting the multilevel molecular response to palbociclib in ER-positive breast cancer. NAR Cancer. 2026 8(1):zcag003"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Sample Preparation:  Protein lysates (n = 3) were reduced with 5mM dithiothreitol (DTT; Pierce) at 37°C for 45 min and alkylated with 15mM iodoacetamide (IAA; Pierce) for 45 min at room temperature. Samples were then diluted to 1M urea and subjected to digestion with LysC (Wako) at 37°C for 2h and trypsin (Promega) overnight at 37°C at a 1:50 enzyme:protein ratio. The resulting peptides were acidified to 0.5% trifluoroacetic acid (TFA; Pierce) and desalted using Thermo desalting spin columns. Eluates were dried via vacuum centrifugation and peptide concentration was determined via Pierce Quantitative Fluorometric Assay. All samples were normalized to 0.15 µg/µl and subjected to LC-MS/MS analysis. LC-MS/MS analysis: The samples (2µl) were analyzed by LC-MS/MS using an Ultimate3000 coupled to an Exploris480 mass Spectrometer (Thermo Scientific). A pooled sample was analyzed before and after the sample set. Samples were injected onto an Ion Opticks Aurora C18 (75 μm id × 15 cm, 1.6 μm particle size) and separated over a 120 min method. The gradient for separation consisted of 5–42% mobile phase B at a 250 nl/min flow rate, where mobile phase A was 0.1% formic acid in water and mobile phase B consisted of 0.1% formic acid in 80% ACN. The Exploris480 was operated in product ion scan mode for Data Independent Acquisition (DIA).  A full MS scan (m/z 350-1650) was collected; resolution was set to 120,000 with a maximum injection time of 20 ms and automatic gain control (AGC) target of 300%. Following the full MS scan, a product ion scan was collected (30,000 resolution) and consisted of stepped higher collision dissociation (HCD) set to 25.5, 27, 30; AGC target set to 3000%; maximum injection time set to 55 ms; variable precursor isolation windows from 350-1650 m/z.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001327",
+    "cvLabel": "MS",
+    "name": "Spectronaut"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001583",
+    "cvLabel": "MS",
+    "name": "MaxQuant"
+   }
+  ],
+  "submissionDate": "2025-06-03",
+  "submissionType": "PARTIAL",
+  "title": "Proteomic analysis of CDK4/6 inhibition in T47D cells",
+  "totalFileDownloads": 9
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:08:12Z",
+ "source": "pride_v3"
+}

@@ -1,0 +1,171 @@
+{
+ "accession": "PXD042941",
+ "record": {
+  "accession": "PXD042941",
+  "additionalAttributes": [],
+  "countries": [
+   "United States"
+  ],
+  "dataProcessingProtocol": "Peptide Identification:   Data was analyzed using Proteome Discoverer (version 2.5)(Thermo Scientific) software and searched in-house using the Mascot algorithm (version 2.8.0) (Matrix Science).  The data was searched against the Swissprotein database with taxonomy restricted to Homo sapiens (20,377 sequences). Search parameters used were trypsin digestion with up to 2 missed cleavages; peptide mass tolerance of 10 ppm; MS/MS fragment tolerance of +0.02 Da; and variable modifications of methionine oxidation, carbamidomethyl or mercaptoethanol on cysteine, phosphorylation on serine and threonine, an deamidation on asparagine and glutamine.   Normal and decoy database searches were searched, with the confidence level set to 95% (p<0.05). Scaffold v5.1.2 (Proteome Software Inc.) was used to validate MS/MS based peptide and protein identifications. Peptide identifications were accepted if they could be established at greater than 95.0% probability. Protein identifications were accepted if they could be established at greater than 99.0% probability (assigned by the Protein Prophet algorithm) and contained at least 2 identified peptides.  Proteins that contained similar peptides and could not be differentiated based on MS/MS analysis alone were grouped to satisfy the principles of parsimony. Proteins sharing significant peptide evidence were grouped into clusters.  All preliminary data analysis was performed in Scaffold 5 (Proteome Software). Spectral count normalization was done using normalized spectral abundance factor (NSAF). Proteins bound to the TRA2β-PE were called significant by comparing two replicates of TRA2β-PE bait RNAs to two independent scrambled control sequences of equal length and nucleotide composition, per cell line. Fold change was calculated and significance assessed with a permutation test. Further data filtering and visualization was performed in R using base packages and ggplot2.",
+  "diseases": [
+   {
+    "@type": "CvParam",
+    "accession": "DOID:1612",
+    "cvLabel": "DOID",
+    "name": "Breast cancer"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "DOID:3073",
+    "cvLabel": "DOID",
+    "name": "Brain glioblastoma multiforme"
+   }
+  ],
+  "doi": "",
+  "experimentTypes": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000305",
+    "cvLabel": "PRIDE",
+    "name": "Gel-based experiment"
+   }
+  ],
+  "identifiedPTMStrings": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002864",
+    "cvLabel": "MS",
+    "name": "No PTMs are included in the dataset"
+   }
+  ],
+  "instruments": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001910",
+    "cvLabel": "MS",
+    "name": "LTQ Orbitrap Elite"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MS:1002523",
+    "cvLabel": "MS",
+    "name": "Q Exactive HF"
+   }
+  ],
+  "keywords": [
+   "Antisense oligonucleotide; poison exon; splicing factors; sr protein; tra2-beta; alternative rna splicing; breast cancer; splicing factor; triple negative breast cancer. rna-binding proteins; patient-derived xenograft; organoid; rna pulldown; mass spectrometry"
+  ],
+  "license": "Creative Commons Public Domain (CC0)",
+  "organismParts": [
+   {
+    "@type": "CvParam",
+    "accession": "BTO:0000214",
+    "cvLabel": "BTO",
+    "name": "Cell culture"
+   }
+  ],
+  "organisms": [
+   {
+    "@type": "CvParam",
+    "accession": "NEWT:9606",
+    "cvLabel": "NEWT",
+    "name": "Homo sapiens (human)"
+   }
+  ],
+  "otherOmicsLinks": [
+   "geo:GSE231555"
+  ],
+  "projectDescription": "Dysregulated expression of oncogenic splicing factors (SFs) occurs in human tumors in part through alterations in splicing of poison exons (PE), highly conserved exons that trigger RNA degradation. TRA2β is one such SF that undergoes PE suppression in tumor cells. Therefore, manipulation of TRA2β-PE can be a promising therapeutic strategy for cancer. Here, we demonstrate that low TRA2β-PE inclusion correlates with decreased patient survival across multiple tumor types. TRA2β-PE-targeting antisense oligonucleotides (ASOs) induce anti-cancer phenotypes and widespread transcriptomic alterations in cell culture models by causing both TRA2β protein knockdown and upregulation of TRA2β-PE-containing transcripts, which act as long-noncoding RNAs (lncRNAs) to sequester nuclear proteins. Finally, we demonstrate efficacy of TRA2β-PE-targeting ASOs in preclinical 3D organoid and in vivo patient-derived xenograft models. Together, this demonstrates that oncogenic SFs can be drugged using PE-targeting ASOs and elucidates a mechanism by which the TRA2β-PE acts both as a regulator of TRA2β protein expression and as a lncRNA that controls cancer cell growth.",
+  "projectTags": [],
+  "publicationDate": "2024-12-20",
+  "quantificationMethods": [
+   {
+    "@type": "CvParam",
+    "accession": "PRIDE:0000440",
+    "cvLabel": "PRIDE",
+    "name": "Normalized Spectral Abundance Factor - NSAF"
+   }
+  ],
+  "references": [
+   {
+    "doi": "10.1038/s41467-025-56913-8",
+    "pubmedID": 39955311,
+    "referenceLine": "Leclair NK, Brugiolo M, Park S, Devoucoux M, Urbanski L, Angarola BL, Yurieva M, Anczuków O. Antisense oligonucleotide-mediated TRA2β poison exon inclusion induces the expression of a lncRNA with anti-tumor effects. Nat Commun. 2025 16(1):1670"
+   }
+  ],
+  "sampleAttributes": [
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000635",
+     "cvLabel": "EFO",
+     "name": "organism part"
+    },
+    "value": [
+     {
+      "accession": "BTO:0000214",
+      "cvLabel": "BTO",
+      "name": "cell culture"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "OBI:0100026",
+     "cvLabel": "EFO",
+     "name": "organism"
+    },
+    "value": [
+     {
+      "accession": "NEWT:9606",
+      "cvLabel": "NEWT",
+      "name": "Homo sapiens (Human)"
+     }
+    ]
+   },
+   {
+    "@type": "Tuple",
+    "key": {
+     "accession": "EFO:0000408",
+     "cvLabel": "EFO",
+     "name": "disease"
+    },
+    "value": [
+     {
+      "accession": "DOID:1612",
+      "cvLabel": "DOID",
+      "name": "breast cancer"
+     },
+     {
+      "accession": "DOID:3073",
+      "cvLabel": "DOID",
+      "name": "brain glioblastoma multiforme"
+     }
+    ]
+   }
+  ],
+  "sampleProcessingProtocol": "Biotinylated RNA pulldown using streptavidin beads and mass spectrometry: MDA-MB231 or U87 cells nuclear extracts are cleared for non-specific protein binding by incubating pre-washed Dynabeads M-280 streptavidin for 1.5h at 4°C with rotation. 2mg pre-cleared nuclear extract is incubated with 20µg purified biotinylated RNA (scramble 1 or 2 or Tra2b-PE), 1x cOmplete protease inhibitor cocktail, and 50µL of RiboLock RNase inhibitor in 5mL total reaction volume including 1xTENT buffer with rotation at 18 rpm, for 30 minutes at room temperature. 200µL pre-washed Dynabeads M-280 streptavidin are added to the reaction and incubated with rotation for 30 minutes at room temperature. Beads are then precipitated using magnetic stand and washed three times with 1xTENT buffer.  RBP interact with each biotin-RNA are eluted from the beads by boiling with 45 ul of 2x laemmli buffer (with 5% (v/v) β-mercaptoethanol) at 95°C for 5min. Eluate is run on 4-15 % midi-Criterion TGX stain-free gel at 200V for 5 min, and gel plug is submitted to mass spectrometry facility at Yale University.  In-Gel Digestion:  Gel slices were cut into small pieces and washed with 1 ml water on a tilt-table for 10 minutes, then with 1 ml 50% acetonitrile (ACN)/100 mM NH4HCO3 (ammonium bicarbonate, ABC) twice for 120 minutes.  The samples were reduced by the addition of 150 µl 4.5 mM dithiothreitol (DTT) in 100 mM ABC with incubation at 37ºC for 20 minutes.  The DTT solution was removed, and the samples were cooled to room temperature.  The samples were alkylated by the addition of 150 µl 10 mM iodoacetamide (IAN) in 100 mM ABC with incubation at room temperature in the dark for 20 minutes.  The IAN solution was removed, and the gels were washed with 1 ml 50% ACN/100 mM ABC twice for 10 minutes, then washed with 1 ml 50% ACN/25 mM ABC twice for 10 minutes.  The gels were briefly dried by SpeedVac, then resuspended in 1 gel volume of 25 mM ABC containing 2.5 ng/µl of digestion grade trypsin (Promega, V5111)and incubated at 37ºC for 16 hours.  The supernatants containing the tryptic peptides were transferred to new Eppendorf tubes.  Residual peptides in the gel bands were extracted with 400 µl 80% ACN/0.1% trifluoroacetic acid (TFA) for 15 minutes, then combined with the original digests and dried in a SpeedVac.  Peptides were dissolved in 30 µl MS loading buffer (2% acetonitrile, 0.2% trifluoroacetic acid), with 5 µl injected for LC-MS/MS analysis.    LC-MS/MS on the Thermo Scientific Q Exactive Plus   LC-MS/MS analysis was performed on a Thermo Scientific Q Exactive Plus equipped with a Waters nanoAcquity UPLC system utilizing a binary solvent system (A: 100% water, 0.1% formic acid; B: 100% acetonitrile, 0.1% formic acid).  Trapping was performed at 5µl/min, 99.5% Buffer A for 3 min using an ACQUITY UPLC M-Class Symmetry C18 Trap Column (100Å, 5 µm, 180 µm x 20 mm, 2G, V/M; Waters, #186007496).  Peptides were separated at 37°C using an ACQUITY UPLC M-Class Peptide BEH C18 Column (130Å, 1.7 µm, 75 µm X 250 mm; Waters, #186007484) and eluted at 300 nl/min with the following gradient: 3% buffer B at initial conditions; 5% B at 2 minutes; 25% B at 140 minutes; 40% B at 165 minutes; 90% B at 170 minutes; 90% B at 180 min; return to initial conditions at 182 minutes.  MS was acquired in profile mode over the 300-1,700 m/z range using 1 microscan, 70,000 resolution, AGC target of 3E6, and a maximum injection time of 45 ms.  Data dependent MS/MS were acquired in centroid mode on the top 20 precursors per MS scan using 1 microscan, 17,500 resolution, AGC target of 1E5, maximum injection time of 100 ms, and an isolation window of 1.7 m/z.  Precursors were fragmented by HCD activation with a normalized collision energy of 28%.  MS/MS were collected on species with an intensity threshold of 1E4, charge states 2-6, and peptide match preferred.  Dynamic exclusion was set to 30 seconds.",
+  "softwares": [
+   {
+    "@type": "CvParam",
+    "accession": "MS:1001207",
+    "cvLabel": "MS",
+    "name": "Mascot"
+   },
+   {
+    "@type": "CvParam",
+    "accession": "MS:1000650",
+    "cvLabel": "MS",
+    "name": "Proteome Discoverer"
+   }
+  ],
+  "submissionDate": "2023-06-13",
+  "submissionType": "PARTIAL",
+  "title": "Antisense oligonucleotide-mediated inclusion of the TRA2β ultraconserved poison exon induces the expression of a lncRNA with anti-tumor effects",
+  "totalFileDownloads": 1973
+ },
+ "repository": "PRIDE",
+ "retrieved_utc": "2026-12-23T03:07:08Z",
+ "source": "pride_v3"
+}
