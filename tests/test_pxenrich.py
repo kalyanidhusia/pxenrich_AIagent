@@ -158,7 +158,7 @@ class TestEndToEnd(unittest.TestCase):
         from pxenrich.answer import compose_answer
         from pxenrich.search import search
         conn = self.dbmod.connect()
-        r = search(conn, "Has HER2-low breast cancer been studied using proteomics?")
+        r = search(conn, "Has HER2-positive breast cancer been studied using proteomics?")
         self.assertGreater(r["total_matches"], 0)
         a = compose_answer(r["question"], r, "plain")
         self.assertEqual(a["status"], "ok")

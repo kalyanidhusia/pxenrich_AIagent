@@ -25,13 +25,16 @@ import os
 
 try:  # mcp >= 2.0
     from mcp.server.mcpserver import MCPServer as _Server
+    _SERVER_VERSION = {"version": "0.1.0"}
 except ImportError:  # mcp 1.x
     from mcp.server.fastmcp import FastMCP as _Server  # type: ignore
+    # FastMCP 1.x does not accept the server version keyword.
+    _SERVER_VERSION = {}
 
 from . import db as dbmod
 from .answer import compose_answer, explain_label
 from .models import EVIDENCE_FIELDS
-from .search import TOPICS, browse_topic, search
+from .search import TOPICS, search
 
 INSTRUCTIONS = """pxEnrich connects plain-language questions about breast-cancer
 research to the public proteomics record (ProteomeXchange / PRIDE / MassIVE).
@@ -42,7 +45,7 @@ research evidence; it does not diagnose, prognose, or recommend treatment."""
 mcp = _Server(
     name="pxenrich_mcp",
     instructions=INSTRUCTIONS,
-    version="0.1.0",
+    **_SERVER_VERSION,
 )
 
 _READ_ONLY = {"readOnlyHint": True, "destructiveHint": False,
@@ -73,6 +76,7 @@ def search_cancer_evidence(question: str, audience: str = "plain",
                             retrieval["returned"])
         return _json({
             "answer": answer,
+            "parsed": retrieval["parsed"],
             "records": [r.to_dict() for r in retrieval["records"]],
         })
     finally:
@@ -84,28 +88,27 @@ def find_proteomics_datasets(query: str = "", topic: str = "",
                              limit: int = 20) -> str:
     """Find public breast-cancer proteomics datasets by free text and/or topic.
 
-    topic (optional) is one of: triple-negative, her2, er-positive, luminal,
-    tumor-tissue, plasma, blood, urine, cell-line, human-patient, animal-model,
-    treatment, pre-post-treatment. Returns normalized dataset records with
+    topic (optional) includes triple-negative, her2, her2-positive, her2-negative,
+    her2-low, er-positive, er-negative, pr-positive, pr-negative, luminal,
+    luminal-a, luminal-b, her2-enriched, basal-like, tumor-tissue, plasma, serum, blood,
+    urine, cell-line, human-patient, animal-model, treatment, pre-post-treatment.
+    Explicit accessions use exact local lookup, not a biological confirmation.
+    Other filters are conjunctive; unsupported exclusions or OR queries return no records. Returns normalized dataset records with
     repository, species, instrument, dates, and links to the original public
     records (ProteomeCentral + host repository).
     """
     conn = dbmod.connect()
     try:
+        if topic and topic not in TOPICS:
+            return _json({"error": f"Unknown topic '{topic}'.",
+                          "valid_topics": sorted(TOPICS)})
+        retrieval = search(conn, query, limit=min(limit, 50),
+                           topics=[topic] if topic else None)
+        result = {"total_matches": retrieval["total_matches"],
+                  "parsed": retrieval["parsed"],
+                  "records": [r.to_dict() for r in retrieval["records"]]}
         if topic:
-            if topic not in TOPICS:
-                return _json({"error": f"Unknown topic '{topic}'.",
-                              "valid_topics": sorted(TOPICS)})
-            recs = browse_topic(conn, topic, limit=min(limit, 50))
-            if query:
-                q = query.lower()
-                recs = [r for r in recs if q in r.searchable_text().lower()]
-            result = {"topic": topic, "count": len(recs),
-                      "records": [r.to_dict() for r in recs]}
-        else:
-            retrieval = search(conn, query, limit=min(limit, 50))
-            result = {"total_matches": retrieval["total_matches"],
-                      "records": [r.to_dict() for r in retrieval["records"]]}
+            result.update(topic=topic, count=retrieval["returned"])
         dbmod.log_tool_call(conn, "mcp", "find_proteomics_datasets",
                             {"query": query, "topic": topic},
                             len(result.get("records", [])))

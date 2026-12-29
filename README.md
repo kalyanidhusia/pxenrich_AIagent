@@ -128,6 +128,26 @@ is always preserved alongside for comparison.
 | `get_dataset_evidence` | Full evidence record for one accession, with "why (not) this label" explanations |
 | `compare_studies` | Field-by-field comparison of 2–6 datasets |
 
+### Search semantics
+
+* A question containing a PXD or MSV identifier performs an exact local
+  accession lookup. Missing accessions are reported explicitly; no related
+  datasets are substituted. A lookup does not confirm the queried phenotype.
+* Specific receptor queries (e.g. HER2-positive, HER2-negative, HER2-low,
+  ER-positive, PR-negative) match stored asserted values or explicitly
+  enumerated mixed values, not study-focus mentions. HER2-enriched is a
+  subtype search, not a HER2 receptor-status search.
+* Topic filters and residual full-text terms are conjunctive. Empty
+  intersections, unknown identifiers and full-text errors do not broaden
+  automatically. Explicit OR and exclusion questions (e.g. "without TNBC")
+  require separate, supported searches; a missing annotation is not a
+  negative assertion.
+* Mixed and cohort-subset matches do not prove a property of every specimen
+  or co-occurrence of multiple properties in the same specimen. Search
+  uses the assertions in the local index; it does not validate them.
+* Build the search index with a single rule version for a reproducible
+  result. The search layer does not select between coexisting rule versions.
+
 Claude Desktop config example:
 
 ```json
