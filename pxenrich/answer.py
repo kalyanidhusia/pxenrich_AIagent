@@ -61,23 +61,57 @@ def _top(d: dict, n: int = 3) -> str:
     return ", ".join(f"{k} ({v})" for k, v in items)
 
 
+def _source(record: DatasetRecord) -> dict:
+    return {
+        "accession": record.accession,
+        "title": record.title,
+        "repository": record.repository,
+        "px_link": record.px_link,
+        "repo_link": record.repo_link,
+    }
+
+
 def compose_answer(question: str, retrieval: dict, audience: str = "plain",
                    use_llm: Optional[bool] = None) -> dict:
     """Build a grounded answer object from a retrieval result."""
     records: list[DatasetRecord] = retrieval["records"]
     audience = audience if audience in AUDIENCES else "plain"
 
+    parsed = retrieval.get("parsed", {})
+    if parsed.get("mode") == "exact_accession":
+        if records:
+            summary = ("Exact local accession lookup: " +
+                       ", ".join(r.accession for r in records) + ". ")
+            if retrieval["total_matches"] > len(records):
+                summary += "Additional matching named accessions omitted by the result limit. "
+        else:
+            summary = "No named accession was returned. "
+        # Exact lookup must not turn a dataset identity into confirmation of
+        # a requested phenotype. No LLM call on this path.
+        return {
+            "question": question, "audience": audience,
+            "status": "ok" if records else "insufficient_evidence",
+            "answer": summary + parsed.get("message", "") +
+                      " Inspect the record's field-level evidence for biological labels.",
+            "mode": "retrieval_only",
+            "total_matches": retrieval["total_matches"],
+            "sources": [_source(r) for r in records],
+            "notice": NON_CLINICAL_NOTICE,
+        }
     if not records:
+        if parsed.get("mode") in ("unsupported_query", "retrieval_error"):
+            message = parsed.get("message", "The search could not be evaluated.")
+        else:
+            message = (
+                "No indexed records satisfy all applied filters. This does not "
+                "establish that matching material is absent from public repositories "
+                "or that an unrecorded biological property is negative."
+            )
         return {
             "question": question,
             "audience": audience,
             "status": "insufficient_evidence",
-            "answer": (
-                "Not enough evidence in the current index to answer this. "
-                "The index covers public breast-cancer proteomics datasets; this "
-                "question either falls outside that scope or matches no indexed "
-                "records. Try broader terms, or browse the topic list."
-            ),
+            "answer": message,
             "mode": "retrieval_only",
             "sources": [],
             "notice": NON_CLINICAL_NOTICE,
@@ -134,6 +168,9 @@ def compose_answer(question: str, retrieval: dict, audience: str = "plain",
             "PXD accessions link to ProteomeCentral and the host repository.",
         ]
 
+    if parsed.get("mode") == "conjunctive":
+        lines.append("Matching annotations may describe cohort subsets or mixed "
+                     "material; a match does not establish co-occurrence at specimen level.")
     template_answer = " ".join(lines)
     mode = "retrieval_only"
     answer_text = template_answer
@@ -154,15 +191,7 @@ def compose_answer(question: str, retrieval: dict, audience: str = "plain",
         "mode": mode,
         "evidence_summary": c,
         "total_matches": n,
-        "sources": [
-            {
-                "accession": r.accession,
-                "title": r.title,
-                "repository": r.repository,
-                "px_link": r.px_link,
-                "repo_link": r.repo_link,
-            } for r in records
-        ],
+        "sources": [_source(r) for r in records],
         "notice": NON_CLINICAL_NOTICE,
     }
 
