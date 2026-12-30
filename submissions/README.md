@@ -82,7 +82,7 @@ Training ─▶ Quiz ─▶ Calibration ─▶ Full benchmark ─▶ Adjudicatio
 | Nathanael Williams | ✅ in the adjudication queue — great work! |
 | Oliver Pham | ✅ in the adjudication queue — great work! |
 
-*Every label you commit becomes part of a citable, versioned scientific reference standard — the journey ends with your name on it.* _(auto-updated 2026-12-29 20:46 UTC)_
+*Every label you commit becomes part of a citable, versioned scientific reference standard — the journey ends with your name on it.* _(auto-updated 2026-12-30 20:14 UTC)_
 <!-- tracker-end -->
 
 > Submission status only — individual accuracy and agreement are **never** posted
